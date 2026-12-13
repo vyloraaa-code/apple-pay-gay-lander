@@ -86,6 +86,7 @@ Relative paths resolve against the JSON file's folder. Times are seconds.
 "look": "alarm",   // flashback | night | alarm | warm | none: a per-scene grade so one scene's clips match
 "lock": true       // cuts.py leaves this shot's in/out alone (chant, action, SFX-only shots)
 "zoom": 1.15       // centre punch-in; or [1.0, 1.2] for a smooth push-in across the shot
+"hold": 0.45       // freeze the last frame this long while the audio finishes (a line that outlasts a forced picture cut)
 ```
 - The grade runs on the picture **before** paste-overs, captions, titles and the watermark, so the app screen and banner stay pixel-exact.
 - After every render `assemble.py` prints a **pacing report** and warns when the average shot is over ~1.8 s × 1.25, a shot runs over 5.2 s, or a line starts later than 0.5 s into its shot.

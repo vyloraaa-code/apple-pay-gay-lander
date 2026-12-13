@@ -139,25 +139,28 @@ def film_grade(cfg: dict) -> str:
 # ---------------------------------------------------------------- segments
 def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gain: float,
                 lufs: float | None = None, audio: tuple[Path, float] | None = None, look: str = "none",
-                zoom: float | list | None = None, af_extra: str = "") -> None:
+                zoom: float | list | None = None, af_extra: str = "", hold: float = 0.0) -> None:
     """audio=(file, offset): replace the clip's sound with `file` (e.g. the voice-swapped line),
-    where `offset` is the clip time at which the file starts (a 0-3 s stem cut from the clip = 0)."""
+    where `offset` is the clip time at which the file starts (a 0-3 s stem cut from the clip = 0).
+    hold: freeze the last frame for this many extra seconds while the audio keeps playing
+    (for a line that runs past a picture that must cut, e.g. before a Veo artefact)."""
     dur = t_out - t_in
+    adur = dur + hold
     cmd = ["ffmpeg", "-y", "-v", "error", "-ss", f"{t_in:.3f}", "-t", f"{dur:.3f}", "-i", str(src)]
     if audio is not None and not mute:
         a_path, a_off = audio
         rel = t_in - a_off
         if rel >= 0:
-            cmd += ["-ss", f"{rel:.3f}", "-t", f"{dur:.3f}", "-i", str(a_path)]
+            cmd += ["-ss", f"{rel:.3f}", "-t", f"{adur:.3f}", "-i", str(a_path)]
             pre = ""
         else:  # file starts after the shot's in-point: delay it
-            cmd += ["-t", f"{dur:.3f}", "-i", str(a_path)]
+            cmd += ["-t", f"{adur:.3f}", "-i", str(a_path)]
             pre = f"adelay={int(-rel * 1000)}:all=1,"
         amap = "1:a:0"
         ln = f"loudnorm=I={lufs}:TP=-1.5:LRA=11," if lufs is not None else ""
         af = f"{pre}{af_extra + ',' if af_extra else ''}{ln}volume={gain},{NORM_A}"
     elif mute or not has_audio(src):
-        cmd += ["-f", "lavfi", "-t", f"{dur:.3f}", "-i", f"anullsrc=r={SR}:cl=stereo"]
+        cmd += ["-f", "lavfi", "-t", f"{adur:.3f}", "-i", f"anullsrc=r={SR}:cl=stereo"]
         amap = "1:a"
         af = NORM_A
     else:
@@ -173,7 +176,9 @@ def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gai
             raise SystemExit(f"unknown look {lk!r}; choose from {sorted(LOOKS)}")
         if LOOKS[lk]:
             vf += "," + LOOKS[lk] + ",format=yuv420p"
-    cmd += ["-map", "0:v:0", "-map", amap, "-vf", vf, "-af", af, "-t", f"{dur:.3f}",
+    if hold > 0:
+        vf += f",tpad=stop_mode=clone:stop_duration={hold:.3f}"
+    cmd += ["-map", "0:v:0", "-map", amap, "-vf", vf, "-af", af, "-t", f"{adur:.3f}",
             *ENC_V, *ENC_A, str(out)]
     run(cmd)
 
@@ -408,7 +413,7 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
                     float(shot["lufs"]) if "lufs" in shot else None,
                     (fetch(shot["audio"]["path"], base, cache), float(shot["audio"].get("offset", 0.0)))
                     if shot.get("audio") else None,
-                    shot.get("look", "none"), shot.get("zoom"), shot.get("af", ""))
+                    shot.get("look", "none"), shot.get("zoom"), shot.get("af", ""), float(shot.get("hold", 0.0)))
         d = duration(seg)
         segments.append(seg)
         seg_dur.append(d)

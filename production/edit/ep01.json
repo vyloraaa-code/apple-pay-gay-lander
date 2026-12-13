@@ -1454,7 +1454,9 @@
         "path": "../voice/ep01_s29_9e8441b3_oalgo_vc.wav",
         "offset": 0.0
       },
-      "lufs": -16
+      "lufs": -16,
+      "hold": 0.45,
+      "_note": "QC final gate: 'Cantina' ends ~71.4-72.0 s; the picture must cut at 3.10 (banner morph at 3.25), so the last frame holds 0.45 s (freeze) while the line and the PART 2? title finish."
     }
   ]
 }
