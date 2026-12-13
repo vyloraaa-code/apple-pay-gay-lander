@@ -1,34 +1,34 @@
 {
- "fetched_at": "2026-12-13T10:48:58Z",
+ "fetched_at": "2026-12-13T10:55:41Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
   "Showrunner": {
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
-   "bucket": "working",
+   "bucket": "waiting",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Pilot clips approved; Veo rendering",
+   "note": "Reviewing the pilot",
    "needs": null
   },
   "Script Writer": {
    "id": "session_01VJvi8FQeycmDL7FgF5ct7A",
-   "bucket": "review_ready",
+   "bucket": "completed",
    "created_at": "2026-12-13T08:17:43Z",
-   "note": "Pacing pass: lines start within 0.5 s, ≤6 words; 30 shots",
+   "note": "Shot 03 rewritten: keys streak at the lens; QC PASS",
    "needs": null
   },
   "Image Generator": {
    "id": "session_01VJvi8GkrvYRgB5XDyjJc1N",
-   "bucket": "review_ready",
+   "bucket": "working",
    "created_at": "2026-12-13T08:17:45Z",
-   "note": "Final pilot stills on GPT Image 2: normal gravity, faces clear of the watermark",
+   "note": "Making the rewritten shot 03 still",
    "needs": null
   },
   "Video Creator": {
    "id": "session_01VJvi8Jm5dd4VKAVgzCdLPb",
-   "bucket": "working",
+   "bucket": "waiting",
    "created_at": "2026-12-13T08:17:47Z",
-   "note": "Shot 03 rendered on Veo; shot 01 still rendering",
+   "note": "Shot 03 clip passed QC; shot 01 clip still rendering on Veo",
    "needs": null
   },
   "Voice & Lip Sync": {
@@ -40,16 +40,16 @@
   },
   "Editor": {
    "id": "session_01VJvi8FM891xh1dUd7WLniN",
-   "bucket": "review_ready",
+   "bucket": "waiting",
    "created_at": "2026-12-13T08:17:50Z",
-   "note": "Meme chant laid over shot 03; film look ready",
+   "note": "Pilot shot 03 cut with the meme chant laid in",
    "needs": null
   },
   "QC Checker": {
    "id": "session_01VJvi8Findc1wkbboeVCbxa",
    "bucket": "waiting",
    "created_at": "2026-12-13T08:17:52Z",
-   "note": "Waiting to check the new pilot clips",
+   "note": "Pilot clip 03 PASS",
    "needs": null
   },
   "Dashboard": {
@@ -92,7 +92,8 @@
   "34507c44-d721-4283-bf2b-52c9c1bf25b1": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_102837_34507c44-d721-4283-bf2b-52c9c1bf25b1.png",
   "5338b6f4-2c35-48d1-8049-b2277f748e54": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_103501_5338b6f4-2c35-48d1-8049-b2277f748e54.png",
   "6d8b98c1-4643-47ed-a23f-a5c26fbcf137": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_103501_6d8b98c1-4643-47ed-a23f-a5c26fbcf137.png",
-  "d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_104335_d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e.mp4"
+  "d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_104335_d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e.mp4",
+  "15558a86-779b-4c65-a36b-71f3cde65d11": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_105440_15558a86-779b-4c65-a36b-71f3cde65d11.png"
  },
  "stage_overrides": {
   "Images": {
@@ -135,6 +136,15 @@
   "d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e": "/_blob/0a95554e352971cf11e95d8647aa9d02"
  },
  "generations": [
+  {
+   "id": "15558a86-779b-4c65-a36b-71f3cde65d11",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Shot 03 rewrite: a swarm of brass keys with tiny screaming faces streaks straight at the lens down the red-lit padded corridor, mid-flight with motion blur.",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_105440_15558a86-779b-4c65-a36b-71f3cde65d11.png",
+   "created": 1797159280.407458
+  },
   {
    "id": "d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e",
    "type": "video",
