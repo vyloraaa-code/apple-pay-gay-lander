@@ -1,0 +1,29 @@
+{
+  "fetched_at": "2026-12-13T08:31:30Z",
+  "production_start": "2026-12-13T07:43:16Z",
+  "final_qc_passed_at": null,
+  "sessions": {
+    "Showrunner": {"id": "session_01VJvi8Jb391Ry719D6nwptb", "bucket": "working", "created_at": "2026-12-13T07:43:16Z", "note": "Cantina clips download running; adding ad specs to plan"},
+    "Script Writer": {"id": "session_01VJvi8FQeycmDL7FgF5ct7A", "bucket": "working", "created_at": "2026-12-13T08:17:43Z", "note": ""},
+    "Image Generator": {"id": "session_01VJvi8GkrvYRgB5XDyjJc1N", "bucket": "working", "created_at": "2026-12-13T08:17:45Z", "note": "pulling images from Higgsfield sandbox to show you"},
+    "Video Creator": {"id": "session_01VJvi8Jm5dd4VKAVgzCdLPb", "bucket": "completed", "created_at": "2026-12-13T08:17:47Z", "note": "Veo 3.1 tools verified; waiting on approved shot list with still IDs"},
+    "Voice & Lip Sync": {"id": "session_01VJvi8JAUHD7rSF6DavDPjS", "bucket": "working", "created_at": "2026-12-13T08:17:48Z", "note": ""},
+    "Editor": {"id": "session_01VJvi8FM891xh1dUd7WLniN", "bucket": "completed", "created_at": "2026-12-13T08:17:50Z", "note": "assemble.py pushed; real watermark and music/SFX still needed"},
+    "QC Checker": {"id": "session_01VJvi8Findc1wkbboeVCbxa", "bucket": "completed", "created_at": "2026-12-13T08:17:52Z", "note": "Flagged suit colour mismatch in Oalgo sheet prompt to Showrunner"},
+    "Dashboard": {"id": "session_01VJvi8G8Sw2vCqHFFmgtxbV", "bucket": "working", "created_at": "2026-12-13T08:30:40Z", "note": "Building Production HQ v1"}
+  },
+  "jobs": {
+    "3161ba07-dc3b-40a0-918b-396d4f8f9196": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081831_3161ba07-dc3b-40a0-918b-396d4f8f9196.png",
+    "c1c18c31-4d7b-4b97-954e-6c06cbb35fcf": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081832_c1c18c31-4d7b-4b97-954e-6c06cbb35fcf.png",
+    "9c5f5322-20e1-45a4-bb8f-f09ae6f8e295": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081929_9c5f5322-20e1-45a4-bb8f-f09ae6f8e295.png",
+    "e3ec1006-052f-4af5-8ed9-2590d827b436": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081833_e3ec1006-052f-4af5-8ed9-2590d827b436.png",
+    "8e75e0a6-84b5-4c40-9a3b-fd33e860a74d": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081834_8e75e0a6-84b5-4c40-9a3b-fd33e860a74d.png",
+    "4683348d-33fa-44e8-bfb1-1e9fd175d268": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081834_4683348d-33fa-44e8-bfb1-1e9fd175d268.png"
+  },
+  "stage_overrides": {},
+  "needs": [
+    {"title": "Upload the official Cantina files", "body": "The \"Made with Cantina\" banner PNG and the Cantina app screenshot (Discover tab), as files. The Editor needs them for the watermark, the mid-video phone ad and the ending sign. They go in production/brand/."},
+    {"title": "Approve the 6 character sheets", "body": "No worker can see the images. Check the cast gallery below and approve each sheet or name the defect. Shot stills can't start until you do."},
+    {"title": "Approve the EP01 script", "body": "\"The Snack Incident\", 28 shots, in production/scripts/ep01.md. The episode board below shows every line."}
+  ]
+}

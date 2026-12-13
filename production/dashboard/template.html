@@ -1,0 +1,369 @@
+<title>Oalgo Production HQ</title>
+<meta name="claude:search" content="A live production dashboard for an AI-made drama video series about an astronaut called Oalgo near Jupiter. It shows a ticking build timer, a 3D control room of robot workers with status lights, the eight-stage pipeline, credit spend against budget caps, the cast reference images, the episode shot board and an activity feed. Dark space mission-control look with teal and Jupiter orange.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a mission-control board for a small film crew of bots
+   IDEA the flight-director wall in a space control room, ticking clock and stations
+   PICTURE a live 3D round control room orbiting Jupiter, one robot per worker with a status light
+   COLOUR deep navy ground, teal for live work, Jupiter orange for money and the ask
+   TYPE Chakra Petch display + Inter text
+   LAYOUT laptop: header with clock, then scene beside the ask and credits; phone: clock, scene, ask, then sections */
+:root{color-scheme:dark;--bg:#050a16;--bg2:#0a1326;--panel:#0d182e;--edge:#1c2a47;--ink:#e8eefc;--dim:#8fa0c2;--teal:#00e5c7;--orange:#ff8a3d;--cream:#f3d9b1;--blue:#3d6bd8;--red:#ff4d5e;--green:#3ddc84}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.wrap{max-width:1320px;margin:0 auto;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+h1,h2,h3,.num{font-family:"Chakra Petch",Inter,sans-serif;letter-spacing:-.01em;line-height:1.05;margin:0}
+h1{font-size:clamp(28px,4vw,46px);font-weight:700}
+h2{font-size:clamp(22px,2.4vw,28px);font-weight:600;margin-bottom:6px}
+.sub{color:var(--dim);margin:0 0 18px;font-size:15px}
+section{padding-block:clamp(26px,3.5vw,44px);border-top:1px solid var(--edge)}
+header{padding-block:22px 18px;display:flex;flex-wrap:wrap;gap:18px 32px;align-items:flex-end;justify-content:space-between;background:radial-gradient(1200px 300px at 80% -80px,rgba(255,138,61,.18),transparent),radial-gradient(800px 260px at 10% -60px,rgba(0,229,199,.12),transparent)}
+header .x{color:var(--orange)}
+header p{margin:8px 0 0;color:var(--dim)}
+.clock{text-align:right}
+.clock .num{font-size:clamp(40px,6vw,68px);color:var(--teal);font-variant-numeric:tabular-nums;font-weight:700;text-shadow:0 0 24px rgba(0,229,199,.35)}
+.clock small{display:block;color:var(--dim);font-size:14px}
+.top{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:20px;padding-bottom:26px}
+.scene{position:relative;height:clamp(380px,52vw,560px);border-radius:16px;overflow:hidden;background:radial-gradient(ellipse at 50% 110%,#2a1606 0%,#0b1020 45%,#03060e 100%);border:1px solid var(--edge)}
+.scene canvas{position:absolute;inset:0;width:100%;height:100%}
+.lbl{position:absolute;left:0;top:0;transform:translate(-50%,-100%);pointer-events:none;white-space:nowrap;font-size:12.5px;font-weight:600;padding:3px 8px;border-radius:99px;background:rgba(5,10,22,.78);border:1px solid var(--edge);display:flex;gap:6px;align-items:center}
+.lbl i,.dot{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
+.s-working{--c:var(--teal)}.s-waiting{--c:var(--blue)}.s-blocked{--c:var(--red)}.s-done{--c:var(--green)}
+.lbl i,.dot{background:var(--c);box-shadow:0 0 8px var(--c)}
+.s-working .dot,.s-working.lbl i{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.legend{position:absolute;left:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--dim);background:rgba(5,10,22,.7);padding:6px 10px;border-radius:10px}
+.legend span{display:flex;align-items:center;gap:6px}
+.scene .note{position:absolute;right:12px;top:12px;font-size:13px;color:var(--dim);background:rgba(5,10,22,.7);padding:5px 10px;border-radius:10px}
+.side{display:flex;flex-direction:column;gap:20px}
+.panel{background:var(--panel);border:1px solid var(--edge);border-radius:16px;padding:18px 20px}
+.needs{background:linear-gradient(160deg,rgba(255,138,61,.16),rgba(255,138,61,.04));border:1.5px solid var(--orange)}
+.needs h2{color:var(--orange);font-size:22px}
+.needs ol{margin:10px 0 0;padding-left:22px}
+.needs li{margin-bottom:10px}
+.needs li b{display:block}
+.needs li span{color:#d9cbbd;font-size:14.5px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.figs div{display:flex;flex-direction:column}
+.figs .num{font-size:clamp(24px,2.6vw,32px);font-variant-numeric:tabular-nums}
+.figs small{color:var(--dim);font-size:13px}
+.big{color:var(--orange)}
+.bots{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:4px 10px;border-radius:99px;background:var(--bg2);border:1px solid var(--edge);white-space:nowrap}
+/* pipeline */
+.pipe{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:0;position:relative}
+.stg{position:relative;padding:0 8px 0 0}
+.stg .node{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font:700 16px "Chakra Petch",sans-serif;border:2px solid var(--c);color:var(--c);background:var(--bg);position:relative;z-index:1}
+.stg.s-done .node{background:var(--c);color:#04140c}
+.stg.s-working .node{box-shadow:0 0 0 6px rgba(0,229,199,.15),0 0 18px var(--c)}
+.stg::before{content:"";position:absolute;left:38px;right:0;top:18px;height:3px;background:var(--edge)}
+.stg.s-done::before{background:var(--green)}
+.stg:last-child::before{display:none}
+.stg h3{font-size:18px;margin:12px 0 2px}
+.stg .own{color:var(--dim);font-size:13.5px}
+.stg dl{margin:8px 0 0;font-size:13.5px;display:grid;grid-template-columns:auto 1fr;gap:1px 8px}
+.stg dt{color:var(--dim)}
+.stg dd{margin:0;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{font-size:12.5px;font-weight:600;color:var(--c);text-transform:capitalize}
+/* credits */
+.cred{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:28px;align-items:start}
+.meter{display:grid;grid-template-columns:150px minmax(0,1fr) 92px;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--edge)}
+.meter b{font-weight:600;font-size:15px}
+.meter small{display:block;color:var(--dim);font-size:13px;font-weight:400}
+.bar{height:12px;border-radius:99px;background:var(--bg2);border:1px solid var(--edge);overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),#00b8a0);border-radius:99px;min-width:2px}
+.bar.hot i{background:linear-gradient(90deg,var(--orange),var(--red))}
+.meter .v{text-align:right;font-variant-numeric:tabular-nums;font-size:14px;white-space:nowrap}
+.meter.total{border-bottom:none;padding-top:14px}
+.meter.total .bar{height:16px}
+.foot{color:var(--dim);font-size:13.5px;margin-top:10px}
+/* cast */
+.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--edge);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card button{all:unset;cursor:zoom-in;display:block;aspect-ratio:4/3;background:var(--bg2)}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.card .b{padding:10px 12px 12px}
+.card h3{font-size:17px}
+.card p{margin:2px 0 8px;color:var(--dim);font-size:13.5px}
+.st-approved{--c:var(--green)}.st-pending{--c:var(--orange)}.st-rejected{--c:var(--red)}
+.pill{display:inline-flex;gap:6px;align-items:center;font-size:12.5px;font-weight:600;color:var(--c);border:1px solid var(--c);border-radius:99px;padding:2px 9px;text-transform:capitalize}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c)}
+/* shots */
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.shot{background:var(--panel);border:1px solid var(--edge);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.shot .ph{aspect-ratio:16/10;background:repeating-linear-gradient(135deg,#0b1428 0 10px,#0d1730 10px 20px);display:flex;align-items:flex-end;justify-content:space-between;padding:8px 10px;position:relative}
+.shot .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shot .ph .num{font-size:30px;color:#2f4370;position:relative}
+.shot.ad{border-color:var(--orange)}
+.sec{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--bg);color:var(--dim);position:relative}
+.shot.ad .sec{background:var(--orange);color:#1a0b00}
+.shot.hook .sec{color:var(--red)}
+.shot .b{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.shot q{font-size:14.5px;quotes:none}
+.shot .who{font-weight:700;color:var(--cream);font-size:12.5px}
+.shot .st{display:flex;gap:10px;font-size:12.5px;color:var(--dim);margin-top:auto}
+.shot .st span{display:flex;align-items:center;gap:5px}
+/* feed */
+.feed{list-style:none;margin:0;padding:0;columns:2 420px;column-gap:32px}
+.feed li{break-inside:avoid;display:grid;grid-template-columns:76px 14px minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid var(--edge);font-size:14.5px}
+.feed time{color:var(--dim);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.feed .k{width:9px;height:9px;border-radius:50%;margin-top:6px;background:var(--teal)}
+.feed .k.credits{background:var(--orange)}
+.feed code{color:var(--dim);font-size:12px}
+.lb{position:fixed;inset:0;background:rgba(2,4,10,.88);display:grid;place-items:center;padding:24px;z-index:9;cursor:zoom-out}
+.lb img{max-height:90vh;border-radius:10px}
+.built{color:var(--dim);font-size:13px;padding-block:20px 40px}
+@media(max-width:1000px){.top{grid-template-columns:minmax(0,1fr)}.pipe{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:22px}.stg:nth-child(4)::before{display:none}.cred{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.lbl{font-size:11px;padding:2px 6px}.clock{text-align:left}.pipe{grid-template-columns:minmax(0,1fr)}.stg{display:grid;grid-template-columns:38px minmax(0,1fr);gap:0 14px;padding-bottom:16px}.stg::before{display:block!important;left:18px;width:3px;right:auto;top:38px;bottom:0;height:auto}.stg:last-child::before{display:none!important}.stg h3{margin-top:6px}.stg>div{grid-column:2}.meter{grid-template-columns:minmax(0,1fr) 84px}.meter .bar{grid-column:1/-1;grid-row:2}.figs{grid-template-columns:repeat(3,minmax(0,1fr))}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.feed li{grid-template-columns:64px 12px minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.s-working .dot,.s-working.lbl i{animation:none}}
+</style>
+
+<div class="wrap">
+  <header>
+    <div>
+      <h1>OALGO <span class="x">×</span> JUPITER INCIDENT<br>Production HQ</h1>
+      <p id="epline">Episode 1 build, live from the crew of bots</p>
+    </div>
+    <div class="clock">
+      <small id="clockLbl">Episode 1 in production for</small>
+      <div class="num" id="clock">00:00:00</div>
+      <small id="clockSince"></small>
+    </div>
+  </header>
+
+  <div class="top">
+    <div class="scene" id="scene">
+      <div class="note" id="sceneNote">Bot HQ, live status</div>
+      <div class="legend"><span class="s-working"><i class="dot"></i>Working</span><span class="s-waiting"><i class="dot"></i>Waiting</span><span class="s-blocked"><i class="dot"></i>Blocked</span><span class="s-done"><i class="dot"></i>Done</span></div>
+    </div>
+    <div class="side">
+      <div class="panel needs">
+        <h2>Needs from you</h2>
+        <ol id="needs"></ol>
+      </div>
+      <div class="panel">
+        <div class="figs" id="figs"></div>
+        <div class="bots" id="bots"></div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <h2>Pipeline</h2>
+    <p class="sub" id="pipeSub">Eight stages in order; each waits for the one before.</p>
+    <div class="pipe" id="pipe"></div>
+  </section>
+
+  <section>
+    <h2>Credits</h2>
+    <p class="sub" id="credSub"></p>
+    <div class="cred">
+      <div class="panel"><div class="figs" id="figs2"></div><p class="foot" id="credFoot"></p></div>
+      <div id="meters"></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cast reference sheets</h2>
+    <p class="sub" id="castSub"></p>
+    <div class="cast" id="cast"></div>
+  </section>
+
+  <section>
+    <h2 id="epTitle">Episode 1 board</h2>
+    <p class="sub" id="epSub"></p>
+    <div class="shots" id="shots"></div>
+  </section>
+
+  <section>
+    <h2>Latest activity</h2>
+    <p class="sub">Commits on the production branch and paid calls in the credit ledger.</p>
+    <ul class="feed" id="feed"></ul>
+  </section>
+
+  <p class="built" id="built"></p>
+</div>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtN = n => Number(n).toLocaleString('en-US', {maximumFractionDigits: 2});
+const ms = t => t ? new Date(t).getTime() : null;
+const hms = d => { d = Math.max(0, Math.floor(d / 1000)); const h = Math.floor(d / 3600), m = Math.floor(d % 3600 / 60), s = d % 60; return [h, m, s].map(x => String(x).padStart(2, '0')).join(':'); };
+const dur = d => { d = Math.max(0, Math.floor(d / 60000)); return d < 60 ? d + ' min' : Math.floor(d / 60) + ' h ' + (d % 60) + ' min'; };
+const clock = t => t ? new Date(t).toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'}) : '—';
+const ago = t => { const m = Math.round((Date.now() - ms(t)) / 60000); if (m < 1) return 'just now'; if (m < 60) return m + ' min ago'; const h = Math.floor(m / 60); return h < 24 ? h + ' h ago' : Math.floor(h / 24) + ' d ago'; };
+const BUCKET = {working: 'working', blocked: 'blocked', review_ready: 'waiting', completed: 'done', waiting: 'waiting', done: 'done'};
+const botState = name => BUCKET[(D.sessions[name] || {}).bucket] || 'waiting';
+
+/* header timer */
+const T0 = ms(D.start), TF = ms(D.final);
+$('clockSince').textContent = 'since ' + new Date(T0).toLocaleString([], {month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit'});
+if (TF) $('clockLbl').textContent = 'Episode 1 built in';
+
+/* needs */
+$('needs').innerHTML = D.needs.map(n => `<li><b>${esc(n.title)}</b><span>${esc(n.body)}</span></li>`).join('');
+
+/* figures */
+const C = D.credits;
+const figs = `<div><span class="num">${fmtN(C.start)}</span><small>Starting</small></div><div><span class="num big">${fmtN(C.spent)}</span><small>Spent</small></div><div><span class="num">${fmtN(C.remaining)}</span><small>Remaining</small></div>`;
+$('figs').innerHTML = figs; $('figs2').innerHTML = figs;
+const BOTS = ['Showrunner', 'Script Writer', 'Image Generator', 'Video Creator', 'Voice & Lip Sync', 'Editor', 'QC Checker', 'Dashboard'];
+$('bots').innerHTML = BOTS.map(b => `<span class="chip s-${botState(b)}" title="${esc((D.sessions[b] || {}).note)}"><i class="dot"></i>${esc(b)}</span>`).join('');
+
+/* pipeline */
+const stageHTML = () => D.stages.map((s, i) => {
+  const st = ms(s.start), en = ms(s.end);
+  const d = st ? (en || (s.status === 'working' || s.status === 'blocked' ? Date.now() : st)) - st : null;
+  return `<div class="stg s-${s.status}"><div class="node">${i + 1}</div><div><h3>${esc(s.name)}</h3><div class="own">${esc(s.owner)}</div><div class="tag">${esc(s.status)}</div>
+  <dl><dt>Start</dt><dd>${clock(s.start)}</dd><dt>End</dt><dd>${clock(s.end)}</dd><dt>Time</dt><dd>${d != null ? (en ? dur(d) : hms(d)) : '—'}</dd><dt>Credits</dt><dd>${s.credits ? fmtN(s.credits) : '0'}</dd></dl></div></div>`;
+}).join('');
+$('pipe').innerHTML = stageHTML();
+const doneN = D.stages.filter(s => s.status === 'done').length;
+$('pipeSub').textContent = `${doneN} of 8 stages done. Each stage waits for the one before; character sheets started early, alongside the script.`;
+
+/* credits */
+$('credSub').textContent = `${fmtN(C.spent)} of ${fmtN(C.start)} credits spent so far, read from LEDGER.md, against the caps in the bible.`;
+$('credFoot').textContent = (C.research ? `Research analyses: ${fmtN(C.research)} cr. ` : '') + (C.unpriced ? `${C.unpriced} ledger row not priced (the Showrunner's 2 reel analyses, "see balance"), so the true spend is a little higher.` : '');
+const meter = (m, total) => { const p = Math.min(100, m.spent / m.cap * 100); return `<div class="meter${total ? ' total' : ''}"><b>${esc(m.name)}<small>${esc(m.note || '')}</small></b><div class="bar${p > 85 ? ' hot' : ''}"><i style="width:${p.toFixed(1)}%"></i></div><span class="v">${fmtN(m.spent)} / ${fmtN(m.cap)}</span></div>`; };
+$('meters').innerHTML = C.caps.map(m => meter(m)).join('') + meter({name: 'EP01 total', note: 'stills + clips + retakes + voice', spent: C.episode.spent, cap: C.episode.cap}, true);
+
+/* cast */
+const sc = {approved: 0, pending: 0, rejected: 0}; D.sheets.forEach(s => sc[s.status]++);
+$('castSub').textContent = `${sc.approved} approved, ${sc.pending} waiting for your review, ${sc.rejected} rejected. Tap a sheet to enlarge.`;
+$('cast').innerHTML = D.sheets.map((s, i) => `<div class="card"><button data-i="${i}" aria-label="Enlarge ${esc(s.character)} ${esc(s.picture)}">${s.img ? `<img src="${s.img}" alt="${esc(s.character)} ${esc(s.picture)}" loading="lazy">` : ''}</button><div class="b"><h3>${esc(s.character)}</h3><p>${esc(s.picture)} · ${esc(s.model)}</p><span class="pill st-${s.status}">${esc(s.status)}</span></div></div>`).join('');
+$('cast').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const s = D.sheets[b.dataset.i]; if (!s.img) return; const lb = document.createElement('div'); lb.className = 'lb'; lb.innerHTML = `<img src="${s.img}" alt="">`; lb.onclick = () => lb.remove(); document.body.appendChild(lb); });
+
+/* episode board */
+const E = D.episode;
+if (E.shots.length) {
+  $('epTitle').textContent = E.title.replace(/^EP0?1:\s*/i, 'Episode 1: ');
+  const nSt = E.shots.filter(s => s.still).length, nCl = E.shots.filter(s => s.clip).length;
+  $('epSub').textContent = `${E.shots.length} shots. Stills ${nSt}/${E.shots.length}, clips ${nCl}/${E.shots.length}. The orange card is the mid-video Cantina ad.`;
+  $('shots').innerHTML = E.shots.map(s => {
+    const m = s.line.match(/^([^:"]+?):\s*(.*)$/); const who = m ? m[1] : ''; const line = (m ? m[2] : s.line).replace(/^"|"$/g, '');
+    const cls = /AD/.test(s.section) ? 'ad' : /HOOK/.test(s.section) ? 'hook' : '';
+    const sv = s.still ? 'done' : 'waiting', cv = s.clip ? 'done' : 'waiting';
+    return `<div class="shot ${cls}"><div class="ph">${s.img ? `<img src="${s.img}" alt="Shot ${esc(s.n)} still" loading="lazy">` : ''}<span class="num">${esc(s.n)}</span><span class="sec">${esc(s.section)}</span></div><div class="b"><span class="who">${esc(who)}</span><q>${esc(line)}</q><div class="st"><span class="s-${sv}"><i class="dot"></i>Still</span><span class="s-${cv}"><i class="dot"></i>Clip</span><span>${esc(s.len)} s</span></div></div></div>`;
+  }).join('');
+} else $('epSub').textContent = 'The shot list appears here once scripts/ep01.md exists.';
+
+/* feed */
+const feed = () => { $('feed').innerHTML = D.activity.map(a => `<li><time>${ago(a.t)}</time><span class="k ${a.kind}"></span><span>${esc(a.text)} ${a.ref ? `<code>${esc(a.ref)}</code>` : ''}</span></li>`).join(''); };
+feed();
+$('built').textContent = `Data rebuilt ${ago(D.built_at)} (${new Date(D.built_at).toLocaleString()}). Worker statuses fetched ${clock(D.sessions_at)}. Refreshes about every 15 minutes while production runs.`;
+
+/* ticking */
+const tick = () => { $('clock').textContent = hms((TF || Date.now()) - T0); };
+tick(); setInterval(tick, 1000);
+setInterval(() => { $('pipe').innerHTML = stageHTML(); }, 1000);
+setInterval(feed, 30000);
+
+/* 3D Bot HQ */
+const host = $('scene');
+const start3d = () => {
+  if (!window.THREE) { $('sceneNote').textContent = '3D view could not load; statuses are listed beside it.'; return; }
+  const T = THREE;
+  const R = new T.WebGLRenderer({antialias: true, alpha: true});
+  R.setPixelRatio(Math.min(2, devicePixelRatio || 1));
+  host.prepend(R.domElement);
+  const S = new T.Scene();
+  const cam = new T.PerspectiveCamera(42, 1, 0.1, 400);
+  S.add(new T.HemisphereLight(0x9fc7ff, 0x2a1408, 0.75));
+  const sun = new T.DirectionalLight(0xfff1dd, 1.05); sun.position.set(-8, 10, 6); S.add(sun);
+
+  /* stars */
+  const sg = new T.BufferGeometry(), sp = []; let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  for (let i = 0; i < 900; i++) { const u = rnd() * 2 - 1, th = rnd() * 6.283, r = 120; sp.push(r * Math.sqrt(1 - u * u) * Math.cos(th), r * u, r * Math.sqrt(1 - u * u) * Math.sin(th)); }
+  sg.setAttribute('position', new T.Float32BufferAttribute(sp, 3));
+  S.add(new T.Points(sg, new T.PointsMaterial({color: 0xbfd4ff, size: 0.6, sizeAttenuation: true})));
+
+  /* Jupiter: banded canvas texture */
+  const cv = document.createElement('canvas'); cv.width = 512; cv.height = 256; const g = cv.getContext('2d');
+  const bands = ['#e9d2ad', '#c98a52', '#f1dfc0', '#b46a3a', '#e6c79b', '#d49a62', '#f4e4c8', '#a85d34', '#e7cda4', '#c88f5a', '#efdcbc'];
+  let y = 0; while (y < 256) { const h = 8 + rnd() * 22; g.fillStyle = bands[Math.floor(rnd() * bands.length)]; g.fillRect(0, y, 512, h); y += h; }
+  g.globalAlpha = .25; for (let i = 0; i < 160; i++) { g.fillStyle = bands[i % bands.length]; g.fillRect(0, rnd() * 256, 512, 1 + rnd() * 3); }
+  g.globalAlpha = 1; g.fillStyle = '#b8502c'; g.beginPath(); g.ellipse(360, 168, 34, 16, 0, 0, 6.283); g.fill(); g.fillStyle = '#d27448'; g.beginPath(); g.ellipse(360, 168, 22, 9, 0, 0, 6.283); g.fill();
+  const jup = new T.Mesh(new T.SphereGeometry(9, 48, 32), new T.MeshStandardMaterial({map: new T.CanvasTexture(cv), roughness: 1}));
+  jup.position.set(0, -13.5, -4); jup.rotation.z = 0.12; S.add(jup);
+
+  /* station */
+  const st = new T.Group(); S.add(st);
+  const deck = new T.Mesh(new T.CylinderGeometry(5.2, 5.4, 0.35, 48), new T.MeshStandardMaterial({color: 0x1a2440, metalness: .6, roughness: .45})); st.add(deck);
+  const rim = new T.Mesh(new T.TorusGeometry(5.3, 0.09, 8, 96), new T.MeshBasicMaterial({color: 0x00e5c7})); rim.rotation.x = Math.PI / 2; rim.position.y = 0.18; st.add(rim);
+  const inner = new T.Mesh(new T.TorusGeometry(1.5, 0.05, 8, 64), new T.MeshBasicMaterial({color: 0xff8a3d})); inner.rotation.x = Math.PI / 2; inner.position.y = 0.19; st.add(inner);
+  const dome = new T.Mesh(new T.SphereGeometry(5.6, 32, 16, 0, 6.283, 0, Math.PI / 2), new T.MeshBasicMaterial({color: 0x7fdcff, transparent: true, opacity: 0.05, side: T.DoubleSide, depthWrite: false})); st.add(dome);
+
+  const COL = {working: 0x00e5c7, waiting: 0x3d6bd8, blocked: 0xff4d5e, done: 0x3ddc84};
+  const ring = ['Script Writer', 'QC Checker', 'Image Generator', 'Video Creator', 'Voice & Lip Sync', 'Editor', 'Dashboard'];
+  const pos = {Showrunner: new T.Vector3(0, 0.18, 0)};
+  ring.forEach((n, i) => { const a = i / ring.length * 6.283 - Math.PI / 2; pos[n] = new T.Vector3(Math.cos(a) * 3.6, 0.18, Math.sin(a) * 3.6); });
+  const shell = new T.MeshStandardMaterial({color: 0xe9eef8, metalness: .2, roughness: .35});
+  const visor = new T.MeshStandardMaterial({color: 0x0a1020, metalness: .5, roughness: .2});
+  const bots = [];
+  const makeBot = (name, big) => {
+    const s = botState(name), c = COL[s], b = new T.Group(), k = big ? 1.3 : 1;
+    const body = new T.Mesh(new T.SphereGeometry(0.42, 20, 14), shell); body.scale.set(1, 1.15, 0.9); body.position.y = 0.5; b.add(body);
+    const head = new T.Mesh(new T.SphereGeometry(0.36, 20, 14), shell); head.position.y = 1.18; b.add(head);
+    const v = new T.Mesh(new T.SphereGeometry(0.3, 20, 10, -0.9, 1.8, 0.9, 1.1), visor); v.position.set(0, 1.18, 0.07); b.add(v);
+    const eyeM = new T.MeshBasicMaterial({color: c});
+    [-0.11, 0.11].forEach(x => { const e = new T.Mesh(new T.SphereGeometry(0.05, 8, 6), eyeM); e.position.set(x, 1.2, 0.33); b.add(e); });
+    const ant = new T.Mesh(new T.CylinderGeometry(0.02, 0.02, 0.3, 6), visor); ant.position.y = 1.62; b.add(ant);
+    const bulbM = new T.MeshBasicMaterial({color: c, transparent: true});
+    const bulb = new T.Mesh(new T.SphereGeometry(0.09, 12, 8), bulbM); bulb.position.y = 1.8; b.add(bulb);
+    const haloM = new T.MeshBasicMaterial({color: c, transparent: true, opacity: .55});
+    const halo = new T.Mesh(new T.RingGeometry(0.55, 0.7, 32), haloM); halo.rotation.x = -Math.PI / 2; halo.position.y = 0.02; b.add(halo);
+    if (!big) { const desk = new T.Mesh(new T.BoxGeometry(0.9, 0.5, 0.35), new T.MeshStandardMaterial({color: 0x24314f, metalness: .5, roughness: .5})); desk.position.set(0, 0.25, 0.75); b.add(desk);
+      const scr = new T.Mesh(new T.PlaneGeometry(0.78, 0.42), new T.MeshBasicMaterial({color: c, transparent: true, opacity: .45})); scr.position.set(0, 0.78, 0.82); scr.rotation.x = -0.25; scr.rotation.y = Math.PI; b.add(scr); }
+    b.scale.setScalar(k); b.position.copy(pos[name]); b.lookAt(0, 0.18, 0); if (big) b.rotation.y = 0;
+    if (!big) b.rotateY(Math.PI);
+    st.add(b);
+    const el = document.createElement('div'); el.className = 'lbl s-' + s; el.innerHTML = `<i></i>${esc(name)}`; host.appendChild(el);
+    bots.push({name, s, g: b, bulbM, haloM, el, ph: bots.length * 0.9, y: (big ? 3.4 : 2.15)});
+  };
+  makeBot('Showrunner', true); ring.forEach(n => makeBot(n));
+
+  /* hand-off route and pulses */
+  const route = ['Script Writer', 'QC Checker', 'Image Generator', 'QC Checker', 'Video Creator', 'Voice & Lip Sync', 'Editor', 'QC Checker'];
+  const curves = [];
+  for (let i = 0; i < route.length - 1; i++) {
+    const a = pos[route[i]].clone().setY(1.0), b = pos[route[i + 1]].clone().setY(1.0), m = a.clone().add(b).multiplyScalar(0.5); m.y = 2.2; m.multiplyScalar(1);
+    if (route[i] === 'QC Checker' || route[i + 1] === 'QC Checker') { m.x *= 0.5; m.z *= 0.5; }
+    const cu = new T.QuadraticBezierCurve3(a, m, b); curves.push(cu);
+    st.add(new T.Line(new T.BufferGeometry().setFromPoints(cu.getPoints(30)), new T.LineBasicMaterial({color: 0x00e5c7, transparent: true, opacity: .16})));
+  }
+  const pulses = [0, 1, 2].map(i => { const p = new T.Mesh(new T.SphereGeometry(0.11, 10, 8), new T.MeshBasicMaterial({color: 0x9ffff0})); st.add(p); return {p, off: i / 3}; });
+
+  const v3 = new T.Vector3(); let W = 0, H = 0;
+  const size = () => { W = host.clientWidth; H = host.clientHeight; R.setSize(W, H, false); cam.aspect = W / H; const far = W < 560; cam.position.set(0, far ? 9.5 : 7.2, far ? 15 : 11.5); cam.lookAt(0, -0.6, 0); cam.fov = far ? 46 : 40; cam.updateProjectionMatrix(); };
+  const ro = new ResizeObserver(size); ro.observe(host); size();
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let vis = true; const io = new IntersectionObserver(e => { vis = e[0].isIntersecting; }); io.observe(host);
+  const clk = new T.Clock();
+  const frame = () => {
+    requestAnimationFrame(frame);
+    if (!vis || document.hidden) return;
+    const t = clk.getElapsedTime();
+    if (!still) { st.rotation.y = t * 0.06; jup.rotation.y = t * 0.02; }
+    bots.forEach(b => { const w = b.s === 'working'; const k = w ? 0.55 + 0.45 * Math.sin(t * 3.2 + b.ph) : b.s === 'waiting' ? 0.45 : 1; b.bulbM.opacity = k; b.haloM.opacity = 0.2 + 0.5 * k;
+      if (w && !still) b.g.children[0].position.y = 0.5 + 0.03 * Math.sin(t * 5 + b.ph);
+      v3.set(0, b.y, 0); b.g.localToWorld(v3); v3.project(cam);
+      b.el.style.transform = `translate(${((v3.x + 1) / 2 * W).toFixed(1)}px,${((1 - v3.y) / 2 * H).toFixed(1)}px) translate(-50%,-100%)`; });
+    const L = curves.length;
+    pulses.forEach(q => { const u = ((t * 0.09 + q.off) % 1) * L, i = Math.floor(u); q.p.position.copy(curves[i].getPoint(u - i)); });
+    R.render(S, cam);
+  };
+  frame();
+};
+const s3 = document.createElement('script');
+s3.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+s3.onload = () => { try { start3d(); } catch (e) { $('sceneNote').textContent = '3D view failed: ' + e.message; } };
+s3.onerror = () => { $('sceneNote').textContent = '3D view could not load; statuses are listed beside it.'; };
+document.body.appendChild(s3);
+}
+</script>
