@@ -12,3 +12,5 @@ Pilot ledger: 2 stills × 1 credit = 2, both logged ✅. The pilot cap is 40 for
 **VERDICT: shot 01 PASS · shot 03 PASS on condition** (the Showrunner accepts the band overlap, or uses the one 1-credit retake). Both may go to clips once that's decided.
 
 **Note for the clips gate (Wan 2.7, shot 03, user exception per bible §5):** QC will check that the audio is **our generated chant** (its source logged), with no other voices. The clip runs 5 s and is trimmed to about 2 s in the edit, so the chant line has to land inside the trimmed part.
+
+**Update (2026-12-13):** the Showrunner chose option (a) for shot 03: the band overlap is accepted with no retake, and the Wan prompt adds "the foreground key lunges up-left out of frame". **Shot 03: PASS.** Both pilot stills are cleared for clips. At the clips gate, QC checks that the foreground key really leaves the banner area within the trimmed window.
