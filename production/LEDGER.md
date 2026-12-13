@@ -49,11 +49,9 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Video Creator | pilot v3 | ep01 shot 03 clip rework, locked-off fast swarm (start_image 15558a86, user approved) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 1c072b87-8f69-49df-847f-f0b93891bcbb |
 | 2026-12-13 | Video Creator | pilot v3 | ep01 shot 01 clip RESUBMIT (c3e7f13e stuck 20+ min; user approved) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 845e9b67-3249-481e-9437-da0a29271ac7 |
 | 2026-12-13 | Video Creator | pilot v3 | NOTE: c3e7f13e finally completed (~11:40) and was charged, no refund (Higgsfield transactions: Veo -16 at 10:43:33). Output OFF-MODEL (wrong suit: blue stripes and extra patches, no JUPITER ONE patch; dark corridor). Not used. Shot 01 total spend 32 cr. | veo3_1 | 0 (already counted above) | c3e7f13e-08d7-4abc-984e-22b0f4019c67 |
-<<<<<<< Updated upstream
 | 2026-12-13 | Voice | voice | EP01 s01 redo on new clip 845e9b67 → Oalgo voice (user-approved EP01 voice set) | voice_change (element 73867e00) | 1 | ba5af3df-0cdf-4f5b-9bfa-c52e6f05b3d3 |
 | 2026-12-13 | Voice | voice | EP01 V.O. shot 05 "I was nine. I picked a planet." (user-approved EP01 voice set) | elevenlabs_v4_turbo (element 73867e00) | 0.15 | ce742d94-f2f7-4ff8-a357-d26fe01716f7 |
 | 2026-12-13 | Voice | voice | EP01 V.O. shot 07 "They laughed. I kept looking up." | elevenlabs_v4_turbo (element 73867e00) | 0.15 | 4418bea3-1e59-4c56-bca4-5778d5d1355e |
-=======
 | 2026-12-13 | Image Generator | ep01 stills | shot 02 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 6813a52f-bf63-4ec2-8e36-e04bc3ad4424 |
 | 2026-12-13 | Image Generator | ep01 stills | shot 05 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 7fe6a6ba-51c2-4bc4-b8b9-17482aa5f526 |
 | 2026-12-13 | Image Generator | ep01 stills | shot 06 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 2bcd0251-d8b6-4067-9cad-3f08fb60a8fb |
@@ -85,4 +83,3 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Image Generator | ep01 stills retake | shot 14 (real helmet instead of cardboard) | gpt_image_2 | 1.25 | 547487be-7048-482b-a580-b71ff68c6318 |
 | 2026-12-13 | Image Generator | ep01 stills retake | shot 17 (key faces in watermark band) | gpt_image_2 | 1.25 | 9bd2173a-2b65-4c83-bb84-2bfb9c85902b |
 | 2026-12-13 | Image Generator | ep01 stills retake | shot 22 (key faces in watermark band) | gpt_image_2 | 1.25 | 55234d90-1efd-44da-be56-4c97897b51a1 |
->>>>>>> Stashed changes
