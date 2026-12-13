@@ -109,6 +109,11 @@ LOOKS = {
     "night":     "eq=saturation=0.85:brightness=-0.03,colorbalance=rs=-0.04:bs=0.06:rm=-0.02:bm=0.03",  # cool, a touch darker
     "alarm":     "eq=contrast=1.08:saturation=1.08,colorbalance=rm=0.04:bm=-0.02",                       # punchier reds for the chase
     "warm":      "colorbalance=rm=0.03:gm=0.01:bm=-0.03",
+    # red-alert chase: darker/contrastier, red-pushed shadows+mids, a 3 Hz red strobe pulse, heavy vignette
+    "red_alert": "eq=contrast=1.12:saturation=1.15:gamma=0.97,"
+                 "colorbalance=rs=0.10:bs=-0.03:rm=0.06:gm=-0.015:bm=-0.03:rh=0.02:bh=-0.02,"
+                 "eq=gamma_r='1.08+0.10*sin(2*PI*3*t)':eval=frame,"
+                 "vignette=angle=PI/4.6",
     "none":      "",
 }
 

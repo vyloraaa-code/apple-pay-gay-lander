@@ -65,7 +65,7 @@
       "id": "S03",
       "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_105701_1c072b87-8f69-49df-847f-f0b93891bcbb.mp4",
       "in": 0.0,
-      "out": 1.8,
+      "out": 1.5,
       "text": "Keys! Keys! Keys!",
       "speech": [
         [
@@ -80,19 +80,19 @@
         ],
         [
           0.82,
-          1.8,
+          1.5,
           "Keys!"
         ]
       ],
-      "_note": "Veo 1c072b87 (supersedes d5ba14d9): locked-off fast swarm; sharpest screaming key in the first ~0.5 s. Trim from frame 0, 1.8 s. Push-in 1.12->1.3 keeps key faces readable. Meme chant laid in (user decision, risk accepted): source 0.15-1.95 = the three 'Keys!'.",
+      "_note": "Veo 1c072b87, USER APPROVED + QC PASS. QC trim 0.0-1.5. Meme chant (user decision, risk accepted) from source 0.15 s. In the full episode set the chant duration to 1.8 so the 3rd 'Keys!' tails into S04; in this pilot S03 is the last shot, so it fades out by 1.5. Grade per QC: red_alert (strobe pulse, vignette, contrast).",
       "sfx": [
         {
           "path": "../voice/keys_chant_meme.mp3",
           "at": 0.0,
           "offset": 0.15,
-          "duration": 1.8,
+          "duration": 1.5,
           "volume": 1.0,
-          "fade": 0.08
+          "fade": 0.2
         },
         {
           "path": "sfx/keys_jingle.wav",
@@ -100,12 +100,12 @@
           "volume": 0.3
         }
       ],
-      "look": "alarm",
+      "look": "red_alert",
       "lock": true,
       "volume": 0.35,
       "zoom": [
-        1.12,
-        1.3
+        1.1,
+        1.25
       ]
     }
   ],
