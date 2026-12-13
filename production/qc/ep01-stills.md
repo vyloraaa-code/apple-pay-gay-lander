@@ -14,3 +14,15 @@ Pilot ledger: 2 stills × 1 credit = 2, both logged ✅. The pilot cap is 40 for
 **Note for the clips gate (Wan 2.7, shot 03, user exception per bible §5):** QC will check that the audio is **our generated chant** (its source logged), with no other voices. The clip runs 5 s and is trimmed to about 2 s in the edit, so the chant line has to land inside the trimmed part.
 
 **Update (2026-12-13):** the Showrunner chose option (a) for shot 03: the band overlap is accepted with no retake, and the Wan prompt adds "the foreground key lunges up-left out of frame". **Shot 03: PASS.** Both pilot stills are cleared for clips. At the clips gate, QC checks that the foreground key really leaves the banner area within the trimmed window.
+
+---
+
+## Pilot stills v3 (the user's redesign), 2026-12-13. The earlier pilot clips c92532ae and 594a7e0f are superseded.
+| Shot | Job ID | Result | Findings |
+|---|---|---|---|
+| **01** | 646703fc | ✅ **PASS** | The v3 Oalgo (stocky, not swollen) screaming and diving toward the lens down the new **white padded zero-G corridor** with red beacons. Suit: blue ring, flag on the left arm, two-button box, gloves ✅. The patch is the orange rocket design ✅. Its bottom text is a garbled "KUBA", meant to be "NASA". It's illegible at phone size, so it's acceptable here, but see the prompt fix in char-sheets v3. v3 brass keys swarm behind and around him ✅. **Watermark:** only his boot is behind the banner. The blurred foreground keys sit at the far left and right, outside the band ✅. |
+| **03** | 65f23710 | ✅ **PASS** | The v3 brass skeleton keys, with large screaming Oalgo faces in the ornate bows, lunge through the white corridor ✅. **Watermark:** the blurred foreground key's face is at the left edge, outside the band ✅. Only the shaft and bit of the small center key pass behind the banner, and no faces ✅. Better than the old 03. |
+
+Ledger: both stills are logged at 1 credit each ✅. **Pilot spend so far: 27.5 of 40** (including the 23.5 already spent on the now-superseded clips). Re-rendering both pilot clips would add about 16 + 7.5 = 23.5, for a total of about 51, which is **over the 40 pilot cap**. That needs the user's OK, or a re-render of only one clip (shot 01 on Veo, for 43.5). The Showrunner has said the user decides.
+
+**Note for the Writer (continuity):** bible §3 now sets the main set as a **zero-G** corridor, and still 01 shows Oalgo floating and diving. The script's wording ("sprints", "runs", and fix E, which made the crew stand instead of float) is from before that. Decide on one rule, zero-G everywhere or artificial gravity, and align the action lines before the full stills batch, or the continuity will jump between shots.

@@ -121,3 +121,15 @@ QC compared it with Oalgo sheet 4963a161 and photo ea7ff3c7. It's logged at 1.75
 
 ## Sheet gate: COMPLETE ✅
 Oalgo 4963a161 · Keys 70a1ba6b · Sanana Bex a3f85761 · Piegengoo 67b414c0 · Kid Oalgo 6a2e0439. All shots may go to stills.
+
+---
+
+# GATE: user redesign v3 (2026-12-13; bible §3 updated)
+| Item | Job ID | Result | Findings |
+|---|---|---|---|
+| **Oalgo sheet v3** | 86fb4697 | ✅ **PASS**, with one fix to the prompts | A stocky, natural build with a full face that is **not swollen**, per the user's direction. The face keeps the signature features of photo ea7ff3c7 (bald dome, broad nose, full closed-lip pout, small warm brown eyes, tan-brown skin), so it reads as the same man, toned down as asked. There's one face (the left panel is headless) ✅. Blue ring ✅, flag on the left arm ✅, two-button box ✅. ⚠️ **The patch says "NASA"** under the art. NASA is a real agency, and its name or insignia in a paid campaign implies an endorsement (rule 9: no other brands). **Fix:** every suited still prompt must say the patch has "only the words JUPITER ONE, no other text, no NASA", and should keep attaching the v2 master-patch sheet 4963a161, which has no NASA text. No retake of the sheet is needed. |
+| **Keys v3** | a7758d46 | ✅ **PASS** (soft note) | Slim antique brass skeleton keys with ornate bows and a skin-toned Oalgo face in each bow, swarming down a white padded corridor with red beacons, exactly as described ✅. *Soft:* the faces in the bows are **puffier**, closer to the v2 and photo Oalgo than to the v3 sheet. Fine for a screaming caricature, but stills should attach the v3 Oalgo sheet when the faces are large (as in 03). |
+| **Kid Oalgo** (vs v3) | 6a2e0439 | ✅ **still PASS** | Side by side with the v3 face: the same eyes, nose and closed-lip pout, and the same skin family (the kid is a shade lighter). His cheeks and jaw are puffier, which reads as baby fat on a child. **He reads as young v3 Oalgo. No retake needed.** |
+
+# Pilot stills v3, with the banner composited (see `ep01-stills.md`)
+Recorded in ep01-stills.md.
