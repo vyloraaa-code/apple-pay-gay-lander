@@ -57,3 +57,6 @@ QC treats these as waivers. It does **not** re-fail the items they cover, but th
 2. **Bible §3** still says the Keys "whisper 'turn me…'" and are "cloned from the @keyalgo Cantina voice". The Showrunner should update it to match the episode decision (no Keys voice in EP01, the chant as SFX), or mark it as per-episode, so later stages don't add whispers back.
 
 EP01 SCRIPT stays **PASS**.
+
+## Waiver recorded (2026-12-13): the meme chant audio
+**User decision (bible §3):** the Keys use the original meme chant audio (media 81dab365). The copyright risk was explained and accepted. This supersedes QC's earlier condition that the chant SFX had to be our own audio. QC won't fail clips or the final cut for it, but it stays noted as an accepted risk in the final pre-post report.
