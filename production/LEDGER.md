@@ -110,3 +110,4 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Video Creator | ep01 | shot 17 clip (start_image 9bd2173a) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 313b98db-1b97-488d-8def-c75172dc3e74 |
 | 2026-12-13 | Video Creator | ep01 | shot 22 clip (start_image 55234d90) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 86f96d48-109e-40e6-a6b9-f54ba3200338 |
 | 2026-12-13 | Image Generator | ep01 stills retake | shot 26 (QC fail: Saturn patch) | gpt_image_2 | 1.25 | 9f0fedb3-c200-4d05-b6c0-7e65ba1a612c |
+| 2026-12-13 | Video Creator | ep01 | shot 26 clip (start_image 9f0fedb3) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 7c951112-0893-4439-a4a3-d86cea346d44 |
