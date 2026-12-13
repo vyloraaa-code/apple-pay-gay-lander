@@ -66,3 +66,15 @@ Method: full-resolution frames at several points in time, side by side and cropp
 | **Trim** | ✅ | The Video Creator's **0.0–1.3 s** is right. 1.3 s is a bit under the bible's average of about 1.8 s, but this is a fast hook beat and the chant carries it. Don't go past about 1.4 s, where the center key starts its swing. |
 
 **VERDICT: PASS** (trim 0.0–1.3 s).
+
+## Shot 03 rework clip: 1c072b87 (veo3_1, 4 s, start_image 15558a86), 2026-12-13. Replaces d5ba14d9.
+**Technical:** 720×1280, 24 fps, 4.0 s. No text ✅.
+| Check | Result | Findings |
+|---|---|---|
+| **No speech** | ✅ | Whisper finds no real speech. The only output is four zero-length junk tokens at 4.00 s ("bit of a quick", confidence 0.04–0.73), which is a typical Whisper hallucination on the end of the noise. The audio is whooshes and rattle. |
+| **Faces at trim length** | ⚠️ acceptable | 0.00–0.33 s: the hero key's screaming Oalgo face is **sharp and clearly readable**, coming straight at the lens. About **0.4–0.55 s: it hits the lens as a huge blurred scream**, which is a strong jump moment. From about 0.6 s the stream becomes many **small** keys; some faces are still readable at 0.8–1.4 s (screaming bows, left and center), but they're small. So the Video Creator is right that the *big* face is only in the first ~0.5 s. In a ~1.5 s hook that's enough: face, lens hit, then the swarm, the same grammar the meme uses. |
+| **Speed and chase** | ✅ | The camera is locked off and the keys stream nonstop with no hover or pause. That matches the user's rework. |
+| **Look: "flat white"** | ⚠️ for the Editor | The corridor is lit mostly white and the red is limited to the beacons, so it's less red than the still. **Fix in the edit, not a retake:** a red alarm strobe and pulse plus a slight vignette and contrast over the shot, the same treatment as the chase shots 01 and 25 for continuity. |
+| **Watermark band** | ✅ | The lens-hit face crosses the band for about 2 frames (about 0.08 s, fully blurred). That's a fly-by, not a held face, so it's acceptable. Everything else in the band is floor or small keys. |
+
+**Recommended trim: 0.0–1.5 s** (the sharp face, the lens hit, then about 1 s of swarm under the chant). **VERDICT: PASS**, with the Editor's red grade.
