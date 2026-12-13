@@ -58,7 +58,8 @@
       "audio": {
         "path": "../voice/ep01_s01_oalgo_vc.wav",
         "offset": 0.0
-      }
+      },
+      "look": "alarm"
     },
     {
       "id": "S03",
@@ -91,7 +92,14 @@
           "at": 0.0,
           "volume": 0.3
         }
-      ]
+      ],
+      "look": "alarm",
+      "lock": true
     }
-  ]
+  ],
+  "grade": {
+    "strength": 1.0,
+    "grain": 5,
+    "vignette": true
+  }
 }

@@ -6,6 +6,7 @@ The Editor keeps its edit decision lists and ffmpeg scripts here. Rendered video
 | File | What it does |
 |---|---|
 | `assemble.py` | Builds an episode from a JSON edit list: download → trim → normalize to 1080x1920 at 30 fps → hard-cut concat → one-word captions → ransom title cards → watermark → music/SFX mix → H.264/AAC mp4. |
+| `cuts.py` | Suggests tight in/out points from each clip's speech (reference rhythm: ~1.8 s shots, line starts at once); `--apply` writes them, plus word-timed `speech` segments, into the edit list. |
 | `fx.py` | Animated overlays for the bible §4b ad beats: the 3-2-1 countdown circle, the "PART 2?" fly-in, and the screen/banner paste-over (fixed, keyframed or auto-tracked 4-point warp). |
 | `make_sfx.py` → `sfx/*.wav` | Our own synthesized SFX library (alarm, whoosh, boom, hatch, rumble, shutter, countdown beeps, key jingle, riser). 0 credits, no license risk. |
 | `stems/` | Audio prepared for the Voice session, e.g. the normalized dialogue cut from a clip before the Oalgo voice swap. |
@@ -75,6 +76,18 @@ Relative paths resolve against the JSON file's folder. Times are seconds.
 - **Watermark** (bible §4b-A) is centred horizontally, ~40% of the width (432 px), centred at 75% of the frame height, from `start` (default 0 s) to the last frame. Alpha is preserved, so there are no black corners. Rule 5 needs it visible by 5 s; keep `start` at 0.
 - **Music** loops if shorter than its cue, fades in and out, and by default ducks under dialogue (sidechain compression). Set `"duck": false` for stingers. Use a list of cues for orchestral swells or a suspense drone.
 - Audio is mixed without normalization and then peak-limited at -0.4 dBFS.
+
+## Movie look and pacing (user direction, 2026-12-13)
+```jsonc
+"grade": { "strength": 1.0, "grain": 5, "vignette": true },   // global light film grade + luma grain; omit for none
+"pacing": { "avg": 1.8, "max": 5.2, "line_start": 0.5 },        // optional; these are the defaults (from the reference)
+// per shot:
+"look": "alarm",   // flashback | night | alarm | warm | none: a per-scene grade so one scene's clips match
+"lock": true       // cuts.py leaves this shot's in/out alone (chant, action, SFX-only shots)
+```
+- The grade runs on the picture **before** paste-overs, captions, titles and the watermark, so the app screen and banner stay pixel-exact.
+- After every render `assemble.py` prints a **pacing report** and warns when the average shot is over ~1.8 s × 1.25, a shot runs over 5.2 s, or a line starts later than 0.5 s into its shot.
+- Workflow for a tight cut: fill `epNN.json` with clips → `python3 production/edit/cuts.py production/edit/epNN.json` (check the bursts it prints) → `--apply` → render → read the pacing report. Lock any shot where ambience, screams or the chant fool the speech detector.
 
 ## Ad-beat effects (`fx`, bible §4b)
 Shot-level list. `at` is seconds from the start of that shot. An effect may run past the shot's end into the next shots; the countdown does this across the 2-shot phone ad. Coordinates are in the 1080x1920 output frame.

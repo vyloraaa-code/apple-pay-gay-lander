@@ -100,9 +100,38 @@ UPSCALE_SHARPEN = "unsharp=5:5:0.45:5:5:0.0"
 NORM_A = f"aresample={SR},aformat=sample_fmts=fltp:channel_layouts=stereo,apad"
 
 
+# ---------------------------------------------------------------- film look
+# Per-shot scene looks (applied to the shot only, before the global grade). Light touch on purpose:
+# Veo is already prompted for a cinematic grade; these keep scenes consistent across clips.
+LOOKS = {
+    "flashback": "eq=saturation=0.78:gamma=1.04:contrast=0.95,colorbalance=rs=0.05:gs=0.02:bs=-0.04:rh=0.06:gh=0.03:bh=-0.05,"
+                 "curves=all='0/0.06 0.5/0.52 1/0.95'",                         # warm, faded, lifted blacks
+    "night":     "eq=saturation=0.85:brightness=-0.03,colorbalance=rs=-0.04:bs=0.06:rm=-0.02:bm=0.03",  # cool, a touch darker
+    "alarm":     "eq=contrast=1.08:saturation=1.08,colorbalance=rm=0.04:bm=-0.02",                       # punchier reds for the chase
+    "warm":      "colorbalance=rm=0.03:gm=0.01:bm=-0.03",
+    "none":      "",
+}
+
+
+def film_grade(cfg: dict) -> str:
+    """Global light film grade: gentle S-contrast, teal shadows / warm highlights, soft vignette, fine grain."""
+    strength = float(cfg.get("strength", 1.0))
+    k = lambda v: round(v * strength, 4)
+    parts = [
+        f"eq=contrast={1 + k(0.05)}:saturation={1 - k(0.05)}",
+        f"colorbalance=rs={-k(0.03)}:gs={-k(0.005)}:bs={k(0.035)}:rh={k(0.03)}:gh={k(0.01)}:bh={-k(0.03)}",
+    ]
+    if cfg.get("vignette", True):
+        parts.append("vignette=angle=PI/5.5:mode=forward")
+    grain = float(cfg.get("grain", 5))
+    if grain > 0:
+        parts.append(f"noise=c0s={grain}:c0f=t+u:c1s=0:c2s=0")  # luma-only temporal grain, like film
+    return ",".join(parts)
+
+
 # ---------------------------------------------------------------- segments
 def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gain: float,
-                lufs: float | None = None, audio: tuple[Path, float] | None = None) -> None:
+                lufs: float | None = None, audio: tuple[Path, float] | None = None, look: str = "none") -> None:
     """audio=(file, offset): replace the clip's sound with `file` (e.g. the voice-swapped line),
     where `offset` is the clip time at which the file starts (a 0-3 s stem cut from the clip = 0)."""
     dur = t_out - t_in
@@ -130,6 +159,10 @@ def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gai
         af = f"{ln}volume={gain},{NORM_A}"
     vstream = next(x for x in probe(src)["streams"] if x["codec_type"] == "video")
     vf = NORM_V + (f",{UPSCALE_SHARPEN}" if int(vstream["height"]) < H else "")
+    if look not in LOOKS:
+        raise SystemExit(f"unknown look {look!r}; choose from {sorted(LOOKS)}")
+    if LOOKS[look]:
+        vf += "," + LOOKS[look] + ",format=yuv420p"
     cmd += ["-map", "0:v:0", "-map", amap, "-vf", vf, "-af", af, "-t", f"{dur:.3f}",
             *ENC_V, *ENC_A, str(out)]
     run(cmd)
@@ -252,6 +285,7 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
     overlays: list[tuple[Path, float, float, dict]] = []  # (png, start, end, cfg)
     sfx: list[tuple[Path, float, float]] = []             # (file, global time, volume)
     anims: list[tuple[str, Path, str, str, float]] = []   # (layer, frames dir, x expr, y expr, global start)
+    shot_lens: list[tuple[str, float, float | None]] = []  # (id, duration, line start) for the pacing report
     t = 0.0
     dialogue_gain = float(edl.get("dialogue_volume", 1.0))
 
@@ -293,7 +327,8 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
                     dialogue_gain * float(shot.get("volume", 1.0)),
                     float(shot["lufs"]) if "lufs" in shot else None,
                     (fetch(shot["audio"]["path"], base, cache), float(shot["audio"].get("offset", 0.0)))
-                    if shot.get("audio") else None)
+                    if shot.get("audio") else None,
+                    shot.get("look", "none"))
         d = duration(seg)
         segments.append(seg)
         seg_dur.append(d)
@@ -313,6 +348,9 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
                     captions.append((t + s0 + k * step, t + s0 + (k + 1) * step, w))
         for s in shot.get("sfx", []):
             sfx.append((fetch(s["path"], base, cache), t + float(s.get("at", 0)), float(s.get("volume", 0.8))))
+        sp0 = shot.get("speech")
+        first = (sp0[0][0] if sp0 and isinstance(sp0[0], list) else (sp0[0] if sp0 else (0.0 if words else None)))
+        shot_lens.append((sid, d, None if first is None else float(first)))
         for k, e in enumerate(shot.get("fx", [])):
             anims.append(render_fx(e, seg, d, t, work / f"fx_{i:03d}_{k}", base, cache, sid))
         print(f"  shot  {sid:6} {d:5.2f}s @ {t:6.2f}  {len(words):2d} words  {text[:40]!r}"
@@ -353,7 +391,11 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
             vlast = f"v{lbl}"
             n += 1
 
-    add_anims("under")  # screen/banner paste-overs sit under captions
+    grade = edl.get("grade")
+    if grade:
+        fc.append(f"[{vlast}]{film_grade(grade if isinstance(grade, dict) else {})}[vg]")
+        vlast = "vg"
+    add_anims("under")  # screen/banner paste-overs sit under captions (and are NOT graded: exact brand pixels)
     fc.append(f"[{vlast}]{ass_opt}[v0]")
     vlast = "v0"
 
@@ -445,7 +487,27 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
         shutil.rmtree(work, ignore_errors=True)
 
     verify(out, total, len(edl["shots"]), len(captions))
+    pacing_report(edl, shot_lens)
     return out
+
+
+def pacing_report(edl: dict, shot_lens: list[tuple[str, float, float | None]]) -> None:
+    """Warn against the reference rhythm: ~1.8 s average shot, <=5.2 s longest, line starts within 0.5 s."""
+    pc = edl.get("pacing", {})
+    target, longest, start_max = float(pc.get("avg", 1.8)), float(pc.get("max", 5.2)), float(pc.get("line_start", 0.5))
+    lens = [d for _, d, _ in shot_lens]
+    avg = sum(lens) / max(1, len(lens))
+    print(f"pacing: avg shot {avg:.2f}s (target ~{target}s), longest {max(lens):.2f}s, {len(lens)} shots")
+    warn = []
+    if avg > target * 1.25:
+        warn.append(f"average {avg:.2f}s is slow vs ~{target}s")
+    for sid, d, st in shot_lens:
+        if d > longest:
+            warn.append(f"{sid} is {d:.2f}s (> {longest}s)")
+        if st is not None and st > start_max:
+            warn.append(f"{sid}: line starts at {st:.2f}s (> {start_max}s); move 'in' later")
+    for w in warn:
+        print(f"  PACING WARNING: {w}")
 
 
 def verify(out: Path, expected: float, n_shots: int, n_words: int) -> None:
