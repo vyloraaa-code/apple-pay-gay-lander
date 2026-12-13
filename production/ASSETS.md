@@ -27,8 +27,9 @@
 ## Shot stills (Image Generator)
 | Ep | Shot | Job ID | Status |
 |---|---|---|---|
+| 01 | **03 (pilot FINAL v2, gpt_image_2, fast chase)** | 15558a86-779b-4c65-a36b-71f3cde65d11 | CURRENT. Keys v3 + ea7ff3c7. The swarm streaks at the lens with radial motion blur from floor level. All faces are above the band, which holds only the lead key's shaft and the floor. Pass. |
 | 01 | **01 (pilot FINAL, gpt_image_2)** | 5338b6f4-2c35-48d1-8049-b2277f748e54 | CURRENT. Running with normal gravity; Oalgo 4963a161 + Keys v3 a7758d46. The watermark band holds only his boot and the floor. Pass. |
-| 01 | **03 (pilot FINAL, gpt_image_2)** | 6d8b98c1-4643-47ed-a23f-a5c26fbcf137 | CURRENT. All 5 key faces sit in the top 45% of the frame; the band holds only a blurred shaft and the floor. Pass. |
+| 01 | 03 (pilot, gpt_image_2, posed: SUPERSEDED) | 6d8b98c1-4643-47ed-a23f-a5c26fbcf137 | User said it looked random and slow. All 5 key faces sit in the top 45% of the frame; the band holds only a blurred shaft and the floor. Pass. |
 | 01 | 01 (pilot, gpt_image_2, floating: REJECTED) | 34507c44-d721-4283-bf2b-52c9c1bf25b1 | Rejected (gravity rule). (user switched stills to GPT Image 2). Refs: Oalgo 4963a161 + Keys v3 a7758d46. Pass: face and build match the sheet. |
 | 01 | 03 (pilot, gpt_image_2, face in band: REJECTED) | ad481d26-eefc-4138-a8ab-3ac1136901ce | Rejected by QC.. Refs: Keys v3 a7758d46 + ea7ff3c7. Pass. Note: the lower-right key's face edges into the watermark band. |
 | 01 | 01 (pilot v3, gpt_image_2_6, ALTERNATE) | 34b67a83-70c0-4490-bad8-1562b2f084c2 | Alternate. Refs: Oalgo sheet v2 4963a161 + Keys v3 a7758d46. Pass: matches the sheet. The watermark band holds only his knee and boot. |
