@@ -196,7 +196,12 @@
           1.48,
           "door?!"
         ]
-      ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s02_8738a8db_piegengoo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
     },
     {
       "id": "S03",
@@ -465,7 +470,12 @@
           3.58,
           "Told y'all I'd make it."
         ]
-      ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s09_ed7a895e_oalgo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
     },
     {
       "id": "S10",
@@ -549,7 +559,12 @@
           3.24,
           "Cantina."
         ]
-      ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s10_66849c59_piegengoo_vc.wav",
+        "offset": 0.08
+      },
+      "lufs": -16
     },
     {
       "id": "S11",
@@ -578,7 +593,12 @@
           1.58,
           "Cantina!"
         ]
-      ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s11_4714920f_piegengoo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
     },
     {
       "id": "S12",
@@ -721,7 +741,12 @@
           3.04,
           "it."
         ]
-      ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s14_c97c4725_oalgo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
     },
     {
       "id": "S15",
@@ -769,7 +794,12 @@
           1.4,
           "fr."
         ]
-      ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s15_b0e94146_piegengoo_vc.wav",
+        "offset": 0.26
+      },
+      "lufs": -16
     },
     {
       "id": "S16",
@@ -928,7 +958,12 @@
           2.22,
           "Cuh Bex? What you doing?!"
         ]
-      ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s20_21caa4bf_piegengoo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
     },
     {
       "id": "S21",
@@ -1070,7 +1105,12 @@
           2.9,
           "DO?!"
         ]
-      ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s23_13c02567_oalgo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
     },
     {
       "id": "S24",
@@ -1131,7 +1171,12 @@
           1.14,
           "Piegengoo RUN!"
         ]
-      ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s25_ce6a6f08_oalgo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
     },
     {
       "id": "S26",
@@ -1240,7 +1285,12 @@
           1.96,
           "box"
         ]
-      ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s27a_85e4396b_oalgo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
     },
     {
       "id": "S27b",
@@ -1283,7 +1333,12 @@
           1.14,
           "Bex."
         ]
-      ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s27b_f0923073_oalgo_vc.wav",
+        "offset": 0.2
+      },
+      "lufs": -16
     },
     {
       "id": "S28",
@@ -1382,7 +1437,12 @@
           2.82,
           "Cantina!"
         ]
-      ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s29_9e8441b3_oalgo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
     }
   ]
 }
