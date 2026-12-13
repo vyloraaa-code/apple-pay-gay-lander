@@ -38,4 +38,9 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Image Generator | pilot | ep01 shot 01 still retake (new refs) | gpt_image_2_6 (9:16, 1k, medium) | 1 | 646703fc-02e2-4199-8482-8eeff202aa77 |
 | 2026-12-13 | Image Generator | pilot | ep01 shot 03 still retake (new refs) | gpt_image_2_6 (9:16, 1k, medium) | 1 | 65f23710-6edc-4a1e-89a1-4204a4dc257f |
 | 2026-12-13 | Image Generator | pilot | ep01 shot 01 still v3 (Oalgo sheet v2 4963a161 + Keys v3), user-approved redo | gpt_image_2_6 (9:16, 1k, medium) | 1 | 34b67a83-70c0-4490-bad8-1562b2f084c2 |
+<<<<<<< Updated upstream
 | 2026-12-13 | Voice | voice | EP01 shot 01 line "Help! The keys are chasing me!" → Oalgo voice (user-approved) | voice_change (element 73867e00) | 1 | 67af44d9-6078-41f8-a81b-c02fa0540022 |
+=======
+| 2026-12-13 | Image Generator | pilot | ep01 shot 01 still on gpt_image_2 (user asked for GPT Image 2) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 34507c44-d721-4283-bf2b-52c9c1bf25b1 |
+| 2026-12-13 | Image Generator | pilot | ep01 shot 03 still on gpt_image_2 (user asked for GPT Image 2) | gpt_image_2 (9:16, 1k, medium) | 1.25 | ad481d26-eefc-4138-a8ab-3ac1136901ce |
+>>>>>>> Stashed changes

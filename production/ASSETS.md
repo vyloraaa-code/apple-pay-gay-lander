@@ -22,12 +22,16 @@
 
 > Patch rule for stills (user decision 2026-12-13): the sheets are NOT regenerated for the patch. Every shot-still prompt with a suit adds: "the round chest patch is the master JUPITER ONE patch: an orange disc with a small rocket, cream border, the words JUPITER ONE, no rings and no Saturn." This matters most for Piegengoo, whose sheet shows a Saturn.
 
+> Still model (user decision 2026-12-13): `gpt_image_2` (GPT Image 2), 9:16, 1k, medium, about 1.25 cr, references with role `image`.
+
 ## Shot stills (Image Generator)
 | Ep | Shot | Job ID | Status |
 |---|---|---|---|
-| 01 | **01 (pilot v3)** | 34b67a83-70c0-4490-bad8-1562b2f084c2 | CURRENT. Refs: Oalgo sheet v2 4963a161 + Keys v3 a7758d46. Pass: matches the sheet. The watermark band holds only his knee and boot. |
+| 01 | **01 (pilot, gpt_image_2)** | 34507c44-d721-4283-bf2b-52c9c1bf25b1 | CURRENT (user switched stills to GPT Image 2). Refs: Oalgo 4963a161 + Keys v3 a7758d46. Pass: face and build match the sheet. |
+| 01 | **03 (pilot, gpt_image_2)** | ad481d26-eefc-4138-a8ab-3ac1136901ce | CURRENT. Refs: Keys v3 a7758d46 + ea7ff3c7. Pass. Note: the lower-right key's face edges into the watermark band. |
+| 01 | 01 (pilot v3, gpt_image_2_6, ALTERNATE) | 34b67a83-70c0-4490-bad8-1562b2f084c2 | Alternate. Refs: Oalgo sheet v2 4963a161 + Keys v3 a7758d46. Pass: matches the sheet. The watermark band holds only his knee and boot. |
 | 01 | 01 (pilot v2, REJECTED) | 646703fc-02e2-4199-8482-8eeff202aa77 | Built from the rejected Oalgo v3 sheet. Do not use. |
-| 01 | **03 (pilot v2)** | 65f23710-6edc-4a1e-89a1-4204a4dc257f | CURRENT. Refs: Keys v3 a7758d46 + ea7ff3c7. Pass, with a note: the blurred foreground key on the lower left reaches slightly into the watermark band. |
+| 01 | 03 (pilot v2, gpt_image_2_6, ALTERNATE) | 65f23710-6edc-4a1e-89a1-4204a4dc257f | Alternate. Refs: Keys v3 a7758d46 + ea7ff3c7. Pass, with a note: the blurred foreground key on the lower left reaches slightly into the watermark band. |
 | 01 | 01 (pilot v1, SUPERSEDED) | 54bdb754-1907-4fb2-9c5d-6e62904557a2 | Image Gen review: pass. Refs: Oalgo sheet 4963a161 + Keys 70a1ba6b. Watermark band shows only his legs. |
 | 01 | 03 (pilot v1, SUPERSEDED) | 30ec83cd-e82d-4e5b-928f-09df33b972d4 | Image Gen review: pass, with a note: the blurred foreground key on the left reaches slightly into the watermark band. Refs: Keys 70a1ba6b + Oalgo photo ea7ff3c7. |
 
