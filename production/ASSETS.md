@@ -49,7 +49,8 @@
 | 01 | 23 | 8e3f591b-c9ec-4059-b55b-d439a4becf4d | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
 | 01 | 24 | 52345d9b-9ed2-43c8-9010-baf5443b0602 | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
 | 01 | 25 | 6a726574-bce0-4dc3-91a4-2a63e2c8855b | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
-| 01 | 26 | fa525d1d-eef4-47b0-b6a4-bbc8402f710e | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 26 | 9f0fedb3-c200-4d05-b6c0-7e65ba1a612c | CURRENT, gpt_image_2. Retake after QC fail (was fa525d1d, Saturn patch); rocket patch now. Pass. |
+| 01 | 26 (REJECTED) | fa525d1d-eef4-47b0-b6a4-bbc8402f710e | QC fail: Saturn patch. Do not use. |
 | 01 | 27a | 07ce0df2-bfd4-41b3-b5ae-8101addcdf5d | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
 | 01 | 27b | fa906130-2b4f-4442-aa3d-770a58262984 | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
 | 01 | 28 | a76d3f39-6fe2-4133-a903-23e6bcd3f428 | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
@@ -68,6 +69,10 @@
 ## Video clips (Video Creator)
 | Ep | Shot | Job ID | Length | Status |
 |---|---|---|---|---|
+| 01 | 11 | 4714920f-dc55-4ff0-803d-f782616d0bec | 4 s | veo3_1 720x1280, start_image a510e458. Video Creator frame check: AD b: Piegengoo grins with the Cantina app phone steady beside his face. NOTE: the phone vanishes at ~3.5 s; trim ≤3.3 s. Audio and line: QC to check. PENDING QC |
+| 01 | 14 | c97c4725-2300-494a-81ed-59d5e02f9ede | 4 s | veo3_1 720x1280, start_image 547487be. Video Creator frame check: Oalgo hugs the old helmet in front of the Jupiter window, crying (tears subtle at this size). NOTE: the helmet slips at ~3.5 s; trim ≤3.3 s. Audio and line: QC to check. PENDING QC |
+| 01 | 17 | 313b98db-1b97-488d-8def-c75172dc3e74 | 4 s | veo3_1 720x1280, start_image 9bd2173a. Video Creator frame check: Slow push along the hull covered in keys, Jupiter below. On model, no dialogue. Audio and line: QC to check. PENDING QC |
+| 01 | 22 | 86f96d48-109e-40e6-a6b9-f54ba3200338 | 4 s | veo3_1 720x1280, start_image 55234d90. Video Creator frame check: The door bursts open and the keys flood in at 0–1.8 s. NOTE: after ~2 s the keys fall to the floor and lie still (no swarm); trim ≤1.8 s. Audio and line: QC to check. PENDING QC |
 | 01 | 02 | 8738a8db-969c-4543-9e51-e65abd0ecfd3 | 4 s | veo3_1 720x1280, start_image 6813a52f. Video Creator frame check: Piegengoo runs at the camera through the corridor, phone in hand; on model. Audio and line: QC to check. PENDING QC |
 | 01 | 05 | 82d00ffb-c2ee-4ea9-85ee-cba0224d438b | 4 s | veo3_1 720x1280, start_image 7fe6a6ba. Video Creator frame check: Kid Oalgo on the roof at the telescope, looks up; silent. On model. Audio and line: QC to check. PENDING QC |
 | 01 | 06 | 520cda83-1d11-495a-bdc7-76e958b4c46d | 4 s | veo3_1 720x1280, start_image 2bcd0251. Video Creator frame check: Three kids point and laugh, helmet raised; around 3.5 s the helmet comes down. Audio and line: QC to check. PENDING QC |
