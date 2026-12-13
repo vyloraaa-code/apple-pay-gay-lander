@@ -50,6 +50,29 @@ The exact sheet prompts are in `prompts/character-sheets.md`. Approved reference
 - **Captions:** one word at a time, bold white uppercase with a soft shadow, centered in the middle of the frame. Title cards in a ransom-note style font.
 - **Sound:** dialogue from Veo, plus orchestral swells for emotional beats, a drone for suspense, and alarms, jingling and screams for the chase.
 
+## 4b. Cantina ad spec (copied from how the competitor places it; official files in `brand/`)
+The files are `brand/made-with-cantina-banner.png` (the "Made with cantina" banner) and `brand/cantina-app-screen.png` (a screenshot of the app's Discover tab: "Create a video", Featured Bots).
+
+**A. Watermark, on every frame**
+- The banner PNG sits **centered horizontally at about 75% of the frame height** (just below the captions).
+- **Width: about 40% of the frame**, from 0.0 s to the very last frame. Keep the alpha so there are no black corners.
+- The Editor adds it in the edit; it is never generated.
+
+**B. Mid-video phone ad, by about 35% of the video, over 2 shots and about 3 seconds**
+- Piegengoo raises his phone right up to the camera with the **screen facing the viewer**. The phone fills the right ~45% of a 9:16 frame, and his feathered cheek, eye and pink lips peek in from the left edge. His white gloved hand grips the phone.
+- Line: "Cuh, smile! I'm filming this on Cantina." Then: "Download Cantina!"
+- The competitor adds a small blue circle countdown timer (3, 2, 1) top-left during this shot. The Editor recreates it.
+- **The screen must show `cantina-app-screen.png` exactly.**
+  - Make the still with `gpt_image_2_6`, attaching the screenshot as a reference ("the phone screen shows exactly the attached app screenshot"), with only small motion in Veo.
+  - If Veo warps the screen, the Editor pastes the exact screenshot over the phone screen, tracked to it.
+
+**C. Ending ad, the last 3 seconds**
+- Oalgo stands full-length in the cockpit with Jupiter through the window behind him. He holds the **"Made with cantina" banner** at chest level with both gloved hands, like a protest sign, smiling at the camera.
+- The camera slowly pushes in from a full shot to a medium shot.
+- Line: "Part 2? Download Cantina!"
+- The text **"PART 2?"** animates in at the top, letters flying in and then settling. The captions stay in the middle, and the watermark stays on.
+- **Make the still with the banner PNG attached as a reference** so the logo reads correctly, with only a gentle push-in in Veo. If the logo warps, the Editor replaces the sign area with the exact PNG.
+
 ## 5. Locked models and prices (Higgsfield; don't swap models)
 | Step | Model | Settings | Credits |
 |---|---|---|---|
