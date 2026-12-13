@@ -43,3 +43,5 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Image Generator | pilot | ep01 shot 03 still on gpt_image_2 (user asked for GPT Image 2) | gpt_image_2 (9:16, 1k, medium) | 1.25 | ad481d26-eefc-4138-a8ab-3ac1136901ce |
 | 2026-12-13 | Image Generator | pilot | ep01 shot 01 still on gpt_image_2, running with normal gravity (user + QC fail) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 5338b6f4-2c35-48d1-8049-b2277f748e54 |
 | 2026-12-13 | Image Generator | pilot | ep01 shot 03 still on gpt_image_2, faces kept out of the watermark band (QC fail) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 6d8b98c1-4643-47ed-a23f-a5c26fbcf137 |
+| 2026-12-13 | Video Creator | pilot v3 | ep01 shot 01 clip re-render (start_image 5338b6f4, user approved overage) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | c3e7f13e-08d7-4abc-984e-22b0f4019c67 |
+| 2026-12-13 | Video Creator | pilot v3 | ep01 shot 03 clip on Veo (start_image 6d8b98c1, no words; chant laid in by the Editor) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e |
