@@ -131,7 +131,8 @@ def film_grade(cfg: dict) -> str:
 
 # ---------------------------------------------------------------- segments
 def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gain: float,
-                lufs: float | None = None, audio: tuple[Path, float] | None = None, look: str = "none") -> None:
+                lufs: float | None = None, audio: tuple[Path, float] | None = None, look: str = "none",
+                zoom: float | list | None = None) -> None:
     """audio=(file, offset): replace the clip's sound with `file` (e.g. the voice-swapped line),
     where `offset` is the clip time at which the file starts (a 0-3 s stem cut from the clip = 0)."""
     dur = t_out - t_in
@@ -159,6 +160,7 @@ def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gai
         af = f"{ln}volume={gain},{NORM_A}"
     vstream = next(x for x in probe(src)["streams"] if x["codec_type"] == "video")
     vf = NORM_V + (f",{UPSCALE_SHARPEN}" if int(vstream["height"]) < H else "")
+    vf += zoom_filter(zoom, t_out - t_in)
     if look not in LOOKS:
         raise SystemExit(f"unknown look {look!r}; choose from {sorted(LOOKS)}")
     if LOOKS[look]:
@@ -166,6 +168,20 @@ def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gai
     cmd += ["-map", "0:v:0", "-map", amap, "-vf", vf, "-af", af, "-t", f"{dur:.3f}",
             *ENC_V, *ENC_A, str(out)]
     run(cmd)
+
+
+def zoom_filter(zoom, dur: float) -> str:
+    """Centre punch-in. zoom=1.15 holds a static punch-in; zoom=[1.0, 1.2] pushes in smoothly over the shot
+    (the 2x supersample avoids zoompan's integer-pixel jitter)."""
+    if not zoom:
+        return ""
+    if isinstance(zoom, (int, float)):
+        z = float(zoom)
+        return "" if z <= 1 else f",crop=iw/{z}:ih/{z},scale={W}:{H}:flags=lanczos,setsar=1"
+    a, b = float(zoom[0]), float(zoom[1])
+    n = max(1, round(dur * FPS) - 1)
+    return (f",scale={W * 2}:{H * 2}:flags=lanczos,zoompan=z='{a}+({b}-{a})*on/{n}':"
+            f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},setsar=1")
 
 
 def render_card(title_png: Path, dur: float, out: Path, bg_src: Path | None, bg_in: float) -> None:
@@ -339,7 +355,7 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
                     float(shot["lufs"]) if "lufs" in shot else None,
                     (fetch(shot["audio"]["path"], base, cache), float(shot["audio"].get("offset", 0.0)))
                     if shot.get("audio") else None,
-                    shot.get("look", "none"))
+                    shot.get("look", "none"), shot.get("zoom"))
         d = duration(seg)
         segments.append(seg)
         seg_dur.append(d)

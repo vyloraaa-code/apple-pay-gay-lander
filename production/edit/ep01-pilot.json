@@ -63,7 +63,7 @@
     },
     {
       "id": "S03",
-      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_104335_d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e.mp4",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_105701_1c072b87-8f69-49df-847f-f0b93891bcbb.mp4",
       "in": 0.0,
       "out": 1.8,
       "text": "Keys! Keys! Keys!",
@@ -84,7 +84,7 @@
           "Keys!"
         ]
       ],
-      "_note": "Veo d5ba14d9 (no words). 0.0-1.8: dense keys lunging at the lens (scatter after ~1.9). Meme chant laid in (user decision, risk accepted): source 0.15-1.95 = the three 'Keys!'.",
+      "_note": "Veo 1c072b87 (supersedes d5ba14d9): locked-off fast swarm; sharpest screaming key in the first ~0.5 s. Trim from frame 0, 1.8 s. Push-in 1.12->1.3 keeps key faces readable. Meme chant laid in (user decision, risk accepted): source 0.15-1.95 = the three 'Keys!'.",
       "sfx": [
         {
           "path": "../voice/keys_chant_meme.mp3",
@@ -102,7 +102,11 @@
       ],
       "look": "alarm",
       "lock": true,
-      "volume": 0.35
+      "volume": 0.35,
+      "zoom": [
+        1.12,
+        1.3
+      ]
     }
   ],
   "grade": {
