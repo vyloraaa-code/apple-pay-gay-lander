@@ -131,9 +131,12 @@ def assets(state):
     for r in table_rows(section(md, "Character sheets"), "| Character"):
         if len(r) < 5: continue
         st = r[4].lower()
-        status = "approved" if st.startswith("approved") else "rejected" if ("reject" in st or "fail" in st) else "pending"
+        status = ("approved" if st.startswith("approved") else "rejected" if ("reject" in st or "fail" in st)
+                  else "superseded" if "supersed" in st else "reference" if st.startswith("reference") else "pending")
+        if status == "reference":
+            continue  # user uploads, not generations: no result URL to show
         qc = state.get("sheet_qc", {}).get(r[3], [None, ""])
-        sheets.append({"character": r[0], "picture": r[1], "model": r[2], "job": r[3], "status": status,
+        sheets.append({"character": r[0], "picture": re.sub(r"\*\*|\s*\(.*\)", "", r[1]).strip(), "model": r[2], "job": r[3], "status": status,
                        "status_text": r[4], "qc": qc[0], "qc_text": qc[1],
                        "img": thumb(r[3], state["jobs"].get(r[3]))})
     stills = {r[1].zfill(2): {"job": r[2], "status": r[3]} for r in table_rows(section(md, "Shot stills"), "| Ep")
