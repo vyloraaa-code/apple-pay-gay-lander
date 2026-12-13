@@ -366,7 +366,9 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
                  "-vf", f"drawtext=fontfile=/usr/share/fonts/opentype/inter/Inter-Black.otf:text='{label}':"
                         f"fontcolor=white@0.6:fontsize=80:x=(w-tw)/2:y=h*0.3",
                  "-shortest", *ENC_V, *ENC_A, str(src)])
-            shot = {**shot, "in": 0.0, "out": pd, "look": "none", "zoom": None, "audio": None, "fx": []}
+            # keep a replacement "audio" (e.g. a V.O.) so the animatic already plays it
+            shot = {**shot, "in": 0.0, "out": pd, "look": "none", "zoom": None, "fx": [],
+                    "audio": ({**shot["audio"], "offset": 0.0} if shot.get("audio") else None)}
         else:
             src = fetch(shot["clip"], base, cache)
         t_in = float(shot.get("in", 0.0))
@@ -445,8 +447,15 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
             raise SystemExit(f"cue refers to unknown shot {sid_!r}")
         return shot_times[sid_][1 if end else 0]
 
+    def has_shots(c: dict, *keys: str) -> bool:
+        miss = [c[k] for k in keys if k in c and c[k] not in shot_times]
+        if miss:
+            print(f"  skipping cue {Path(c['path']).name}: shot(s) {miss} not in this edit")
+        return not miss
+
     for s in edl.get("sfx", []):
-        sfx.append((fetch(s["path"], base, cache), anchor(s.get("shot")) + float(s.get("at", 0)), float(s.get("volume", 0.8)), s))
+        if has_shots(s, "shot"):
+            sfx.append((fetch(s["path"], base, cache), anchor(s.get("shot")) + float(s.get("at", 0)), float(s.get("volume", 0.8)), s))
     if missing:
         print(f"  NOTE: {len(missing)} shot(s) are grey slates (no clip yet): {', '.join(missing)}")
 
@@ -522,6 +531,7 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
     mix = []
     music = edl.get("music")
     music_list = music if isinstance(music, list) else ([music] if music else [])
+    music_list = [m for m in music_list if has_shots(m, "from", "to")]
     duck_needed = [m for m in music_list if m.get("duck", True)]
     if duck_needed:
         fc.append(f"[dlg]asplit={1 + len(duck_needed)}" + "".join(f"[sc{j}]" for j in range(len(duck_needed))) + "[dlgm]")
