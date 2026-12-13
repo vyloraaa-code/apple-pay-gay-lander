@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-13T10:42:08Z",
+ "fetched_at": "2026-12-13T10:48:58Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
   "Showrunner": {
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
-   "bucket": "blocked",
+   "bucket": "working",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Waiting for you to approve the two pilot clips in Video Creator",
+   "note": "Pilot clips approved; Veo rendering",
    "needs": null
   },
   "Script Writer": {
@@ -26,9 +26,9 @@
   },
   "Video Creator": {
    "id": "session_01VJvi8Jm5dd4VKAVgzCdLPb",
-   "bucket": "blocked",
+   "bucket": "working",
    "created_at": "2026-12-13T08:17:47Z",
-   "note": "Asks to make both pilot clips on Veo 3.1 for 32 credits",
+   "note": "Shot 03 rendered on Veo; shot 01 still rendering",
    "needs": null
   },
   "Voice & Lip Sync": {
@@ -40,16 +40,16 @@
   },
   "Editor": {
    "id": "session_01VJvi8FM891xh1dUd7WLniN",
-   "bucket": "working",
+   "bucket": "review_ready",
    "created_at": "2026-12-13T08:17:50Z",
-   "note": "Movie look: film grade, grain, speech-based tight trims",
+   "note": "Meme chant laid over shot 03; film look ready",
    "needs": null
   },
   "QC Checker": {
    "id": "session_01VJvi8Findc1wkbboeVCbxa",
-   "bucket": "blocked",
+   "bucket": "waiting",
    "created_at": "2026-12-13T08:17:52Z",
-   "note": "Final pilot stills PASS; asks OK for ~23.5 more credits (pilot ~57 of 40)",
+   "note": "Waiting to check the new pilot clips",
    "needs": null
   },
   "Dashboard": {
@@ -91,7 +91,8 @@
   "ad481d26-eefc-4138-a8ab-3ac1136901ce": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_102838_ad481d26-eefc-4138-a8ab-3ac1136901ce.png",
   "34507c44-d721-4283-bf2b-52c9c1bf25b1": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_102837_34507c44-d721-4283-bf2b-52c9c1bf25b1.png",
   "5338b6f4-2c35-48d1-8049-b2277f748e54": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_103501_5338b6f4-2c35-48d1-8049-b2277f748e54.png",
-  "6d8b98c1-4643-47ed-a23f-a5c26fbcf137": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_103501_6d8b98c1-4643-47ed-a23f-a5c26fbcf137.png"
+  "6d8b98c1-4643-47ed-a23f-a5c26fbcf137": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_103501_6d8b98c1-4643-47ed-a23f-a5c26fbcf137.png",
+  "d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_104335_d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e.mp4"
  },
  "stage_overrides": {
   "Images": {
@@ -104,13 +105,7 @@
    "status": "working"
   }
  },
- "needs": [
-  {
-   "title": "Approve the two pilot clips",
-   "body": "The final pilot stills passed QC. Video Creator wants to animate shots 01 and 03 on Veo 3.1 for 32 credits, taking the pilot past its 40-credit cap. Or skip to the full episode.",
-   "where": "Open session 3, Video Creator"
-  }
- ],
+ "needs": [],
  "sheet_qc": {
   "4963a161-86ee-42e6-ac57-2163e5d21bb3": [
    "ok",
@@ -136,9 +131,28 @@
  "media": {
   "c92532ae-0379-41a6-a363-66c8cabfc0b1": "/_blob/7f211bbb24cc67c9ee66aca059068625",
   "594a7e0f-3bfd-4801-b162-c2dbe78994e4": "/_blob/6884b20e4f06bb8d9147b21582b94668",
-  "67af44d9-6078-41f8-a81b-c02fa0540022": "/_blob/163fa2fab2875ed13b6b1cd8bee319bb"
+  "67af44d9-6078-41f8-a81b-c02fa0540022": "/_blob/163fa2fab2875ed13b6b1cd8bee319bb",
+  "d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e": "/_blob/0a95554e352971cf11e95d8647aa9d02"
  },
  "generations": [
+  {
+   "id": "d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "Pilot shot 03: brass keys with screaming Oalgo faces lunge at the lens under red strobe alarm lights, handheld, film grain.",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_104335_d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e.mp4",
+   "created": 1797158615.850519
+  },
+  {
+   "id": "c3e7f13e-08d7-4abc-984e-22b0f4019c67",
+   "type": "video",
+   "status": "in_progress",
+   "model": "veo3_1",
+   "prompt": "Pilot shot 01: Oalgo sprints at the camera screaming \"Help! The keys are chasing me!\" as brass keys swarm behind him.",
+   "url": "",
+   "created": 1797158612.945471
+  },
   {
    "id": "5338b6f4-2c35-48d1-8049-b2277f748e54",
    "type": "image",
