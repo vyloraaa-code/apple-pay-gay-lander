@@ -161,7 +161,8 @@ def shots(state, stills, clips):
                     "line": r[5], "len": r[7],
                     "still": st["status"] if st else None,
                     "img": thumb(st["job"], state["jobs"].get(st["job"]), 300) if st else None,
-                    "clip": cl["status"] if cl else None})
+                    "clip": cl["status"] if cl else None,
+                    "video": state.get("media", {}).get(cl["job"]) if cl else None})
     return title, out
 
 

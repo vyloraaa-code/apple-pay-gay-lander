@@ -26,3 +26,22 @@ QC downloads each clip and checks: the frames at 4–8 fps, face and mouth crops
 **Clip 01: PASS (final).** Both conditions are closed.
 
 **Method from now on:** every clip is transcribed with whisper small.en (script: QC scratch `asr2.py`), and the words are compared exactly with the script line.
+
+## Pilot: shot 03, 594a7e0f (wan2_7, 720p, 5 s; user exception per bible §5), 2026-12-13
+**Technical:** 718×1282 (an odd size), **30 fps** (the Veo clips are 24 fps), H.264 and AAC, 5.0 s. No burned-in text ✅.
+**Transcript (whisper small.en):** `[0.00–1.90] "Quiz, Quiz, Quiz!"` (that's Whisper mishearing "Keys! Keys! Keys!", with the words at 0.00, 0.78 and 1.16–1.90 s), then `[2.42–4.28] "O algo! O algo!"`. That matches the source audio 81dab365 ("KIES KIES KIES, O ALGO O ALGO", per ASSETS).
+
+| Check | Result | Findings |
+|---|---|---|
+| The chant is present and in sync | ✅ | Three chant hits at about 0.0, 0.8 and 1.2–1.9 s. The keys' screaming mouths are open throughout, so the sync reads well enough for a swarm. The audio **fades in from silence over the first ~0.25 s**, so the first "Keys" is soft (confidence 0.46). |
+| No other voices | ✅ | Only the chant audio. No character speech or extra voices. **Note:** the source also carries an **"Oalgo! Oalgo!"** chant at 2.4–4.3 s. It's part of the meme sound, not another character, and it's **outside the trim** below. It's fine either way, since the user approved the chant. |
+| Keys on model | ✅ | Gold modern keys with round heads, notched blades and screaming Oalgo faces in every frame. Some motion blur and squash at 2.0–3.0 s, which is normal for a lunge. |
+| Watermark band (banner composited) | ✅ per option (a) | The blurred foreground key sits behind the banner from 0 to about 1.25 s and **has left by about 1.5 s** (exiting left, not up-left). The Showrunner accepted that. A second big key crosses the lower-middle at about 2.0–3.25 s, outside the trim. |
+| Ledger | ✅ | 7.5 credits logged. **Pilot total: 1 + 1 + 16 + 7.5 = 25.5 of 40** ✅. |
+
+**Recommended trim: 0.15–1.95 s** (about 1.8 s, the bible's average shot length). It covers all three "Keys!", skips the silent fade-in and drops the "Oalgo" chant. The foreground key is behind the banner for the first ~1.1 s of that window, which is accepted.
+**Note for the Editor:** conform the frame rate (30 → the project fps) and scale 718×1282 to 1080×1920 (a slight non-uniform stretch, or crop 1 px or pad to 720×1280 first).
+
+**VERDICT: PASS.**
+
+## The pilot so far: shots 01 and 03, both stills and both clips PASS. 25.5 of 40 credits. Next up per the bible: the user's review of the pilot.
