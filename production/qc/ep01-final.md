@@ -57,3 +57,15 @@ Pinned comment (Cantina-related, rule 8): `Made this with Cantina 🔑 Would YOU
 - Submit the post link right away. Never delete a post. No fake engagement.
 - At 100K+ views: pin a Cantina comment and reply (Instagram and YouTube), or like and reply (TikTok).
 - Watch that at least 35% of viewers come from the US, UK and Canada.
+
+---
+
+## Re-check: v1.1, media `6c90a5f5-8083-4839-900c-336ba4b0dddb` (2026-12-13)
+- **72.00 s**, 1080×1920, 30 fps, −15.7 LUFS, peak −0.4 dBFS ✅.
+- **Content unchanged:** I compared 14 sampled frames across 0–67.5 s with v1 and the pixel difference is 0.0, so every v1 gate result carries over ✅.
+- **Watermark:** present in all 144 frames sampled every 0.5 s, 0.0 → 71.5 s ✅.
+- **Soft note 1, the tail, is fixed:** "Download Cantina." finishes (Cantina at 0.94), the audio decays to silence (−inf dB) over the final ~0.3 s, and the last frame holds ✅.
+- **Soft note 2 is fixed:** "PART 2?" flies in and stays to the final frame, high at the top, clear of Oalgo's face ✅. The "CANTINA!" caption lands on the word ✅.
+- S26's Piegengoo swap is included (per the Editor), so soft note 3 is closed.
+
+**VERDICT v1.1: ✅ PASS. This is the version to post.** The only remaining pre-post step is the user's one listen to confirm Oalgo's official Cantina voice. The caption and hashtags above are unchanged.
