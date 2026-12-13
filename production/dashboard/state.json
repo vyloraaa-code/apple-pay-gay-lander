@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-13T11:01:37Z",
+ "fetched_at": "2026-12-13T11:07:32Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
   "Showrunner": {
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
-   "bucket": "waiting",
+   "bucket": "blocked",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Pilot shot 03 locked; waiting on shot 01",
+   "note": "Asks which Google AI plan you have, if any",
    "needs": null
   },
   "Script Writer": {
@@ -28,7 +28,7 @@
    "id": "session_01VJvi8Jm5dd4VKAVgzCdLPb",
    "bucket": "working",
    "created_at": "2026-12-13T08:17:47Z",
-   "note": "Shot 01 Veo clip has been rendering ~18 min (unusually long)",
+   "note": "Resubmitted shot 01 on Veo (16 cr) after the first render stalled",
    "needs": null
   },
   "Voice & Lip Sync": {
@@ -107,7 +107,13 @@
    "status": "working"
   }
  },
- "needs": [],
+ "needs": [
+  {
+   "title": "Which Google AI plan do you have?",
+   "body": "The Showrunner is asking whether you have a Google AI plan, and which one.",
+   "where": "Answer in the Showrunner session"
+  }
+ ],
  "sheet_qc": {
   "4963a161-86ee-42e6-ac57-2163e5d21bb3": [
    "ok",
@@ -139,6 +145,15 @@
  },
  "generations": [
   {
+   "id": "845e9b67-3249-481e-9437-da0a29271ac7",
+   "type": "video",
+   "status": "in_progress",
+   "model": "veo3_1",
+   "prompt": "Shot 01 resubmit: Oalgo sprints at the camera screaming \"Help! The keys are chasing me!\" as brass keys swarm behind him.",
+   "url": "",
+   "created": 1797159886.385089
+  },
+  {
    "id": "1c072b87-8f69-49df-847f-f0b93891bcbb",
    "type": "video",
    "status": "completed",
@@ -168,9 +183,9 @@
   {
    "id": "c3e7f13e-08d7-4abc-984e-22b0f4019c67",
    "type": "video",
-   "status": "in_progress",
+   "status": "failed",
    "model": "veo3_1",
-   "prompt": "Pilot shot 01: Oalgo sprints at the camera screaming \"Help! The keys are chasing me!\" as brass keys swarm behind him.",
+   "prompt": "Stalled shot 01 render, replaced by a resubmit at 11:04.",
    "url": "",
    "created": 1797158612.945471
   },
