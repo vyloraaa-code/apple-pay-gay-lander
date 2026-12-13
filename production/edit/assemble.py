@@ -65,8 +65,15 @@ def has_audio(path: str | Path) -> bool:
     return any(s["codec_type"] == "audio" for s in probe(path)["streams"])
 
 
+# Files that must never reach an edit (unlicensed audio). Showrunner/user decision 2026-12-13:
+# the Keys' chant is OUR recording (voice/keys_chant_ours.mp3), never the meme rip.
+BANNED = ("keys_chant_meme",)
+
+
 def fetch(src: str, base: Path, cache: Path) -> Path:
     """Return a local path for `src`, downloading URLs into the cache once."""
+    if any(b in src for b in BANNED):
+        raise SystemExit(f"refusing banned (unlicensed) input: {src}")
     if re.match(r"^https?://", src):
         cache.mkdir(parents=True, exist_ok=True)
         ext = Path(src.split("?")[0]).suffix or ".mp4"
@@ -92,7 +99,8 @@ NORM_A = f"aresample={SR},aformat=sample_fmts=fltp:channel_layouts=stereo,apad"
 
 
 # ---------------------------------------------------------------- segments
-def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gain: float) -> None:
+def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gain: float,
+                lufs: float | None = None) -> None:
     dur = t_out - t_in
     cmd = ["ffmpeg", "-y", "-v", "error", "-ss", f"{t_in:.3f}", "-t", f"{dur:.3f}", "-i", str(src)]
     if mute or not has_audio(src):
@@ -101,7 +109,9 @@ def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gai
         af = NORM_A
     else:
         amap = "0:a:0"
-        af = f"volume={gain},{NORM_A}"
+        # optional loudness match (e.g. Wan clips with the chant baked in) before the gain trim
+        ln = f"loudnorm=I={lufs}:TP=-1.5:LRA=11," if lufs is not None else ""
+        af = f"{ln}volume={gain},{NORM_A}"
     cmd += ["-map", "0:v:0", "-map", amap, "-vf", NORM_V, "-af", af, "-t", f"{dur:.3f}",
             *ENC_V, *ENC_A, str(out)]
     run(cmd)
@@ -262,7 +272,8 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
 
         seg = work / f"seg_{i:03d}.mp4"
         render_shot(src, t_in, t_out, seg, bool(shot.get("mute", False)),
-                    dialogue_gain * float(shot.get("volume", 1.0)))
+                    dialogue_gain * float(shot.get("volume", 1.0)),
+                    float(shot["lufs"]) if "lufs" in shot else None)
         d = duration(seg)
         segments.append(seg)
         seg_dur.append(d)

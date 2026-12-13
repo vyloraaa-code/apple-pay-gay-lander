@@ -21,19 +21,10 @@ Usage in `epNN.json` (paths are relative to `production/edit/`):
 ```
 The beds duck under dialogue automatically. Cues shorter than their slot loop. Use `offset` to start partway into a cue.
 
-## SFX shortlist (Epidemic Sound via Higgsfield; licensed)
-**Not downloaded yet.** A download is licensed for one track in one video, so they are fetched with `download_sound_effect` when each episode is assembled, never reused across videos.
+## SFX
+Use **`../sfx/`** (our own, synthesized by `../make_sfx.py`, 0 credits): `alarm`, `whoosh`, `boom`, `hatch`, `rumble`, `shutter`, `beep`/`beep_go` (countdown), `keys_jingle`, `riser`.
 
-| Need | Title | ID |
-|---|---|---|
-| Alarm (chase) | Scifi, Alarm, Spaceship, Alert Beeps, Loop (4 s) | epidemic_sound:9890a387-ee80-4347-9e46-9e4290b84d12 |
-| Alarm, long | Scifi, Alarm, Red Alert, Distorted Digital Beep (39 s) | epidemic_sound:281df7af-9ab9-46aa-a442-53034d4d1fee |
-| Key jingle | Objects, Keys, Jingle, In The Air (11 s) | epidemic_sound:62506303-e4e5-4f41-aa7d-9ceddeea0980 |
-| Key jingle, hand | Objects, Keys, Jingle, Hand (9 s) | epidemic_sound:7a867d2b-edc3-4a96-a5ca-0d4cfeb9e88e |
-| Whoosh (title cards, cuts) | Designed, Whoosh, Transition, Riser, Fast, Short… (4 s) | epidemic_sound:c36576a8-64a0-4596-bca2-24986e848295 |
-| Hatch open | Doors, Hitech, Air Sealed, Lab Door, Spaceship, Hatchway 01 (6 s) | epidemic_sound:ff36d632-0bf0-4926-8b42-93bcd65e31ed |
-| Launch rumble | Aircraft, Rocket, Space Shuttle, Launch, Take Off, Interior (69 s) | epidemic_sound:857f59f5-d676-438d-9f3c-6fe97b0875f9 |
-| Twist boom | Designed, Boom, Impact, Dark, Cinematic, Low Hit (4 s) | epidemic_sound:d106e784-e06e-4673-ae48-a36e145a715d |
-| Phone-ad shutter | Communications, Camera, Cell Phone, Take Photos, Quick Shutter Clicks (2 s) | epidemic_sound:6c14f9b0-fc31-4527-aa70-7c65fd5417f1 |
+The Epidemic Sound shortlist (alarm, key jingle, whoosh, hatch, launch, boom, shutter) is **on hold, nothing downloaded**. Their published terms don't clearly cover a paid brand-campaign post that is monetized per view; see `../AUDIO-PLAN.md`.
 
-The Keys' only sound is `../../voice/keys_chant_meme.mp3` (per the bible). The generated key scream and whisper from the original plan were dropped, since the Keys have no voice.
+## The Keys' chant
+**Only** `../../voice/keys_chant_ours.mp3` (our own recording, made by the Voice session), or the chant baked into the Wan clips for Keys shots 03/22/28. The meme rip `keys_chant_meme.mp3` is banned, and `assemble.py` refuses any input containing that name.

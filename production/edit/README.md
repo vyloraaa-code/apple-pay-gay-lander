@@ -7,6 +7,8 @@ The Editor keeps its edit decision lists and ffmpeg scripts here. Rendered video
 |---|---|
 | `assemble.py` | Builds an episode from a JSON edit list: download → trim → normalize to 1080x1920 at 30 fps → hard-cut concat → one-word captions → ransom title cards → watermark → music/SFX mix → H.264/AAC mp4. |
 | `fx.py` | Animated overlays for the bible §4b ad beats: the 3-2-1 countdown circle, the "PART 2?" fly-in, and the screen/banner paste-over (fixed, keyframed or auto-tracked 4-point warp). |
+| `make_sfx.py` → `sfx/*.wav` | Our own synthesized SFX library (alarm, whoosh, boom, hatch, rumble, shutter, countdown beeps, key jingle, riser). 0 credits, no license risk. |
+| `music/` | Our generated music cues (chase, swell, drone, flashback, sting). See `music/README.md`. |
 | `AUDIO-PLAN.md` | Music/SFX sourcing plan with credit quotes (awaiting approval). |
 | `ransom.py` | Renders ransom-note title PNGs ("3 DAYS EARLIER") with a transparent background. Run it alone to preview: `python3 ransom.py "3 DAYS EARLIER" /tmp/t.png`. |
 | `make_test_assets.py` | Makes free dummy inputs (4 colour-bar clips, a music bed, a whoosh, and a synthetic moving "phone" clip with ground-truth corners for the tracker) in `../out/test-assets/`. |
@@ -55,6 +57,7 @@ Relative paths resolve against the JSON file's folder. Times are seconds.
       "text": "Help! The keys are chasing me!", // captioned one word at a time
       "speech": [0.1, 1.8],                     // optional: when the line is spoken, relative to the trimmed shot
       "volume": 1.0, "mute": false, "captions": true,
+      "lufs": -16,                              // optional: loudness-match this shot's audio (Wan chant clips vs Veo dialogue)
       "title": { "text": "3 DAYS EARLIER", "mode": "card", "duration": 1.5, "background": "blur" },
       "sfx": [ { "path": "sfx/jingle.wav", "at": 0.2, "volume": 0.5 } ],  // relative to shot start
       "fx": [ ... ]                             // animated overlays, see below
@@ -88,6 +91,11 @@ Shot-level list. `at` is seconds from the start of that shot. An effect may run 
 - Layering: paste-over → captions → titles / countdown / fly-in → watermark (on top of everything, so it is never covered).
 - **Tracking** uses OpenCV optical flow with a per-frame RANSAC homography on features in and around the screen (bezel, hand). On the synthetic test phone it held **≤0.7 px corner error** over 3 s of movement and tilt. To get starting corners, grab the first frame of the trimmed shot (`ffmpeg -ss <in> -i clip.mp4 -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920 -frames:v 1 f.png`) and read the 4 screen corners off it. With `--keep`, each paste writes its per-frame `quads.json` for checking. If tracking drifts on a real clip, fall back to `keys`.
 - `duration` defaults to the rest of the shot for `paste` and `flyin`. `radius` rounds the pasted image's corners (phone screens about 0.06).
+
+## Audio rules
+- The Keys' only sound is **our** chant, `../voice/keys_chant_ours.mp3`, or the chant baked into the Wan clips for the Keys shots (03/22/28). Level-match those clips with `"lufs"`.
+- `keys_chant_meme.mp3` is **banned**: `assemble.py` refuses to run if any input path contains it.
+- SFX come from `sfx/` (ours). Epidemic Sound SFX are **on hold** until the license for monetized, sponsored campaign posts is confirmed (see `AUDIO-PLAN.md`).
 
 ## Before a real export
 1. Add the music and SFX files (sourcing plan in `AUDIO-PLAN.md`), then set their volumes (a bed at about 0.15–0.2 sits under dialogue).

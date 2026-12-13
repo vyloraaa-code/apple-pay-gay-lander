@@ -1,4 +1,4 @@
-# Music and SFX plan (proposal: nothing has been spent)
+# Music and SFX plan
 
 Rule: no copyrighted music. Use only Higgsfield-generated tracks or a licensed library made available through Higgsfield.
 Quotes were taken on 2026-12-13 with `estimate_audio_cost` (free). **APPROVED by the user (2026-12-13). Music generated: 23.26 credits; see `music/README.md`. The generated key scream and whisper were dropped (the Keys have no voice).**
@@ -26,6 +26,23 @@ In the edit, each cue is a `music` list entry with `start`/`end`/`volume`. It du
 2. **Generated (`mirelo_text_to_audio`)** for sounds stock won't have, such as the **tiny screaming keys** and the whispered "turn me…": **0.5 credits per 2 s sound** → about 4 sounds = **~2 credits**, one-time.
 3. **Free (ffmpeg)**: countdown beeps for the 3-2-1 ad timer, whooshes and risers, sub-bass hits.
 
-## Total ask
+## Status, 2026-12-13
+- **Music:** done (see `music/README.md`). 23.26 credits.
+- **SFX:** made our own instead, with `make_sfx.py` → `sfx/*.wav`, 0 credits. These are synthesized from oscillators and noise, so we own them outright. They're cruder than stock recordings but carry no license risk.
+- **Epidemic Sound: ON HOLD, not downloaded.** Their published terms do not clearly cover our use:
+  - Commercial use of their SFX needs a valid Pro/Enterprise subscription.
+  - Their developer (Scale) sublicense covers end users' social posts but says advertising agencies producing campaign content for brand clients are not covered, and our posts are paid Cantina campaign content.
+  - Outside YouTube safelisting, Epidemic "may claim the video to collect its ad revenue".
+  - The Higgsfield-specific terms are not public.
+
+  Before any download, someone has to confirm with Higgsfield support that downloads via their tool are licensed for monetized, sponsored posts on TikTok, Instagram and YouTube.
+- **Keys' chant:** source log
+  | File | Source | Status |
+  |---|---|---|
+  | `voice/keys_chant_ours.mp3` | Our own recording, made by the Voice session (user approved making our own chant, 2026-12-13) | **The only allowed chant.** Pending from Voice. |
+  | Wan 2.7 clips, shots 03/22/28 | Chant baked into the generated clip audio | Allowed; level-match with per-shot `"lufs"` |
+  | `voice/keys_chant_meme.mp3` | Ripped meme SFX (YTSFX) | **BANNED** from every edit list and output; `assemble.py` refuses it |
+
+## Original ask (for reference)
 About **25 credits one-time** for a reusable music + SFX library, plus Epidemic downloads per video (allowance to confirm).
 After that, each episode's sound costs 0 credits.
