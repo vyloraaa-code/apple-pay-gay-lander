@@ -70,6 +70,14 @@ The user wants every clip to look like a movie, with the same look, structure an
 
 **Same look across shots:** I keep the colour words and light direction the same for every shot in a scene, so the cuts feel like one film and not 28 separate clips.
 
+## Lessons from the pilot (2026-12-13)
+- **No "shaky/handheld"** unless the script asks for it. Veo follows it literally, which made shot 03 v1 look random. Prefer "steady fast tracking" or "locked-off".
+- **Soften "screams/panicked" to "shouts urgently"** for dialogue lines. Shot 01 with "screams" stalled twice (~30 min) on Higgsfield; the cause is unconfirmed, and the stalled job was still charged.
+- **Stuck job over 10 min → report before resubmitting.** A stalled job can finish later, be charged, and come out off-model.
+- **Frame 0 isn't guaranteed to match the still** (c3e7f13e drifted to a different suit), so check every clip's first frames against the still.
+- **Veo outputs look pale/white in the white corridor;** the Editor adds the red alarm grade.
+- **Typical render ≈ 1 min** for a 4 s veo-3-1-fast clip.
+
 ## QC per clip (before logging it as approved)
 Right person's lips move · the line is said word for word and finishes inside the clip · faces and suit match the still · no text or subtitles burned in · no music. If it fails, I do **one** retake (with a tightened prompt, same still). If the retake also fails, I flag it to QC and the Showrunner and don't loop.
 
