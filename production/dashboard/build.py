@@ -104,10 +104,8 @@ def ledger():
             if k.strip() == raw.strip() or (r[6] and r[6] in k and r[3] in k):
                 ts = v
                 break
-        try:
-            cr = float(r[5])
-        except ValueError:
-            cr = None
+        m = re.match(r"\s*([0-9]+(?:\.[0-9]+)?)", r[5])
+        cr = float(m.group(1)) if m else None
         rows.append({"date": r[0], "session": r[1], "stage": r[2], "what": r[3], "model": r[4],
                      "credits": cr, "credits_raw": r[5], "job": r[6],
                      "time": datetime.fromtimestamp(ts, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if ts else None})
@@ -134,8 +132,10 @@ def assets(state):
         if len(r) < 5: continue
         st = r[4].lower()
         status = "approved" if st.startswith("approved") else "rejected" if ("reject" in st or "fail" in st) else "pending"
+        qc = state.get("sheet_qc", {}).get(r[3], [None, ""])
         sheets.append({"character": r[0], "picture": r[1], "model": r[2], "job": r[3], "status": status,
-                       "status_text": r[4], "img": thumb(r[3], state["jobs"].get(r[3]))})
+                       "status_text": r[4], "qc": qc[0], "qc_text": qc[1],
+                       "img": thumb(r[3], state["jobs"].get(r[3]))})
     stills = {r[1].zfill(2): {"job": r[2], "status": r[3]} for r in table_rows(section(md, "Shot stills"), "| Ep")
               if len(r) >= 4 and r[0].lower().lstrip("ep0") == EP[2:].lstrip("0")}
     clips = {r[1].zfill(2): {"job": r[2], "len": r[3], "status": r[4]} for r in table_rows(section(md, "Video clips"), "| Ep")
@@ -147,6 +147,8 @@ def assets(state):
 def shots(state, stills, clips):
     md = read(f"scripts/{EP}.md")
     title = (re.search(r"^# (.+)$", md, re.M) or [None, ""])[1]
+    hm = re.search(r'Hook text on screen:\s*"([^"]+)"', md)
+    shots.hook = hm.group(1) if hm else ""
     out = []
     for r in table_rows(md, "| # "):
         if len(r) < 8: continue
@@ -166,8 +168,11 @@ def qc_verdict(keyword):
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
         if f.startswith(EP) and keyword in f.lower():
             txt = open(os.path.join(d, f), encoding="utf-8").read()
-            tail = txt.strip().splitlines()[-5:]
-            v = "PASS" if any("PASS" in t for t in tail) else "FAIL" if any("FAIL" in t for t in tail) else None
+            vs = re.findall(r"VERDICT[^A-Z]*(PASS|FAIL)", txt)
+            if not vs:
+                tail = txt.strip().splitlines()[-5:]
+                vs = ["PASS" for t in tail if "PASS" in t] or ["FAIL" for t in tail if "FAIL" in t]
+            v = vs[-1] if vs else None
             return v, last_commit(f"production/qc/{f}")
     return None, None
 
@@ -226,16 +231,33 @@ def stages(state, ledger_rows, n_shots, stills, clips):
 
 
 # ---------- activity ----------
+WHO = [("Script Writer", "Script Writer"), ("Editor", "Editor"), ("QC", "QC Checker"), ("Voice", "Voice & Lip Sync"),
+       ("Character sheets", "Image Generator"), ("Image", "Image Generator"), ("Video", "Video Creator"),
+       ("Dashboard", "Dashboard"), ("Ledger", "Showrunner"), ("Bible", "Showrunner")]
+
+
+def who_of(msg):
+    for pre, who in WHO:
+        if msg.startswith(pre):
+            rest = msg[len(pre):].lstrip(": ").strip()
+            return who, (rest[:1].upper() + rest[1:]) if pre not in ("Character sheets",) else msg
+    if "Veo" in msg: return "Video Creator", msg
+    return "Showrunner", msg
+
+
 def activity(ledger_rows, since):
     ev = []
     for ln in sh("git", "log", "--format=%h|%cI|%s", f"--since={since}").splitlines():
         h, t, s = ln.split("|", 2)
         if s.startswith("Merge "): continue
-        ev.append({"t": iso(t), "kind": "commit", "text": s, "ref": h})
+        who, text = who_of(s)
+        ev.append({"t": iso(t), "kind": "commit", "who": who, "text": text, "ref": h})
     for r in ledger_rows:
         if r["time"]:
             c = r["credits_raw"]
-            ev.append({"t": r["time"], "kind": "credits", "text": f'{r["session"]}: {r["what"]} ({r["model"]}, {c} cr)', "ref": ""})
+            cr = r["credits"]
+            ev.append({"t": r["time"], "kind": "credits", "who": r["session"], "text": r["what"],
+                       "ref": (f"{cr:g} cr" if cr is not None else c)})
     ev.sort(key=lambda e: e["t"], reverse=True)
     return ev[:15]
 
@@ -265,13 +287,13 @@ def main():
         "sessions_at": state.get("fetched_at"),
         "start": state["production_start"],
         "final": state.get("final_qc_passed_at"),
-        "sessions": {k: {"bucket": v["bucket"], "note": v.get("note", "")} for k, v in state["sessions"].items()},
+        "sessions": {k: {"bucket": v["bucket"], "note": v.get("note", ""), "needs": v.get("needs")} for k, v in state["sessions"].items()},
         "stages": st,
         "credits": {"start": START_BALANCE, "spent": total, "remaining": round(START_BALANCE - total, 2),
                     "research": spent.get("research", 0), "unpriced": len(unpriced), "caps": caps,
                     "episode": {"spent": ep_total, "cap": 650}},
         "sheets": sheets,
-        "episode": {"title": title, "shots": shot_list},
+        "episode": {"title": title, "hook": getattr(shots, "hook", ""), "shots": shot_list},
         "voice": voice,
         "activity": activity(L, "2026-12-13T07:00:00Z"),
         "needs": state.get("needs", []),
