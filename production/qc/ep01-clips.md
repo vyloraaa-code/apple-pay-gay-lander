@@ -138,3 +138,15 @@ Method: frames at 3 fps with the band drawn, mouth crops where lip sync was in d
 Shots with **late starts (08, 16, 21; 09 laughs first)** are fine because the trims start the line. The Writer's "≤0.5 s" cue was missed on these, but trimming costs nothing.
 **Ledger:** the EP01 clips are logged under the "ep01" stage (Video Creator, 432 so far) ✅.
 Still to come: clips 11, 14, 17, 22 and 26.
+
+## Last 5 clips, 2026-12-13
+| Shot | Job ID | Heard (whisper) | Result | Trim IN–OUT | Notes |
+|---|---|---|---|---|---|
+| 11 | 4714920f | "Download Cantina." ✅ (the §4b-B line) | ✅ | 0.00–2.00 | AD (b): the app screen is readable and steady. **The phone vanishes at about 3.3 s**, so stay before it. |
+| 14 | c97c4725 | "Mama, your telescope kid made it." ✅ exact, 0.00–3.42 | ✅ | 0.00–3.40 | A crying face, with subtle tears that read as emotional ✅. He hugs the cardboard helmet. **The helmet starts slipping at about 3.3 s.** If it shows, cut at 3.30, which clips only the tail of "it". |
+| 17 | 313b98db | (silent) ✅ | ✅ | 0.00–2.00 | The hull covered in clinging keys, Jupiter's glow and a slow move. The band is empty. |
+| 22 | 86f96d48 | (silent) ✅ | ✅ (**short trim**) | 0.00–1.80 | The door opens and the keys burst in ✅. **From about 2.0 s the keys drop to the floor and lie still** (it reads as dead keys), so cut by 1.8. Mute the clip; the chant goes on top. |
+| 26 | 7c951112 | "Go keep the black box recording!" (Cuh…) 0.00–1.78 | ✅ | 0.00–2.00 | Piegengoo runs past the recorder (visible in the first ~0.7 s), on model, with the orange patch ✅. |
+
+## EP01 CLIP SET: COMPLETE
+All 29 generated clips (01–29 including 27a and 27b, without 04) are gated: **28 PASS with trims, plus 24 PASS on picture with its dialogue to be replaced.** No video retakes are needed.

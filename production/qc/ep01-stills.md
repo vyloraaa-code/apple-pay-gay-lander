@@ -113,3 +113,6 @@ Method: every still was downloaded at full resolution, the real banner composite
 | 22 | 55234d90 | ✅ PASS | The round outer door is open and a river of screaming brass keys pours in, all in the top 60%, with an empty floor below ✅. |
 
 Still open: **26** (Saturn patch, retake requested).
+
+## Shot 26 retake: 9f0fedb3, 2026-12-13
+✅ **PASS.** Piegengoo (67b414c0) filming with his phone beside the orange REC black box recorder. **The patch is now the orange master design** with the rocket and "JUPITER ONE", no rings and no Saturn ✅. Only his torso is in the band. **The EP01 stills set is COMPLETE: all 30 shots PASS (04 is made in the edit).**
