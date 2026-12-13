@@ -133,3 +133,5 @@ Oalgo 4963a161 · Keys 70a1ba6b · Sanana Bex a3f85761 · Piegengoo 67b414c0 · 
 
 # Pilot stills v3, with the banner composited (see `ep01-stills.md`)
 Recorded in ep01-stills.md.
+
+**Update (2026-12-13):** the user **rejected Oalgo v3 86fb4697**, so Oalgo stays on 4963a161 (PASS). Keys v3 a7758d46: PASS (its puffier bow faces actually match 4963a161 better). Kid Oalgo: PASS. Bible §3 now also bans real agency names (no NASA).
