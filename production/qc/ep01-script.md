@@ -39,6 +39,8 @@ QC treats these as waivers. It does **not** re-fail the items they cover, but th
 4. *(Image Generator)* Before stills 05 and 07, make the Kid Oalgo reference (approved, about 1.5 credits). Before any Piegengoo stills, the Piegengoo head retake from `qc/char-sheets.md` is still open.
 
 ## Condition status (updated 2026-12-13)
-- 1. Kid Oalgo's voice: option (b), adult-Oalgo voice-over with Kid Oalgo silent in Veo, was chosen by the Showrunner. ⏳ The Writer hasn't updated shots 05 and 07 yet. QC re-checks them when pushed.
+- 1. Kid Oalgo's voice: option (b) is applied (cc3cb41) ✅. Shots 05 and 07 are adult-Oalgo voice-overs, and the Veo prompts say there's no dialogue. **Note for the Voice and Editor stages:** these two voice-over lines aren't in any clip, so they must be produced separately in Oalgo's Cantina voice and laid over 05 and 07 in the edit.
 - 2. Shot 21 "…offer bro." ✅
 - 3. The waiver is recorded in bible §3, in Bex's row ✅
+
+**All conditions are closed. EP01 SCRIPT: PASS (final).** Stills may start once the Kid Oalgo reference and the Piegengoo head retake have passed QC.
