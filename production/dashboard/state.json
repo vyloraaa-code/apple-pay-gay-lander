@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T10:14:42Z",
+ "fetched_at": "2026-12-13T10:21:51Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
@@ -7,49 +7,49 @@
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
    "bucket": "blocked",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Waiting for your OK in the Voice & Lip Sync session",
+   "note": "Asks: re-render the pilot clips, or skip them and start the full episode?",
    "needs": null
   },
   "Script Writer": {
    "id": "session_01VJvi8FQeycmDL7FgF5ct7A",
    "bucket": "completed",
    "created_at": "2026-12-13T08:17:43Z",
-   "note": "EP01 script approved; the Keys have no voice, chant SFX only",
+   "note": "Normal gravity in shot 1; no real space agency logos in prompts",
    "needs": null
   },
   "Image Generator": {
    "id": "session_01VJvi8GkrvYRgB5XDyjJc1N",
-   "bucket": "working",
+   "bucket": "review_ready",
    "created_at": "2026-12-13T08:17:45Z",
-   "note": "Making 2 more pilot stills",
+   "note": "Pilot still 01 redone from the approved Oalgo sheet; QC PASS",
    "needs": null
   },
   "Video Creator": {
    "id": "session_01VJvi8Jm5dd4VKAVgzCdLPb",
-   "bucket": "working",
+   "bucket": "blocked",
    "created_at": "2026-12-13T08:17:47Z",
-   "note": "Pilot clips: shot 01 on Veo done, shot 03 on Wan 2.7",
+   "note": "Asks OK to re-render both pilot clips (~23.5 cr, pilot ~49 vs 40 cap)",
    "needs": null
   },
   "Voice & Lip Sync": {
    "id": "session_01VJvi8JAUHD7rSF6DavDPjS",
-   "bucket": "blocked",
+   "bucket": "completed",
    "created_at": "2026-12-13T08:17:48Z",
-   "note": "Asks to spend 1 credit to swap a line to Oalgo’s voice",
+   "note": "Shot 01 Oalgo line re-voiced in his Cantina voice (1 cr)",
    "needs": null
   },
   "Editor": {
    "id": "session_01VJvi8FM891xh1dUd7WLniN",
-   "bucket": "working",
+   "bucket": "completed",
    "created_at": "2026-12-13T08:17:50Z",
-   "note": "Pilot prep: trimmed clip 01, captions, music library made",
+   "note": "Pilot v3 edit list with Oalgo’s voice and re-timed captions",
    "needs": null
   },
   "QC Checker": {
    "id": "session_01VJvi8Findc1wkbboeVCbxa",
-   "bucket": "review_ready",
+   "bucket": "completed",
    "created_at": "2026-12-13T08:17:52Z",
-   "note": "Pilot stills PASS; clip 01 PASS",
+   "note": "Both pilot stills approved for animation; pilot 28.5 of 40 cr",
    "needs": null
   },
   "Dashboard": {
@@ -83,7 +83,11 @@
   "461d1a81-6550-4046-8f99-94529c9419ea": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_100112_461d1a81-6550-4046-8f99-94529c9419ea.mp3",
   "352185e5-5806-47ab-808c-4242a52c4d5b": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_100112_352185e5-5806-47ab-808c-4242a52c4d5b.mp3",
   "54bdb754-1907-4fb2-9c5d-6e62904557a2": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_095938_54bdb754-1907-4fb2-9c5d-6e62904557a2.png",
-  "30ec83cd-e82d-4e5b-928f-09df33b972d4": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_095937_30ec83cd-e82d-4e5b-928f-09df33b972d4.png"
+  "30ec83cd-e82d-4e5b-928f-09df33b972d4": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_095937_30ec83cd-e82d-4e5b-928f-09df33b972d4.png",
+  "646703fc-02e2-4199-8482-8eeff202aa77": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101408_646703fc-02e2-4199-8482-8eeff202aa77.png",
+  "65f23710-6edc-4a1e-89a1-4204a4dc257f": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101407_65f23710-6edc-4a1e-89a1-4204a4dc257f.png",
+  "67af44d9-6078-41f8-a81b-c02fa0540022": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101915_67af44d9-6078-41f8-a81b-c02fa0540022.mp4",
+  "34b67a83-70c0-4490-bad8-1562b2f084c2": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101820_34b67a83-70c0-4490-bad8-1562b2f084c2.png"
  },
  "stage_overrides": {
   "Images": {
@@ -98,9 +102,9 @@
  },
  "needs": [
   {
-   "title": "OK 1 credit for Oalgo's voice?",
-   "body": "Voice & Lip Sync wants to spend 1 credit to swap a pilot line to Oalgo's Cantina voice.",
-   "where": "Open session 4, Voice & Lip Sync"
+   "title": "Re-render the pilot clips, or skip to the full episode?",
+   "body": "The pilot stills were redone, so the two clips are out of date. Re-rendering both costs about 23.5 credits and takes the pilot to ~49, over its 40-credit cap. Or skip and start the full Episode 1.",
+   "where": "Answer in the Showrunner session"
   }
  ],
  "sheet_qc": {
@@ -127,25 +131,44 @@
  },
  "media": {
   "c92532ae-0379-41a6-a363-66c8cabfc0b1": "/_blob/7f211bbb24cc67c9ee66aca059068625",
-  "594a7e0f-3bfd-4801-b162-c2dbe78994e4": "/_blob/6884b20e4f06bb8d9147b21582b94668"
+  "594a7e0f-3bfd-4801-b162-c2dbe78994e4": "/_blob/6884b20e4f06bb8d9147b21582b94668",
+  "67af44d9-6078-41f8-a81b-c02fa0540022": "/_blob/163fa2fab2875ed13b6b1cd8bee319bb"
  },
  "generations": [
   {
+   "id": "67af44d9-6078-41f8-a81b-c02fa0540022",
+   "type": "video",
+   "status": "completed",
+   "model": "voice_change_merge",
+   "prompt": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101915_67af44d9-6078-41f8-a81b-c02fa0540022.mp4",
+   "created": 1797157155.361995
+  },
+  {
+   "id": "34b67a83-70c0-4490-bad8-1562b2f084c2",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2_6",
+   "prompt": "The first attached reference image is Oalgo's character sheet: match his face, his head and his body EXACTLY as on the sheet, with the same size and proportions and the same white JUPITER ONE suit. Do not exaggerate or e",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101820_34b67a83-70c0-4490-bad8-1562b2f084c2.png",
+   "created": 1797157100.605164
+  },
+  {
    "id": "646703fc-02e2-4199-8482-8eeff202aa77",
    "type": "image",
-   "status": "in_progress",
+   "status": "completed",
    "model": "gpt_image_2_6",
    "prompt": "The first attached reference image is Oalgo's character sheet: match his face, his stocky build with natural human proportions and his white JUPITER ONE suit exactly. The second attached reference image is the Keys refer",
-   "url": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101408_646703fc-02e2-4199-8482-8eeff202aa77.png",
    "created": 1797156848.386449
   },
   {
    "id": "65f23710-6edc-4a1e-89a1-4204a4dc257f",
    "type": "image",
-   "status": "in_progress",
+   "status": "completed",
    "model": "gpt_image_2_6",
    "prompt": "The first attached reference image is the Keys reference and the corridor: match the slim antique brass skeleton keys, each with a long thin shaft, an ornate bit and a small round ornate brass bow holding a tiny lifelike",
-   "url": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101407_65f23710-6edc-4a1e-89a1-4204a4dc257f.png",
    "created": 1797156847.873139
   },
   {
