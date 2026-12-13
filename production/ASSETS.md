@@ -69,6 +69,7 @@
 ## Video clips (Video Creator)
 | Ep | Shot | Job ID | Length | Status |
 |---|---|---|---|---|
+| 01 | 26 | 7c951112-0893-4439-a4a3-d86cea346d44 | 4 s | veo3_1 720x1280, start_image 9f0fedb3. Video Creator frame check: Piegengoo runs down the corridor shouting, phone in hand, rocket patch on model; the recorder isn't clearly in frame. Audio and line: QC to check. PENDING QC |
 | 01 | 11 | 4714920f-dc55-4ff0-803d-f782616d0bec | 4 s | veo3_1 720x1280, start_image a510e458. Video Creator frame check: AD b: Piegengoo grins with the Cantina app phone steady beside his face. NOTE: the phone vanishes at ~3.5 s; trim ≤3.3 s. Audio and line: QC to check. PENDING QC |
 | 01 | 14 | c97c4725-2300-494a-81ed-59d5e02f9ede | 4 s | veo3_1 720x1280, start_image 547487be. Video Creator frame check: Oalgo hugs the old helmet in front of the Jupiter window, crying (tears subtle at this size). NOTE: the helmet slips at ~3.5 s; trim ≤3.3 s. Audio and line: QC to check. PENDING QC |
 | 01 | 17 | 313b98db-1b97-488d-8def-c75172dc3e74 | 4 s | veo3_1 720x1280, start_image 9bd2173a. Video Creator frame check: Slow push along the hull covered in keys, Jupiter below. On model, no dialogue. Audio and line: QC to check. PENDING QC |
