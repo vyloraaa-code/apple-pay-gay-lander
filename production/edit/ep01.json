@@ -1,0 +1,628 @@
+{
+  "episode": "ep01",
+  "output": "out/ep01.mp4",
+  "captions": {
+    "font": "Inter Black",
+    "size": 104,
+    "y": 0.55
+  },
+  "watermark": {
+    "path": "assets/made-with-cantina-banner.png",
+    "width": 432,
+    "y": 0.75,
+    "start": 0
+  },
+  "grade": {
+    "strength": 1.0,
+    "grain": 5,
+    "vignette": true
+  },
+  "pacing": {
+    "avg": 1.8,
+    "max": 5.2,
+    "line_start": 0.5
+  },
+  "music": [
+    {
+      "path": "music/chase.mp3",
+      "from": "S01",
+      "to": "S03",
+      "volume": 0.16,
+      "fade": 0.3
+    },
+    {
+      "path": "music/flashback.mp3",
+      "from": "S05",
+      "to": "S13",
+      "volume": 0.14,
+      "fade": 0.8
+    },
+    {
+      "path": "music/swell.mp3",
+      "from": "S14",
+      "to": "S15",
+      "volume": 0.2,
+      "fade": 0.8,
+      "offset": 8.0
+    },
+    {
+      "path": "music/drone.mp3",
+      "from": "S16",
+      "to": "S21",
+      "volume": 0.18,
+      "fade": 0.6
+    },
+    {
+      "path": "music/sting.mp3",
+      "from": "S22",
+      "to": "S23",
+      "volume": 0.45,
+      "duck": false,
+      "fade": 0.4
+    },
+    {
+      "path": "music/chase.mp3",
+      "from": "S23",
+      "to": "S27b",
+      "volume": 0.15,
+      "fade": 0.4,
+      "offset": 6.0
+    },
+    {
+      "path": "music/flashback.mp3",
+      "from": "S29",
+      "to": "S29",
+      "volume": 0.12,
+      "fade": 0.5,
+      "offset": 18.0
+    }
+  ],
+  "sfx": [
+    {
+      "path": "sfx/alarm.wav",
+      "shot": "S01",
+      "at": 0.0,
+      "volume": 0.2
+    },
+    {
+      "path": "sfx/alarm.wav",
+      "shot": "S02",
+      "at": 0.0,
+      "volume": 0.18
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_110446_845e9b67-3249-481e-9437-da0a29271ac7.mp4",
+      "in": 0.0,
+      "out": 2.34,
+      "text": "Help! The keys are chasing me!",
+      "speech": [
+        [
+          0.0,
+          0.3,
+          "Help!"
+        ],
+        [
+          0.72,
+          2.1,
+          "The keys are chasing me!"
+        ]
+      ],
+      "lufs": -16,
+      "sfx": [
+        {
+          "path": "sfx/keys_jingle.wav",
+          "at": 0.0,
+          "volume": 0.35
+        }
+      ],
+      "look": [
+        "red_alert",
+        "blackbox"
+      ],
+      "zoom": 1.12,
+      "_note": "Veo 845e9b67 (supersedes c92532ae). cuts.py: speech 0.00-0.24 + 0.72-2.04 -> trim 0.00-2.34. Same scene as S03, so same red_alert look; static 1.12 punch-in (wide shot).",
+      "_audio_todo": "original Veo voice until Voice redoes the Oalgo swap from stems/ep01_s01_845e9b67_0-3s_norm.wav; then add \"audio\": {\"path\": \"../voice/<swap>.wav\", \"offset\": 0.0}"
+    },
+    {
+      "id": "S02",
+      "clip": null,
+      "dur": 1.8,
+      "text": "Cuh who opened the door?!",
+      "look": [
+        "red_alert",
+        "blackbox"
+      ]
+    },
+    {
+      "id": "S03",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_105701_1c072b87-8f69-49df-847f-f0b93891bcbb.mp4",
+      "in": 0.0,
+      "out": 1.5,
+      "text": "Keys! Keys! Keys!",
+      "speech": [
+        [
+          0.0,
+          0.42,
+          "Keys!"
+        ],
+        [
+          0.42,
+          0.82,
+          "Keys!"
+        ],
+        [
+          0.82,
+          1.5,
+          "Keys!"
+        ]
+      ],
+      "_note": "Veo 1c072b87, USER APPROVED + QC PASS. QC trim 0.0-1.5. Meme chant (user decision, risk accepted) from source 0.15 s. Chant 1.8 s: the 3rd 'Keys!' tails ~0.3 s into the S04 static card. Grade per QC: red_alert (strobe pulse, vignette, contrast).",
+      "sfx": [
+        {
+          "path": "../voice/keys_chant_meme.mp3",
+          "at": 0.0,
+          "offset": 0.15,
+          "duration": 1.8,
+          "volume": 1.0,
+          "fade": 0.08
+        },
+        {
+          "path": "sfx/keys_jingle.wav",
+          "at": 0.0,
+          "volume": 0.3
+        }
+      ],
+      "look": [
+        "red_alert",
+        "blackbox"
+      ],
+      "lock": true,
+      "volume": 0.35,
+      "zoom": [
+        1.1,
+        1.25
+      ]
+    },
+    {
+      "id": "S04",
+      "card": {
+        "text": "RECOVERED BLACK BOX, JUPITER ONE, 2011",
+        "duration": 2.0,
+        "background": "static"
+      },
+      "sfx": [
+        {
+          "path": "sfx/keys_jingle.wav",
+          "at": 0.6,
+          "volume": 0.12
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "clip": null,
+      "dur": 2.2,
+      "text": "I was nine. I picked a planet.",
+      "look": "flashback",
+      "mute": true,
+      "title": {
+        "text": "25 YEARS EARLIER",
+        "mode": "overlay",
+        "at": 0.0,
+        "duration": 1.6,
+        "y": 0.22
+      },
+      "_vo_todo": "Kid Oalgo silent in Veo; lay adult Oalgo V.O. from Voice as \"audio\" (or sfx) when delivered"
+    },
+    {
+      "id": "S06",
+      "clip": null,
+      "dur": 1.9,
+      "text": "Jupiter?! You can't even ride a bike!",
+      "look": "flashback"
+    },
+    {
+      "id": "S07",
+      "clip": null,
+      "dur": 2.2,
+      "text": "They laughed. I kept looking up.",
+      "look": "flashback",
+      "mute": true,
+      "_vo_todo": "adult Oalgo V.O. from Voice"
+    },
+    {
+      "id": "S08",
+      "clip": null,
+      "dur": 1.9,
+      "text": "We're go for launch Captain bro.",
+      "look": "warm",
+      "title": {
+        "text": "2011",
+        "mode": "overlay",
+        "at": 0.0,
+        "duration": 1.2,
+        "y": 0.22
+      },
+      "sfx": [
+        {
+          "path": "sfx/rumble.wav",
+          "at": 0.0,
+          "volume": 0.25,
+          "duration": 3.5,
+          "fade": 0.5
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "clip": null,
+      "dur": 1.7,
+      "text": "Told y'all I'd make it.",
+      "look": "warm",
+      "sfx": [
+        {
+          "path": "sfx/rumble.wav",
+          "at": 0.0,
+          "volume": 0.45,
+          "offset": 3.0,
+          "duration": 2.0,
+          "fade": 0.3
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "clip": null,
+      "dur": 2.3,
+      "text": "Cuh smile! I'm filming this on Cantina.",
+      "look": "none",
+      "fx": [
+        {
+          "type": "countdown",
+          "at": 0.0,
+          "duration": 3.0,
+          "from": 3
+        }
+      ],
+      "sfx": [
+        {
+          "path": "sfx/shutter.wav",
+          "at": 0.0,
+          "volume": 0.5
+        },
+        {
+          "path": "sfx/beep.wav",
+          "at": 0.0,
+          "volume": 0.45
+        },
+        {
+          "path": "sfx/beep.wav",
+          "at": 1.0,
+          "volume": 0.45
+        },
+        {
+          "path": "sfx/beep_go.wav",
+          "at": 2.0,
+          "volume": 0.45
+        }
+      ],
+      "_ad": "bible 4b-B: screen must show cantina-app-screen.png exactly; if Veo warps it add fx paste (track) with assets/cantina-app-screen.png"
+    },
+    {
+      "id": "S11",
+      "clip": null,
+      "dur": 1.3,
+      "text": "Download Cantina!",
+      "look": "none",
+      "_ad": "4b-B part 2; same paste fallback"
+    },
+    {
+      "id": "S12",
+      "clip": null,
+      "dur": 1.9,
+      "text": "Jupiter here we come. History bro.",
+      "look": "warm"
+    },
+    {
+      "id": "S13",
+      "clip": null,
+      "dur": 2.2,
+      "text": "Cuh that's Jupiter. That's REALLY Jupiter.",
+      "look": "none"
+    },
+    {
+      "id": "S14",
+      "clip": null,
+      "dur": 2.4,
+      "text": "Mama. Your telescope kid made it.",
+      "look": "warm"
+    },
+    {
+      "id": "S15",
+      "clip": null,
+      "dur": 1.7,
+      "text": "Cuh I'm proud of you fr.",
+      "look": "warm"
+    },
+    {
+      "id": "S16",
+      "clip": null,
+      "dur": 1.8,
+      "text": "Nobody unlocks this door bro.",
+      "look": "none",
+      "sfx": [
+        {
+          "path": "sfx/beep.wav",
+          "at": 0.1,
+          "volume": 0.35
+        }
+      ]
+    },
+    {
+      "id": "S17",
+      "clip": null,
+      "dur": 2.0,
+      "text": "",
+      "look": "night",
+      "captions": false,
+      "sfx": [
+        {
+          "path": "sfx/keys_jingle.wav",
+          "at": 0.0,
+          "volume": 0.15
+        }
+      ]
+    },
+    {
+      "id": "S18",
+      "clip": null,
+      "dur": 2.1,
+      "text": "Open it and Earth's mine bro?",
+      "look": "night"
+    },
+    {
+      "id": "S19",
+      "clip": null,
+      "dur": 1.2,
+      "text": "Deal bro.",
+      "look": "night"
+    },
+    {
+      "id": "S20",
+      "clip": null,
+      "dur": 1.7,
+      "text": "Cuh Bex? What you doing?!",
+      "look": "night",
+      "sfx": [
+        {
+          "path": "sfx/beep.wav",
+          "at": 0.0,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "S21",
+      "clip": null,
+      "dur": 1.6,
+      "text": "Nothing personal bro.",
+      "look": "red_alert",
+      "sfx": [
+        {
+          "path": "sfx/hatch.wav",
+          "at": 0.9,
+          "volume": 0.6
+        },
+        {
+          "path": "sfx/alarm.wav",
+          "at": 1.2,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "S22",
+      "clip": null,
+      "dur": 1.8,
+      "text": "Keys! Keys! Keys!",
+      "look": [
+        "red_alert",
+        "blackbox"
+      ],
+      "volume": 0.35,
+      "lock": true,
+      "speech": [
+        [
+          0.0,
+          0.42,
+          "Keys!"
+        ],
+        [
+          0.42,
+          0.82,
+          "Keys!"
+        ],
+        [
+          0.82,
+          1.8,
+          "Keys!"
+        ]
+      ],
+      "sfx": [
+        {
+          "path": "../voice/keys_chant_meme.mp3",
+          "at": 0.0,
+          "offset": 0.15,
+          "duration": 2.0,
+          "volume": 1.0,
+          "fade": 0.15
+        },
+        {
+          "path": "sfx/boom.wav",
+          "at": 0.0,
+          "volume": 0.5
+        },
+        {
+          "path": "sfx/keys_jingle.wav",
+          "at": 0.0,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "S23",
+      "clip": null,
+      "dur": 1.7,
+      "text": "Bex what did you DO?!",
+      "look": "red_alert",
+      "sfx": [
+        {
+          "path": "sfx/alarm.wav",
+          "at": 0.0,
+          "volume": 0.18
+        }
+      ]
+    },
+    {
+      "id": "S24",
+      "clip": null,
+      "dur": 1.7,
+      "text": "Enjoy Jupiter bro.",
+      "look": "none",
+      "sfx": [
+        {
+          "path": "sfx/whoosh.wav",
+          "at": 0.6,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "S25",
+      "clip": null,
+      "dur": 1.4,
+      "text": "Piegengoo RUN!",
+      "look": [
+        "red_alert",
+        "blackbox"
+      ],
+      "sfx": [
+        {
+          "path": "sfx/alarm.wav",
+          "at": 0.0,
+          "volume": 0.2
+        }
+      ]
+    },
+    {
+      "id": "S26",
+      "clip": null,
+      "dur": 1.9,
+      "text": "Cuh keep the black box recording!",
+      "look": [
+        "red_alert",
+        "blackbox"
+      ],
+      "sfx": [
+        {
+          "path": "sfx/keys_jingle.wav",
+          "at": 0.0,
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "id": "S27a",
+      "clip": null,
+      "dur": 2.0,
+      "text": "If anyone finds this black box",
+      "look": [
+        "red_alert",
+        "blackbox"
+      ]
+    },
+    {
+      "id": "S27b",
+      "clip": null,
+      "dur": 1.6,
+      "text": "It was Bex.",
+      "look": [
+        "red_alert",
+        "blackbox"
+      ],
+      "sfx": [
+        {
+          "path": "sfx/keys_jingle.wav",
+          "at": 0.0,
+          "volume": 0.35
+        }
+      ]
+    },
+    {
+      "id": "S28",
+      "clip": null,
+      "dur": 1.6,
+      "text": "Keys! Keys! Keys!",
+      "look": [
+        "red_alert",
+        "blackbox"
+      ],
+      "volume": 0.35,
+      "lock": true,
+      "speech": [
+        [
+          0.0,
+          0.42,
+          "Keys!"
+        ],
+        [
+          0.42,
+          0.82,
+          "Keys!"
+        ],
+        [
+          0.82,
+          1.6,
+          "Keys!"
+        ]
+      ],
+      "sfx": [
+        {
+          "path": "../voice/keys_chant_meme.mp3",
+          "at": 0.0,
+          "offset": 0.15,
+          "duration": 1.6,
+          "volume": 1.0,
+          "fade": 0.02
+        }
+      ]
+    },
+    {
+      "id": "S28x",
+      "card": {
+        "text": "RECORDING ENDS",
+        "duration": 1.0,
+        "background": "static"
+      }
+    },
+    {
+      "id": "S29",
+      "clip": null,
+      "dur": 2.6,
+      "text": "Part 2? Download Cantina!",
+      "look": "warm",
+      "fx": [
+        {
+          "type": "flyin",
+          "text": "PART 2?",
+          "at": 0.2,
+          "y": 0.14
+        }
+      ],
+      "_ad": "bible 4b-C: Oalgo holds the banner; if the logo warps add fx paste with assets/made-with-cantina-banner.png (keys/track)"
+    }
+  ]
+}
