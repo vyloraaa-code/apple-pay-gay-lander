@@ -1,27 +1,27 @@
 {
- "fetched_at": "2026-12-13T08:52:00Z",
+ "fetched_at": "2026-12-13T09:09:00Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
   "Showrunner": {
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
-   "bucket": "blocked",
+   "bucket": "working",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Waiting on your calls: outline swaps, a new villain name, Piegengoo retake",
+   "note": "Coordinating the next step after the final script",
    "needs": null
   },
   "Script Writer": {
    "id": "session_01VJvi8FQeycmDL7FgF5ct7A",
-   "bucket": "blocked",
+   "bucket": "completed",
    "created_at": "2026-12-13T08:17:43Z",
-   "note": "Wrote the EP01 v3 outline; asks whether to apply changes 1–5",
+   "note": "EP01 full script done: The 2011 Jupiter Incident, Part 1",
    "needs": null
   },
   "Image Generator": {
    "id": "session_01VJvi8GkrvYRgB5XDyjJc1N",
    "bucket": "blocked",
    "created_at": "2026-12-13T08:17:45Z",
-   "note": "Made 4 new sheets; asks keep or redo Piegengoo",
+   "note": "Asks how to fix the chest patch: redo 3 sheets or fix it per shot",
    "needs": null
   },
   "Video Creator": {
@@ -33,23 +33,23 @@
   },
   "Voice & Lip Sync": {
    "id": "session_01VJvi8JAUHD7rSF6DavDPjS",
-   "bucket": "blocked",
+   "bucket": "working",
    "created_at": "2026-12-13T08:17:48Z",
-   "note": "Asks if “Peigengoo clean” is the official pigeon voice",
+   "note": "Working on the voices",
    "needs": null
   },
   "Editor": {
    "id": "session_01VJvi8FM891xh1dUd7WLniN",
-   "bucket": "working",
+   "bucket": "completed",
    "created_at": "2026-12-13T08:17:50Z",
-   "note": "Added the official Made with Cantina watermark",
+   "note": "Ad effects ready; audio plan (~25 cr) awaits approval",
    "needs": null
   },
   "QC Checker": {
    "id": "session_01VJvi8Findc1wkbboeVCbxa",
    "bucket": "blocked",
    "created_at": "2026-12-13T08:17:52Z",
-   "note": "Sheets re-check: Oalgo, Keys, Bex pass; Piegengoo fails. Flags v3 outline as too close to the competitor",
+   "note": "EP01 script final PASS; waiting on the cast sign-off",
    "needs": null
   },
   "Dashboard": {
@@ -76,29 +76,19 @@
  "stage_overrides": {},
  "needs": [
   {
-   "title": "Decide the EP01 v3 story",
-   "body": "QC says the outline is too close to the competitor's Part 1. Approve the writer's changes 1–5, and say whether the keys chant out loud or only as a sound effect.",
-   "where": "Answer in the Showrunner session"
-  },
-  {
-   "title": "Name a new villain",
-   "body": "Sanana Bex replaced Commander Dill, but QC flagged originality. Pick the villain's name and confirm the Cantina bot it is based on.",
-   "where": "Answer in the Showrunner session"
-  },
-  {
-   "title": "Piegengoo: keep or retake?",
-   "body": "The athletic v3 sheet fails QC because the head doesn't match @pigeongoo. Keep it, or retake the head for about 1.5 credits.",
-   "where": "Answer in the Showrunner session"
-  },
-  {
-   "title": "Confirm Piegengoo's voice",
-   "body": "Is the existing “Peigengoo clean” voice the official pigeon voice? If so, Voice can skip cloning it.",
-   "where": "Open session 4, Voice & Lip Sync"
-  },
-  {
-   "title": "Approve the new cast sheets",
-   "body": "Oalgo v2, the gold Keys and the banana character passed QC. Check them in the cast section and give the final OK.",
+   "title": "Approve the cast sheets",
+   "body": "Oalgo v2, the gold Keys, Sanana Bex and athletic Piegengoo are all waiting for your sign-off. Shot stills can't start until they're approved.",
    "where": "Cast section below"
+  },
+  {
+   "title": "Chest patch: redo or fix per shot?",
+   "body": "Image Generator asks whether to redo the patch on all three sheets (about 5 credits) or set the right patch in each shot image instead.",
+   "where": "Answer in the Showrunner session"
+  },
+  {
+   "title": "Audio plan, about 25 credits",
+   "body": "The Editor's music and sound-effects plan (edit/AUDIO-PLAN.md) is waiting for approval before anything is generated.",
+   "where": "Answer in the Showrunner session"
   }
  ],
  "sheet_qc": {
