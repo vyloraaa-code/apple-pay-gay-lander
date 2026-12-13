@@ -31,7 +31,7 @@ Make short AI drama videos for the AffiliateNetwork **Cantina (Jupiter Incident 
 | **The Keys** | The official Cantina **"Keyalgo"** look: shiny **gold** modern keys whose round head **is Oalgo's face**. They swarm, scream, whisper "turn me…" and "hungry…". **Lil Key** is a tiny, cute baby-faced version. | Cloned from the @keyalgo Cantina voice. |
 | **Houston** | Voice on the radio only. | Calm, ominous. |
 
-Everyone wears the **JUPITER ONE** suit: white padded spacesuit, glossy blue neck ring, US flag patch on the left arm, ONE round JUPITER ONE patch on the chest (master design: an orange Jupiter disc, NO rings, cream border, "JUPITER ONE" text; never a rocket or Saturn), grey chest box with red and white buttons.
+Everyone wears the **JUPITER ONE** suit: white padded spacesuit, glossy blue neck ring, US flag patch on the left arm, ONE round JUPITER ONE patch on the chest (master design = the patch on Oalgo sheet 4963a161: orange disc with a rocket, "JUPITER ONE" text; NO ringed/Saturn planet), grey chest box with red and white buttons.
 The exact sheet prompts are in `prompts/character-sheets.md`. Approved reference images and their IDs go in `ASSETS.md`.
 
 ## 4. Look and editing style (copied from the reference)
