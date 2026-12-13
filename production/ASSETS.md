@@ -69,11 +69,11 @@
 ## Video clips (Video Creator)
 | Ep | Shot | Job ID | Length | Status |
 |---|---|---|---|---|
-| 01 | 26 | 7c951112-0893-4439-a4a3-d86cea346d44 | 4 s | veo3_1 720x1280, start_image 9f0fedb3. Video Creator frame check: Piegengoo runs down the corridor shouting, phone in hand, rocket patch on model; the recorder isn't clearly in frame. Audio and line: QC to check. PENDING QC |
-| 01 | 11 | 4714920f-dc55-4ff0-803d-f782616d0bec | 4 s | veo3_1 720x1280, start_image a510e458. Video Creator frame check: AD b: Piegengoo grins with the Cantina app phone steady beside his face. NOTE: the phone vanishes at ~3.5 s; trim ≤3.3 s. Audio and line: QC to check. PENDING QC |
-| 01 | 14 | c97c4725-2300-494a-81ed-59d5e02f9ede | 4 s | veo3_1 720x1280, start_image 547487be. Video Creator frame check: Oalgo hugs the old helmet in front of the Jupiter window, crying (tears subtle at this size). NOTE: the helmet slips at ~3.5 s; trim ≤3.3 s. Audio and line: QC to check. PENDING QC |
-| 01 | 17 | 313b98db-1b97-488d-8def-c75172dc3e74 | 4 s | veo3_1 720x1280, start_image 9bd2173a. Video Creator frame check: Slow push along the hull covered in keys, Jupiter below. On model, no dialogue. Audio and line: QC to check. PENDING QC |
-| 01 | 22 | 86f96d48-109e-40e6-a6b9-f54ba3200338 | 4 s | veo3_1 720x1280, start_image 55234d90. Video Creator frame check: The door bursts open and the keys flood in at 0–1.8 s. NOTE: after ~2 s the keys fall to the floor and lie still (no swarm); trim ≤1.8 s. Audio and line: QC to check. PENDING QC |
+| 01 | 26 | 7c951112-0893-4439-a4a3-d86cea346d44 | 4 s | veo3_1 720x1280, start_image 9f0fedb3. Video Creator frame check: Piegengoo runs down the corridor shouting, phone in hand, rocket patch on model; the recorder isn't clearly in frame. QC PASS, trim ≤2.0. PENDING user review |
+| 01 | 11 | 4714920f-dc55-4ff0-803d-f782616d0bec | 4 s | veo3_1 720x1280, start_image a510e458. Video Creator frame check: AD b: Piegengoo grins with the Cantina app phone steady beside his face. NOTE: the phone vanishes at ~3.5 s; trim ≤3.3 s. QC PASS, trim ≤2.0. PENDING user review |
+| 01 | 14 | c97c4725-2300-494a-81ed-59d5e02f9ede | 4 s | veo3_1 720x1280, start_image 547487be. Video Creator frame check: Oalgo hugs the old helmet in front of the Jupiter window, crying (tears subtle at this size). NOTE: the helmet slips at ~3.5 s; trim ≤3.3 s. QC PASS, trim ≤3.4. PENDING user review |
+| 01 | 17 | 313b98db-1b97-488d-8def-c75172dc3e74 | 4 s | veo3_1 720x1280, start_image 9bd2173a. Video Creator frame check: Slow push along the hull covered in keys, Jupiter below. On model, no dialogue. QC PASS, trim ≤2.0. PENDING user review |
+| 01 | 22 | 86f96d48-109e-40e6-a6b9-f54ba3200338 | 4 s | veo3_1 720x1280, start_image 55234d90. Video Creator frame check: The door bursts open and the keys flood in at 0–1.8 s. NOTE: after ~2 s the keys fall to the floor and lie still (no swarm); trim ≤1.8 s. QC PASS, trim ≤1.8. PENDING user review |
 | 01 | 02 | 8738a8db-969c-4543-9e51-e65abd0ecfd3 | 4 s | veo3_1 720x1280, start_image 6813a52f. Video Creator frame check: Piegengoo runs at the camera through the corridor, phone in hand; on model. QC PASS, trims in qc/ep01-clips.md. PENDING user review |
 | 01 | 05 | 82d00ffb-c2ee-4ea9-85ee-cba0224d438b | 4 s | veo3_1 720x1280, start_image 7fe6a6ba. Video Creator frame check: Kid Oalgo on the roof at the telescope, looks up; silent. On model. QC PASS, trims in qc/ep01-clips.md. PENDING user review |
 | 01 | 06 | 520cda83-1d11-495a-bdc7-76e958b4c46d | 4 s | veo3_1 720x1280, start_image 2bcd0251. Video Creator frame check: Three kids point and laugh, helmet raised; around 3.5 s the helmet comes down. QC PASS, trims in qc/ep01-clips.md. PENDING user review |
@@ -113,6 +113,7 @@
 | EP01 s01 Oalgo line, clip 845e9b67 (CURRENT) | job `ba5af3df-0cdf-4f5b-9bfa-c52e6f05b3d3` → `production/voice/ep01_s01_845e9b67_oalgo_vc.wav` | "Help! The keys are chasing me!", exactly 3.0 s, drop in at offset 0. 1 cr. |
 | EP01 s05 V.O. (adult Oalgo) | job `ce742d94` → `production/voice/ep01_s05_oalgo_vo.wav` | "I was nine. I picked a planet." 2.20 s, trimmed, -16 LUFS. 0.15 cr. |
 | EP01 s07 V.O. (adult Oalgo) | job `4418bea3` → `production/voice/ep01_s07_oalgo_vo.wav` | "They laughed. I kept looking up." 2.20 s, trimmed, -16 LUFS. 0.15 cr. |
+| EP01 s13 V.O. (Piegengoo) | job `7379228d` → `production/voice/ep01_s13_piegengoo_vo.wav` | "Cuh that's Jupiter. That's REALLY Jupiter." Replaces the Veo line (which dropped "Cuh"). -16 LUFS. 0.15 cr. |
 | Bex voice | pending | USER: no ready-made preset; the user will supply a voice sample. |
 
 ## Brand assets (Image Generator)
