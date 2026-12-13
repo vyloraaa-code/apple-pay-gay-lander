@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-13T12:21:32Z",
+ "fetched_at": "2026-12-13T12:28:44Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
   "Showrunner": {
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
-   "bucket": "working",
+   "bucket": "blocked",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "All Episode 1 stills and clips done; assembling the cut",
+   "note": "First full cut rendered; asks whether to tighten pacing to the competitor’s speed",
    "needs": null
   },
   "Script Writer": {
@@ -26,9 +26,9 @@
   },
   "Video Creator": {
    "id": "session_01VJvi8Jm5dd4VKAVgzCdLPb",
-   "bucket": "working",
+   "bucket": "done",
    "created_at": "2026-12-13T08:17:47Z",
-   "note": "All clips passed QC; shot 24 retake passed",
+   "note": "All 27 clips passed QC; 448 of 480 approved credits used",
    "needs": null
   },
   "Voice & Lip Sync": {
@@ -40,16 +40,16 @@
   },
   "Editor": {
    "id": "session_01VJvi8FM891xh1dUd7WLniN",
-   "bucket": "working",
+   "bucket": "waiting",
    "created_at": "2026-12-13T08:17:50Z",
-   "note": "Laying voice swaps, trims and per-word captions into the full cut",
+   "note": "All Oalgo/Piegengoo lines in; S24 retake cut in; full cut rendered",
    "needs": null
   },
   "QC Checker": {
    "id": "session_01VJvi8Findc1wkbboeVCbxa",
-   "bucket": "waiting",
+   "bucket": "working",
    "created_at": "2026-12-13T08:17:52Z",
-   "note": "EP01 stills and clips complete; all PASS",
+   "note": "Checking the latest jobs",
    "needs": null
   },
   "Dashboard": {
@@ -192,6 +192,11 @@
   }
  },
  "needs": [
+  {
+   "title": "Tighten the pacing?",
+   "body": "The first full cut is rendered. The Showrunner asks whether the Editor should tighten the pacing now to match the competitor's speed.",
+   "where": "Answer in the Showrunner session"
+  },
   {
    "title": "Send Bex's voice",
    "body": "Every other line is voiced. Voice & Lip Sync needs Sanana Bex's voice (your recording, or pick a Cantina banana bot) for his last 7 lines.",
