@@ -29,6 +29,7 @@
 ## Video clips (Video Creator)
 | Ep | Shot | Job ID | Length | Status |
 |---|---|---|---|---|
+| 01 | 01 (pilot) | c92532ae-0379-41a6-a363-66c8cabfc0b1 | 4 s | Made with Veo from still 54bdb754. Video Creator check: Oalgo on model, suit and patch OK, no burned-in text. The keys swarm thins out in the last ~1.5 s. Dialogue not checked by ear; QC to confirm the line and the lip sync. PENDING QC and user review |
 
 ## Voice (Voice & Lip Sync)
 | Item | ID | Notes |
