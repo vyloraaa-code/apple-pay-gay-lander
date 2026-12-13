@@ -8,7 +8,7 @@
 | Oalgo | #3 sheet v1 | gpt_image_2_6 | 9c5f5322-20e1-45a4-bb8f-f09ae6f8e295 | REJECTED (off-model) |
 | Oalgo | face ref: user-supplied official Oalgo photo (upload) | — | ea7ff3c7-78d3-4360-a664-8834fa85f695 | REFERENCE |
 | Oalgo | #3 sheet v2 (face ref ea7ff3c7 + outfit #2) | gpt_image_2_6 | 4963a161-86ee-42e6-ac57-2163e5d21bb3 | APPROVED, CURRENT (user 2026-12-13: "the previous one was fine"). Its patch is the master design. |
-| Oalgo | **#3 sheet v3**: natural stocky build matching the reference video (refs ea7ff3c7 + outfit #2) | gpt_image_2_6 | 86fb4697-1440-492f-a22c-19fdacb382d4 | CURRENT. Image Gen review: pass. Awaiting the user. |
+| Oalgo | **#3 sheet v3**: natural stocky build matching the reference video (refs ea7ff3c7 + outfit #2) | gpt_image_2_6 | 86fb4697-1440-492f-a22c-19fdacb382d4 | REJECTED by the user: keep v2 4963a161. Do not use. |
 | Piegengoo | #4 sheet v1 (plump) | seedream_5_5 | e3ec1006-052f-4af5-8ed9-2590d827b436 | SUPERSEDED (user asked for athletic build) |
 | Piegengoo | #4 sheet v2 (ref v1) | seedream_5_5 | a1c3a1d2-e28f-464c-bacc-32929ce94201 | REJECTED (build barely changed) |
 | Piegengoo | **#4 sheet v3, athletic** | seedream_5_5 | 67b414c0-f830-4554-8602-49baeb7b6ee9 | APPROVED by user 2026-12-13 (the rear view shows a sliver of the eye). Patch is Saturn, off-master: fix it per shot |
