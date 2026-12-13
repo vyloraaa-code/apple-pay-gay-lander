@@ -3,7 +3,7 @@ Starting balance on 2026-12-13: 5,153 credits
 
 | Date | Session | Stage | What | Model | Credits | Job ID |
 |---|---|---|---|---|---|---|
-| 2026-12-13 | Showrunner | research | competitor reel analyses ×2 | video_analysis | (see balance) | 09ef21c2…, e9defbad… |
+| 2026-12-13 | Showrunner | research | competitor reel analyses ×2 | video_analysis | 6.35 (derived: 5,153 − balance 5,137.74 − logged 8.91; may include unlogged spend) | 09ef21c2…, e9defbad… |
 | 2026-12-13 | Image Generator | char sheets | #1 Oalgo face | soul_2 | 0.12 | 3161ba07-dc3b-40a0-918b-396d4f8f9196 |
 | 2026-12-13 | Image Generator | char sheets | #2 Oalgo outfit flat-lay | seedream_5_5 | 1.5 | c1c18c31-4d7b-4b97-954e-6c06cbb35fcf |
 | 2026-12-13 | Image Generator | char sheets | #4 Piegengoo sheet | seedream_5_5 | 1.5 | e3ec1006-052f-4af5-8ed9-2590d827b436 |
