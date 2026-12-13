@@ -102,7 +102,7 @@ Method: every still was downloaded at full resolution, the real banner composite
 | 29 | b2e945d4 | ✅ PASS | **The ending ad, per §4b-C:** full-length Oalgo in the cockpit with Jupiter through the window, holding the **exact "Made with cantina" banner** at his chest in both hands. The banner sits above the band ✅. Normal gravity ✅. |
 
 **Batch 1: 22 PASS, 1 FAIL (26: Saturn patch).** Retakes already running: 11 (Saturn patch), 14 (cardboard helmet), 17 and 22 (faces in the band). QC will gate them when their IDs arrive.
-**Ledger:** ❌ **this batch of 23 stills isn't in LEDGER.md yet** (about 23 × 1.25 = 28.75). The Image Generator must log every row before moving on (bible §6).
+**Ledger:** ✅ logged under "ep01 stills" (QC initially missed this because of the stage name; corrected 2026-12-13).
 
 ## Retakes 11, 14, 17, 22 (gpt_image_2), 2026-12-13
 | Shot | Job ID | Result | Notes |
