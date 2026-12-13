@@ -238,7 +238,7 @@ def render_fx(e: dict, seg: Path, seg_dur: float, t0: float, out: Path, base: Pa
         return ("over", d, str(int(e.get("x", 48))), str(int(e.get("y", 170))), t0 + at)
     if kind == "flyin":
         # default: hold until the end of this shot (the last shot = end of video)
-        dur = float(e.get("duration") or (seg_dur - at))
+        dur = float(e.get("duration") or (seg_dur - at + 0.1))  # +0.1 s so the title survives to the very last frame
         d, w, h = fx.flyin(e.get("text", "PART 2?"), out, dur, e.get("style", "ransom"), int(e.get("size", 150)))
         return ("over", d, "(W-w)/2", f"{int(H * float(e.get('y', 0.15)))}-h/2", t0 + at)
     if kind == "paste":
