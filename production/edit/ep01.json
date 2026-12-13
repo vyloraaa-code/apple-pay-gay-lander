@@ -1114,7 +1114,7 @@
     },
     {
       "id": "S24",
-      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120921_60e3be51-7fdf-4943-bd0e-3718ed2a1feb.mp4",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121903_2afcb2b0-c506-4123-b955-81955a279c7c.mp4",
       "text": "Enjoy Jupiter bro.",
       "look": "none",
       "sfx": [
@@ -1124,21 +1124,28 @@
           "volume": 0.5
         }
       ],
-      "_job": "60e3be51-7fdf-4943-bd0e-3718ed2a1feb",
-      "in": 1.2,
-      "out": 3.8,
-      "_trim": "QC interim, decision pending with the Showrunner",
-      "_heard": "Enjoying the silly suits and be better bro.",
-      "speech": [
-        [
-          0.5,
-          2.7,
-          "Enjoy Jupiter bro."
-        ]
-      ],
+      "_job": "2afcb2b0-c506-4123-b955-81955a279c7c",
+      "in": 0.0,
+      "out": 1.8,
+      "_trim": "Retake 2afcb2b0 (supersedes 60e3be51): Whisper base+small both hear 'Enjoy Jupiter, bro.' 0.00-1.40 (p>=0.87). Trim 0-1.8 while Bex's wave still reads; QC to confirm.",
       "volume": 1.0,
-      "_todo": "User: keep Veo's raw Bex for now. Thrusters ducked with the af chain (cut the lows, denoise, lift the 2.5 kHz voice band). Swap in a clean Bex line when the user picks his voice.",
-      "af": "highpass=f=300,afftdn=nf=-30,equalizer=f=2500:t=q:w=1.2:g=6,equalizer=f=90:t=q:w=1:g=-18,equalizer=f=180:t=q:w=1:g=-10"
+      "words": [
+        [
+          0.0,
+          0.48,
+          "Enjoy"
+        ],
+        [
+          0.48,
+          1.0,
+          "Jupiter"
+        ],
+        [
+          1.14,
+          1.45,
+          "bro."
+        ]
+      ]
     },
     {
       "id": "S25",
