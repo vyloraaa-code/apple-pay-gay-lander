@@ -23,3 +23,5 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Image Generator | char sheets redo | Piegengoo v3 retake, athletic build, text only (v2 build barely changed) | seedream_5_5 | 1.5 | 67b414c0-f830-4554-8602-49baeb7b6ee9 |
 | 2026-12-13 | Image Generator | ep01 refs | Kid Oalgo reference (user-approved) | gpt_image_2_6 | 1.75 | 6a2e0439-de3c-471f-90ee-3386fdc69d20 |
 | 2026-12-13 | Voice | voice | Piegengoo voice clone from Cantina pigeongoo intro (user-approved). OVER 30-cr voice cap: clone price not quotable in advance | create_voice_from_confirmed_audio (Voice Element) | 40 | voice cf73807a-0687-44a2-a189-11a7a14a38fb |
+| 2026-12-13 | Image Generator | pilot | ep01 shot 01 still | gpt_image_2_6 (9:16, 1k, medium) | 1 | 54bdb754-1907-4fb2-9c5d-6e62904557a2 |
+| 2026-12-13 | Image Generator | pilot | ep01 shot 03 still | gpt_image_2_6 (9:16, 1k, medium) | 1 | 30ec83cd-e82d-4e5b-928f-09df33b972d4 |
