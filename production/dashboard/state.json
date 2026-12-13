@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-13T12:28:44Z",
+ "fetched_at": "2026-12-13T12:40:01Z",
  "production_start": "2026-12-13T07:43:16Z",
- "final_qc_passed_at": null,
+ "final_qc_passed_at": "2026-12-13T12:30:23Z",
  "sessions": {
   "Showrunner": {
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
-   "bucket": "blocked",
+   "bucket": "done",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "First full cut rendered; asks whether to tighten pacing to the competitor’s speed",
+   "note": "Episode 1 passed final QC; ready to post",
    "needs": null
   },
   "Script Writer": {
@@ -33,30 +33,30 @@
   },
   "Voice & Lip Sync": {
    "id": "session_01VJvi8JAUHD7rSF6DavDPjS",
-   "bucket": "blocked",
+   "bucket": "waiting",
    "created_at": "2026-12-13T08:17:48Z",
-   "note": "13 voice swaps done (Oalgo, Piegengoo); needs Bex’s voice for his last 7 lines",
+   "note": "Optional: Bex’s 7 lines could still be re-voiced if you send a sample",
    "needs": null
   },
   "Editor": {
    "id": "session_01VJvi8FM891xh1dUd7WLniN",
-   "bucket": "waiting",
+   "bucket": "done",
    "created_at": "2026-12-13T08:17:50Z",
-   "note": "All Oalgo/Piegengoo lines in; S24 retake cut in; full cut rendered",
+   "note": "EP01 v1.1: PART 2? holds to the last frame",
    "needs": null
   },
   "QC Checker": {
    "id": "session_01VJvi8Findc1wkbboeVCbxa",
-   "bucket": "working",
+   "bucket": "done",
    "created_at": "2026-12-13T08:17:52Z",
-   "note": "Checking the latest jobs",
+   "note": "Final pre-post gate PASS at 71.5 s; caption and pinned comment ready",
    "needs": null
   },
   "Dashboard": {
    "id": "session_01VJvi8G8Sw2vCqHFFmgtxbV",
-   "bucket": "working",
+   "bucket": "done",
    "created_at": "2026-12-13T08:30:40Z",
-   "note": "Live studio refresh",
+   "note": "Final snapshot published; live feed still works",
    "needs": null
   }
  },
@@ -185,22 +185,28 @@
    "status": "done"
   },
   "Voice": {
-   "status": "blocked"
+   "status": "done",
+   "end": "2026-12-13T12:21:00Z"
   },
   "Editor": {
-   "status": "working"
+   "status": "done",
+   "end": "2026-12-13T12:28:00Z"
+  },
+  "Final QC": {
+   "status": "done",
+   "end": "2026-12-13T12:30:23Z"
   }
  },
  "needs": [
   {
-   "title": "Tighten the pacing?",
-   "body": "The first full cut is rendered. The Showrunner asks whether the Editor should tighten the pacing now to match the competitor's speed.",
-   "where": "Answer in the Showrunner session"
+   "title": "Post Episode 1",
+   "body": "Final QC passed (71.5 s). The caption starts with #madewithcantina and the pinned comment is ready in production/qc/ep01-final.md. Submit the post link right after posting.",
+   "where": "Get the final video from the Showrunner"
   },
   {
-   "title": "Send Bex's voice",
-   "body": "Every other line is voiced. Voice & Lip Sync needs Sanana Bex's voice (your recording, or pick a Cantina banana bot) for his last 7 lines.",
-   "where": "Open session 4, Voice & Lip Sync"
+   "title": "Optional: Bex's voice",
+   "body": "Bex's 7 lines use the generated voice. Send a sample if you want them re-voiced for a v2.",
+   "where": "Session 4, Voice & Lip Sync"
   }
  ],
  "sheet_qc": {
