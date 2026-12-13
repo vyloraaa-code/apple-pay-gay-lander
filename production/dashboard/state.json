@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-13T09:09:00Z",
+ "fetched_at": "2026-12-13T09:25:30Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
   "Showrunner": {
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
-   "bucket": "working",
+   "bucket": "blocked",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Coordinating the next step after the final script",
+   "note": "Waiting for your answer on the audio plan",
    "needs": null
   },
   "Script Writer": {
@@ -33,9 +33,9 @@
   },
   "Voice & Lip Sync": {
    "id": "session_01VJvi8JAUHD7rSF6DavDPjS",
-   "bucket": "working",
+   "bucket": "blocked",
    "created_at": "2026-12-13T08:17:48Z",
-   "note": "Working on the voices",
+   "note": "Asks if “Peigengoo clean” is the official pigeon voice",
    "needs": null
   },
   "Editor": {
@@ -89,6 +89,11 @@
    "title": "Audio plan, about 25 credits",
    "body": "The Editor's music and sound-effects plan (edit/AUDIO-PLAN.md) is waiting for approval before anything is generated.",
    "where": "Answer in the Showrunner session"
+  },
+  {
+   "title": "Confirm Piegengoo's voice",
+   "body": "Is the existing “Peigengoo clean” voice the official pigeon voice? If so, Voice can skip cloning it.",
+   "where": "Open session 4, Voice & Lip Sync"
   }
  ],
  "sheet_qc": {
