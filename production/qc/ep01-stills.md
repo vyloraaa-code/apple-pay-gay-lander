@@ -69,3 +69,37 @@ Ledger: both are logged at 1.25 each ✅. **Pilot total: 31 + 2.5 = 33.5 of 40.*
 - **Speed:** a dense swarm of brass skeleton keys streaks down the white padded corridor at the lens. Radial motion blur, keys whipping past on both sides, red beacons. It reads instantly as "they're coming at YOU" ✅.
 - **Keys on model:** ornate brass bows with screaming Oalgo faces. The **nearest key's face is sharp and readable** (center), which also answers the blur concern from the script re-check ✅.
 - **Watermark band:** every face is above about 65% of the height. Only the center key's shaft passes behind the banner, and the blurred near-key at the far left edge is outside the band ✅.
+
+---
+
+# FULL EP01 STILLS, batch 1 (23 stills, gpt_image_2), 2026-12-13
+Method: every still was downloaded at full resolution, the real banner composited with the band drawn (40% width, 75% height), viewed in contact sheets, and the chest patches cropped and checked at 100%.
+
+| Shot | Job ID | Result | Notes |
+|---|---|---|---|
+| 02 | 6813a52f | ✅ PASS (soft) | Piegengoo (67b414c0) runs, filming over his shoulder, with his front boot planting on the deck. Normal gravity ✅. Keys in the background ✅. *Soft:* his chest patch is a **navy disc with a red rocket** rather than the orange master. It has no rings and is illegible at phone size, so it's acceptable. |
+| 05 | 7fe6a6ba | ✅ PASS | Kid Oalgo on the roof with the telescope and the cardboard helmet. Reads as about 9 ✅. Only the house is in the band. |
+| 06 | 2bcd0251 | ✅ PASS | Three kids laughing and pointing up, one holding the dented helmet. Mild teasing, not abuse ✅. Faces above the band. |
+| 07 | a8ea8e2c | ✅ PASS | The kid wipes a tear and looks up; the helmet (kid doodles) sits in the band, which is a prop, not a face ✅. |
+| 08 | 590d82da | ✅ PASS | Oalgo (4963a161) with his helmet, and Bex saluting on the launch gantry. Both have the master orange rocket patch ✅. Legs only in the band. |
+| 09 | 8656b721 | ✅ PASS | Oalgo grinning, eyes wet, at liftoff, with an engine glow in the window. Master patch ✅. |
+| 10 | 2086cdc8 | ✅ PASS | **The ad, per §4b-B:** the phone is up to the lens on the right ~45% and shows **the exact Cantina app screenshot**. Piegengoo's eye, beak and lips peek in from the left ✅. Patch: orange rocket, "JUPITER ONE" ✅. The phone screen is above the band ✅. |
+| 12 | 4e30a62c | ✅ PASS | Bex leaning back in the co-pilot seat, Jupiter small in the window ✅. |
+| 13 | c9776b53 | ✅ PASS | The ship in front of giant Jupiter, with no text ✅. |
+| 15 | d42772fb | ✅ PASS | From behind at the window: Piegengoo's hand on Oalgo's shoulder ✅. |
+| 16 | 7a5df923 | ✅ PASS | Bex taps the red panel by the round outer door ✅. Master patch ✅. |
+| 18 | df039f15 | ✅ PASS | Bex at the door crack. A brass key with a tiny Oalgo face peeks in under a glowing Earth hologram ✅. |
+| 19 | bd191f88 | ✅ PASS | Bex's slow evil smile, a close-up in blue light ✅. |
+| 20 | 7eb3e9b7 | ✅ PASS | Piegengoo filming in the dark corridor with the red REC light on ✅. |
+| 21 | c4f12fa5 | ✅ PASS (soft) | Bex pulls the big lever on the outer door ✅. *Soft:* seen from behind, his **left upper arm shows the rocket patch where the US flag belongs**. That's minor at phone size, so no retake. |
+| 23 | 8e3f591b | ✅ PASS | Oalgo jolts awake in his bunk (in a T-shirt with the mission patch) with the brass swarm in the doorway ✅. Faces above the band. |
+| 24 | 52345d9b | ✅ PASS | Bex waves smugly from the pod window as it blasts away, with Jupiter behind ✅. |
+| 25 | 6a726574 | ✅ PASS | The loop: Oalgo runs down the padded red-alarm corridor with the keys behind, framed like 01 ✅. Normal gravity ✅. |
+| **26** | fa525d1d | ❌ **FAIL** | Piegengoo running with his phone past the black box ✅. **But his chest patch is a ringed SATURN planet** ("JUPITER ONE" around a ringed orange planet). That breaks the locked master-patch rule (bible §3: no rings or Saturn). **Retake** with the master-patch line and sheet 4963a161 attached for the patch (1.25). |
+| 27a | 07ce0df2 | ✅ PASS (soft) | Oalgo cornered, talking into the orange black box recorder with sweat and tears ✅. The patch is the orange master design. Its bottom text is a garbled "KUBA"/"NASA"-like smudge, illegible at phone size, so it's acceptable. |
+| 27b | fa906130 | ✅ PASS | An extreme close-up of Oalgo's eyes and mouth at the recorder ✅. Strong likeness. |
+| 28 | a76d3f39 | ✅ PASS | Brass keys lunge with screaming Oalgo faces and glowing eyes, per the prompt ✅. Only shafts are in the band. |
+| 29 | b2e945d4 | ✅ PASS | **The ending ad, per §4b-C:** full-length Oalgo in the cockpit with Jupiter through the window, holding the **exact "Made with cantina" banner** at his chest in both hands. The banner sits above the band ✅. Normal gravity ✅. |
+
+**Batch 1: 22 PASS, 1 FAIL (26: Saturn patch).** Retakes already running: 11 (Saturn patch), 14 (cardboard helmet), 17 and 22 (faces in the band). QC will gate them when their IDs arrive.
+**Ledger:** ❌ **this batch of 23 stills isn't in LEDGER.md yet** (about 23 × 1.25 = 28.75). The Image Generator must log every row before moving on (bible §6).
