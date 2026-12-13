@@ -27,8 +27,10 @@
 ## Shot stills (Image Generator)
 | Ep | Shot | Job ID | Status |
 |---|---|---|---|
-| 01 | **01 (pilot, gpt_image_2)** | 34507c44-d721-4283-bf2b-52c9c1bf25b1 | CURRENT (user switched stills to GPT Image 2). Refs: Oalgo 4963a161 + Keys v3 a7758d46. Pass: face and build match the sheet. |
-| 01 | **03 (pilot, gpt_image_2)** | ad481d26-eefc-4138-a8ab-3ac1136901ce | CURRENT. Refs: Keys v3 a7758d46 + ea7ff3c7. Pass. Note: the lower-right key's face edges into the watermark band. |
+| 01 | **01 (pilot FINAL, gpt_image_2)** | 5338b6f4-2c35-48d1-8049-b2277f748e54 | CURRENT. Running with normal gravity; Oalgo 4963a161 + Keys v3 a7758d46. The watermark band holds only his boot and the floor. Pass. |
+| 01 | **03 (pilot FINAL, gpt_image_2)** | 6d8b98c1-4643-47ed-a23f-a5c26fbcf137 | CURRENT. All 5 key faces sit in the top 45% of the frame; the band holds only a blurred shaft and the floor. Pass. |
+| 01 | 01 (pilot, gpt_image_2, floating: REJECTED) | 34507c44-d721-4283-bf2b-52c9c1bf25b1 | Rejected (gravity rule). (user switched stills to GPT Image 2). Refs: Oalgo 4963a161 + Keys v3 a7758d46. Pass: face and build match the sheet. |
+| 01 | 03 (pilot, gpt_image_2, face in band: REJECTED) | ad481d26-eefc-4138-a8ab-3ac1136901ce | Rejected by QC.. Refs: Keys v3 a7758d46 + ea7ff3c7. Pass. Note: the lower-right key's face edges into the watermark band. |
 | 01 | 01 (pilot v3, gpt_image_2_6, ALTERNATE) | 34b67a83-70c0-4490-bad8-1562b2f084c2 | Alternate. Refs: Oalgo sheet v2 4963a161 + Keys v3 a7758d46. Pass: matches the sheet. The watermark band holds only his knee and boot. |
 | 01 | 01 (pilot v2, REJECTED) | 646703fc-02e2-4199-8482-8eeff202aa77 | Built from the rejected Oalgo v3 sheet. Do not use. |
 | 01 | 03 (pilot v2, gpt_image_2_6, ALTERNATE) | 65f23710-6edc-4a1e-89a1-4204a4dc257f | Alternate. Refs: Keys v3 a7758d46 + ea7ff3c7. Pass, with a note: the blurred foreground key on the lower left reaches slightly into the watermark band. |

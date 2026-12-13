@@ -41,3 +41,5 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Voice | voice | EP01 shot 01 line "Help! The keys are chasing me!" → Oalgo voice (user-approved) | voice_change (element 73867e00) | 1 | 67af44d9-6078-41f8-a81b-c02fa0540022 |
 | 2026-12-13 | Image Generator | pilot | ep01 shot 01 still on gpt_image_2 (user asked for GPT Image 2) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 34507c44-d721-4283-bf2b-52c9c1bf25b1 |
 | 2026-12-13 | Image Generator | pilot | ep01 shot 03 still on gpt_image_2 (user asked for GPT Image 2) | gpt_image_2 (9:16, 1k, medium) | 1.25 | ad481d26-eefc-4138-a8ab-3ac1136901ce |
+| 2026-12-13 | Image Generator | pilot | ep01 shot 01 still on gpt_image_2, running with normal gravity (user + QC fail) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 5338b6f4-2c35-48d1-8049-b2277f748e54 |
+| 2026-12-13 | Image Generator | pilot | ep01 shot 03 still on gpt_image_2, faces kept out of the watermark band (QC fail) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 6d8b98c1-4643-47ed-a23f-a5c26fbcf137 |
