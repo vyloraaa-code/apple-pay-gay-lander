@@ -127,17 +127,19 @@
       "audio": {
         "path": "../voice/ep01_s01_845e9b67_oalgo_vc.wav",
         "offset": 0.0
-      }
+      },
+      "lock": true
     },
     {
       "id": "S02",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_8738a8db-969c-4543-9e51-e65abd0ecfd3.mp4",
       "dur": 1.8,
       "text": "Cuh who opened the door?!",
       "look": [
         "red_alert",
         "blackbox"
-      ]
+      ],
+      "_job": "8738a8db-969c-4543-9e51-e65abd0ecfd3"
     },
     {
       "id": "S03",
@@ -206,7 +208,7 @@
     },
     {
       "id": "S05",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_82d00ffb-c2ee-4ea9-85ee-cba0224d438b.mp4",
       "dur": 2.4,
       "text": "I was nine. I picked a planet.",
       "look": "flashback",
@@ -234,18 +236,20 @@
           "I picked a planet."
         ]
       ],
-      "_note": "Kid Oalgo silent in Veo; adult Oalgo V.O. (Voice 63f3512) replaces the clip audio from the shot's in-point (set audio.offset = clip in-point when the clip lands). Trim the clip to ~2.4 s."
+      "_note": "Kid Oalgo silent in Veo; adult Oalgo V.O. (Voice 63f3512) replaces the clip audio from the shot's in-point (set audio.offset = clip in-point when the clip lands). Trim the clip to ~2.4 s.",
+      "_job": "82d00ffb-c2ee-4ea9-85ee-cba0224d438b"
     },
     {
       "id": "S06",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_520cda83-1d11-495a-bdc7-76e958b4c46d.mp4",
       "dur": 1.9,
       "text": "Jupiter?! You can't even ride a bike!",
-      "look": "flashback"
+      "look": "flashback",
+      "_job": "520cda83-1d11-495a-bdc7-76e958b4c46d"
     },
     {
       "id": "S07",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_4e11a2c4-24f2-4b64-be0a-59ad4611e69b.mp4",
       "dur": 2.4,
       "text": "They laughed. I kept looking up.",
       "look": "flashback",
@@ -266,11 +270,12 @@
           "I kept looking up."
         ]
       ],
-      "_note": "Kid Oalgo silent; adult Oalgo V.O. (Voice 63f3512). Set audio.offset = clip in-point when the clip lands; trim ~2.4 s."
+      "_note": "Kid Oalgo silent; adult Oalgo V.O. (Voice 63f3512). Set audio.offset = clip in-point when the clip lands; trim ~2.4 s.",
+      "_job": "4e11a2c4-24f2-4b64-be0a-59ad4611e69b"
     },
     {
       "id": "S08",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120847_c39b7ae0-1df3-46ee-b1c9-e487cbdbd900.mp4",
       "dur": 1.9,
       "text": "We're go for launch Captain bro.",
       "look": "warm",
@@ -289,11 +294,12 @@
           "duration": 3.5,
           "fade": 0.5
         }
-      ]
+      ],
+      "_job": "c39b7ae0-1df3-46ee-b1c9-e487cbdbd900"
     },
     {
       "id": "S09",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_ed7a895e-fbc4-445d-b144-82d39e9e9649.mp4",
       "dur": 1.7,
       "text": "Told y'all I'd make it.",
       "look": "warm",
@@ -306,11 +312,12 @@
           "duration": 2.0,
           "fade": 0.3
         }
-      ]
+      ],
+      "_job": "ed7a895e-fbc4-445d-b144-82d39e9e9649"
     },
     {
       "id": "S10",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120849_66849c59-9904-42b1-a758-944965aae7e4.mp4",
       "dur": 2.3,
       "text": "Cuh smile! I'm filming this on Cantina.",
       "look": "none",
@@ -344,7 +351,8 @@
           "volume": 0.45
         }
       ],
-      "_ad": "bible 4b-B: screen must show cantina-app-screen.png exactly; if Veo warps it add fx paste (track) with assets/cantina-app-screen.png"
+      "_ad": "bible 4b-B: screen must show cantina-app-screen.png exactly; if Veo warps it add fx paste (track) with assets/cantina-app-screen.png",
+      "_job": "66849c59-9904-42b1-a758-944965aae7e4"
     },
     {
       "id": "S11",
@@ -356,17 +364,19 @@
     },
     {
       "id": "S12",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_f4a635e6-e430-43fd-826a-3cd043a7f562.mp4",
       "dur": 1.9,
       "text": "Jupiter here we come. History bro.",
-      "look": "warm"
+      "look": "warm",
+      "_job": "f4a635e6-e430-43fd-826a-3cd043a7f562"
     },
     {
       "id": "S13",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_b8bc82c3-d911-4429-a626-79ff03bbb629.mp4",
       "dur": 2.2,
       "text": "Cuh that's Jupiter. That's REALLY Jupiter.",
-      "look": "none"
+      "look": "none",
+      "_job": "b8bc82c3-d911-4429-a626-79ff03bbb629"
     },
     {
       "id": "S14",
@@ -377,14 +387,15 @@
     },
     {
       "id": "S15",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120849_b0e94146-bc90-4aa1-9819-8c5365365552.mp4",
       "dur": 1.7,
       "text": "Cuh I'm proud of you fr.",
-      "look": "warm"
+      "look": "warm",
+      "_job": "b0e94146-bc90-4aa1-9819-8c5365365552"
     },
     {
       "id": "S16",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_71fac035-190d-43e9-884a-aabc5a246b15.mp4",
       "dur": 1.8,
       "text": "Nobody unlocks this door bro.",
       "look": "none",
@@ -394,7 +405,8 @@
           "at": 0.1,
           "volume": 0.35
         }
-      ]
+      ],
+      "_job": "71fac035-190d-43e9-884a-aabc5a246b15"
     },
     {
       "id": "S17",
@@ -413,21 +425,23 @@
     },
     {
       "id": "S18",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_ecb6d3a4-df91-45f2-ac48-cb7b4c68090d.mp4",
       "dur": 2.1,
       "text": "Open it and Earth's mine bro?",
-      "look": "night"
+      "look": "night",
+      "_job": "ecb6d3a4-df91-45f2-ac48-cb7b4c68090d"
     },
     {
       "id": "S19",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120916_2c50e043-df0b-4f44-8e0b-59b67503530f.mp4",
       "dur": 1.2,
       "text": "Deal bro.",
-      "look": "night"
+      "look": "night",
+      "_job": "2c50e043-df0b-4f44-8e0b-59b67503530f"
     },
     {
       "id": "S20",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120916_21caa4bf-ea62-48bd-8d5a-68e8c6f0b987.mp4",
       "dur": 1.7,
       "text": "Cuh Bex? What you doing?!",
       "look": "night",
@@ -437,11 +451,12 @@
           "at": 0.0,
           "volume": 0.3
         }
-      ]
+      ],
+      "_job": "21caa4bf-ea62-48bd-8d5a-68e8c6f0b987"
     },
     {
       "id": "S21",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120916_5b212261-472e-42e8-b244-f3d3e4f4ec3e.mp4",
       "dur": 1.6,
       "text": "Nothing personal bro.",
       "look": "red_alert",
@@ -456,7 +471,8 @@
           "at": 1.2,
           "volume": 0.2
         }
-      ]
+      ],
+      "_job": "5b212261-472e-42e8-b244-f3d3e4f4ec3e"
     },
     {
       "id": "S22",
@@ -509,7 +525,7 @@
     },
     {
       "id": "S23",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120917_13c02567-0d84-4f99-977f-375de2d4843f.mp4",
       "dur": 1.7,
       "text": "Bex what did you DO?!",
       "look": "red_alert",
@@ -519,11 +535,12 @@
           "at": 0.0,
           "volume": 0.18
         }
-      ]
+      ],
+      "_job": "13c02567-0d84-4f99-977f-375de2d4843f"
     },
     {
       "id": "S24",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120921_60e3be51-7fdf-4943-bd0e-3718ed2a1feb.mp4",
       "dur": 1.7,
       "text": "Enjoy Jupiter bro.",
       "look": "none",
@@ -533,11 +550,12 @@
           "at": 0.6,
           "volume": 0.5
         }
-      ]
+      ],
+      "_job": "60e3be51-7fdf-4943-bd0e-3718ed2a1feb"
     },
     {
       "id": "S25",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120917_ce6a6f08-0810-4b1b-b04c-8a8c69cecdb2.mp4",
       "dur": 1.4,
       "text": "Piegengoo RUN!",
       "look": [
@@ -550,7 +568,8 @@
           "at": 0.0,
           "volume": 0.2
         }
-      ]
+      ],
+      "_job": "ce6a6f08-0810-4b1b-b04c-8a8c69cecdb2"
     },
     {
       "id": "S26",
@@ -571,17 +590,18 @@
     },
     {
       "id": "S27a",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120918_85e4396b-d6de-4276-b8ce-81faccc1eb53.mp4",
       "dur": 2.0,
       "text": "If anyone finds this black box",
       "look": [
         "red_alert",
         "blackbox"
-      ]
+      ],
+      "_job": "85e4396b-d6de-4276-b8ce-81faccc1eb53"
     },
     {
       "id": "S27b",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120917_f0923073-b771-48da-ac13-8333026a63eb.mp4",
       "dur": 1.6,
       "text": "It was Bex.",
       "look": [
@@ -594,11 +614,12 @@
           "at": 0.0,
           "volume": 0.35
         }
-      ]
+      ],
+      "_job": "f0923073-b771-48da-ac13-8333026a63eb"
     },
     {
       "id": "S28",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120917_225e1e8d-b706-4351-ae05-b04d153eca28.mp4",
       "dur": 1.6,
       "text": "Keys! Keys! Keys!",
       "look": [
@@ -633,7 +654,8 @@
           "volume": 1.0,
           "fade": 0.02
         }
-      ]
+      ],
+      "_job": "225e1e8d-b706-4351-ae05-b04d153eca28"
     },
     {
       "id": "S28x",
@@ -645,7 +667,7 @@
     },
     {
       "id": "S29",
-      "clip": null,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120916_9e8441b3-565e-451e-998f-b7b8fbebd3ff.mp4",
       "dur": 2.6,
       "text": "Part 2? Download Cantina!",
       "look": "warm",
@@ -657,7 +679,8 @@
           "y": 0.14
         }
       ],
-      "_ad": "bible 4b-C: Oalgo holds the banner; if the logo warps add fx paste with assets/made-with-cantina-banner.png (keys/track)"
+      "_ad": "bible 4b-C: Oalgo holds the banner; if the logo warps add fx paste with assets/made-with-cantina-banner.png (keys/track)",
+      "_job": "9e8441b3-565e-451e-998f-b7b8fbebd3ff"
     }
   ]
 }

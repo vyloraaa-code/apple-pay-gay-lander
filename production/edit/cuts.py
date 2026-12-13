@@ -107,6 +107,9 @@ def main() -> None:
     total_old = total_new = 0.0
     for i, shot in enumerate(edl["shots"]):
         sid = shot.get("id", f"S{i + 1:02d}")
+        if shot.get("card") or not shot.get("clip"):
+            print(f"{sid:6} skip ({'title card' if shot.get('card') else 'no clip yet'})")
+            continue
         src = fetch(shot["clip"], base, cache)
         L = clip_len(src)
         old = (float(shot.get("in", 0)), float(shot.get("out", L)))
