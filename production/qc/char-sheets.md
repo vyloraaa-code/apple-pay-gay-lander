@@ -83,3 +83,31 @@ If the banana is **not** a Cantina bot, it's a competitor character, and the epi
 - Remove "rock pigeon", "orange-red eyes", "cere" and "pink" from prompt 4, and describe: a big smooth blue-grey pigeon head; forward-facing brown human eyes with heavy, half-lowered lids and a deadpan stare; a short, stubby, nose-like beak with nostrils; full nude peach-beige lips; a teal iridescent neck. Keep the athletic build.
 - **Patch:** exactly one, in the master design (an orange disc with a navy center and a rocket, JUPITER ONE, **no rings**). Better still, also attach Oalgo sheet 4963a161 for the suit.
 - If this retake also misses, flag it to the Showrunner. Don't loop (bible §6). An alternative is to make his still-time head from the reference directly with `gpt_image_2_6`.
+
+---
+
+# GATE: Kid Oalgo reference 6a2e0439 (2026-12-13)
+QC compared it with Oalgo sheet 4963a161 and photo ea7ff3c7. It's logged at 1.75 credits ✅ (the script estimated ~1.5).
+
+| Item | Result | Note |
+|---|---|---|
+| Likeness to adult Oalgo | ✅ | The same puffy round face, heavy pouted lower lip, small brown eyes and light-tan skin. It clearly reads as "mini Oalgo". |
+| Wardrobe and props per the script | ✅ | A faded red hoodie, jeans and sneakers, and a silver-painted cardboard space helmet under his arm. The helmet has kid-drawn planet and rocket doodles, which is fine because it's a toy, not the mission patch. A full-body view and a close-up, on a neutral backdrop. |
+| Reads as about 9 years old | ⚠️ soft | The face has adult skin texture and an adult expression, so at a glance he can read as a short adult rather than a child. The "25 YEARS EARLIER" card helps. **No retake needed.** In the still prompts for 05 and 07, add: "a young child of about 9, smooth youthful skin, childlike proportions, softer and wider eyes". |
+| Banned content | ✅ | A neutral, fully clothed portrait. |
+
+**VERDICT: PASS**, with the prompt note above for stills 05 and 07.
+
+## Brand media on Higgsfield (for still references)
+- Banner: e7472e3a-cc95-4ebb-8c66-807434a36d22. Attach it to still 29.
+- App screen: 15c53782-f164-40da-b8ea-d8a65d8380e9. Attach it to stills 10 and 11.
+- Master patch: the Oalgo sheet 4963a161 patch (an orange disc with a rocket, no rings), per bible §3.
+
+## Status of the sheet gate
+| Character | Status |
+|---|---|
+| Oalgo 4963a161 | ✅ |
+| Keys 70a1ba6b | ✅ |
+| Sanana Bex a3f85761 | ✅ (the waiver is recorded in bible §3) |
+| Kid Oalgo 6a2e0439 | ✅ |
+| **Piegengoo** | ❌ the retake is pending the user. **Shots with Piegengoo (02, 10, 11, 13, 15, 20, 26) must not start until it passes.** Shots without him may start. |
