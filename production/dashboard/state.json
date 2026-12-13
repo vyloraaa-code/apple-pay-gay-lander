@@ -1,62 +1,62 @@
 {
- "fetched_at": "2026-12-13T10:03:49Z",
+ "fetched_at": "2026-12-13T10:14:42Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
   "Showrunner": {
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
-   "bucket": "working",
+   "bucket": "blocked",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Moving to the pilot test now the cast is approved",
+   "note": "Waiting for your OK in the Voice & Lip Sync session",
    "needs": null
   },
   "Script Writer": {
    "id": "session_01VJvi8FQeycmDL7FgF5ct7A",
    "bucket": "completed",
    "created_at": "2026-12-13T08:17:43Z",
-   "note": "EP01 script cleared by QC; kid-Oalgo prompts updated",
+   "note": "EP01 script approved; the Keys have no voice, chant SFX only",
    "needs": null
   },
   "Image Generator": {
    "id": "session_01VJvi8GkrvYRgB5XDyjJc1N",
-   "bucket": "blocked",
+   "bucket": "working",
    "created_at": "2026-12-13T08:17:45Z",
-   "note": "Asks to make the 2 pilot stills for shots 01 and 03 (~2 cr)",
+   "note": "Making 2 more pilot stills",
    "needs": null
   },
   "Video Creator": {
    "id": "session_01VJvi8Jm5dd4VKAVgzCdLPb",
-   "bucket": "completed",
+   "bucket": "working",
    "created_at": "2026-12-13T08:17:47Z",
-   "note": "Veo 3.1 set up; waiting for approved stills",
+   "note": "Pilot clips: shot 01 on Veo done, shot 03 on Wan 2.7",
    "needs": null
   },
   "Voice & Lip Sync": {
    "id": "session_01VJvi8JAUHD7rSF6DavDPjS",
-   "bucket": "working",
+   "bucket": "blocked",
    "created_at": "2026-12-13T08:17:48Z",
-   "note": "Cloned Piegengoo’s voice; Keys use the meme chant SFX",
+   "note": "Asks to spend 1 credit to swap a line to Oalgo’s voice",
    "needs": null
   },
   "Editor": {
    "id": "session_01VJvi8FM891xh1dUd7WLniN",
-   "bucket": "completed",
+   "bucket": "working",
    "created_at": "2026-12-13T08:17:50Z",
-   "note": "Ad effects ready; audio plan (~25 cr) awaits approval",
+   "note": "Pilot prep: trimmed clip 01, captions, music library made",
    "needs": null
   },
   "QC Checker": {
    "id": "session_01VJvi8Findc1wkbboeVCbxa",
    "bucket": "review_ready",
    "created_at": "2026-12-13T08:17:52Z",
-   "note": "Sheet gate complete: all current sheets PASS",
+   "note": "Pilot stills PASS; clip 01 PASS",
    "needs": null
   },
   "Dashboard": {
    "id": "session_01VJvi8G8Sw2vCqHFFmgtxbV",
    "bucket": "working",
    "created_at": "2026-12-13T08:30:40Z",
-   "note": "Refreshing Production HQ",
+   "note": "Live studio refresh",
    "needs": null
   }
  },
@@ -72,19 +72,35 @@
   "67b414c0-f830-4554-8602-49baeb7b6ee9": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_084457_67b414c0-f830-4554-8602-49baeb7b6ee9.png",
   "a3f85761-8d5e-42a1-8e84-a4e4833cde9a": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_083550_a3f85761-8d5e-42a1-8e84-a4e4833cde9a.png",
   "70a1ba6b-c990-4421-b148-010ef55d99c4": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_083551_70a1ba6b-c990-4421-b148-010ef55d99c4.png",
-  "6a2e0439-de3c-471f-90ee-3386fdc69d20": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_094456_6a2e0439-de3c-471f-90ee-3386fdc69d20.png"
+  "6a2e0439-de3c-471f-90ee-3386fdc69d20": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_094456_6a2e0439-de3c-471f-90ee-3386fdc69d20.png",
+  "594a7e0f-3bfd-4801-b162-c2dbe78994e4": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101251_594a7e0f-3bfd-4801-b162-c2dbe78994e4.mp4",
+  "86fb4697-1440-492f-a22c-19fdacb382d4": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101219_86fb4697-1440-492f-a22c-19fdacb382d4.png",
+  "a7758d46-28ee-4d38-b0c6-a375669a65b9": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101219_a7758d46-28ee-4d38-b0c6-a375669a65b9.png",
+  "c92532ae-0379-41a6-a363-66c8cabfc0b1": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_100225_c92532ae-0379-41a6-a363-66c8cabfc0b1.mp4",
+  "c0b91d14-76a2-4a66-b99a-02b4ba5522bc": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_100113_c0b91d14-76a2-4a66-b99a-02b4ba5522bc.mp3",
+  "8a64a83d-d8ef-4003-bb4d-6b6f8edf74a0": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_100112_8a64a83d-d8ef-4003-bb4d-6b6f8edf74a0.mp3",
+  "36ec8d62-f23a-425b-9c46-cbd8626f1328": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_100112_36ec8d62-f23a-425b-9c46-cbd8626f1328.mp3",
+  "461d1a81-6550-4046-8f99-94529c9419ea": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_100112_461d1a81-6550-4046-8f99-94529c9419ea.mp3",
+  "352185e5-5806-47ab-808c-4242a52c4d5b": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_100112_352185e5-5806-47ab-808c-4242a52c4d5b.mp3",
+  "54bdb754-1907-4fb2-9c5d-6e62904557a2": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_095938_54bdb754-1907-4fb2-9c5d-6e62904557a2.png",
+  "30ec83cd-e82d-4e5b-928f-09df33b972d4": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_095937_30ec83cd-e82d-4e5b-928f-09df33b972d4.png"
  },
- "stage_overrides": {},
+ "stage_overrides": {
+  "Images": {
+   "status": "working"
+  },
+  "Stills QC": {
+   "status": "working"
+  },
+  "Video": {
+   "status": "working"
+  }
+ },
  "needs": [
   {
-   "title": "Go ahead with the pilot stills?",
-   "body": "Image Generator asks to make the 2 pilot images for shots 01 and 03 (about 2 credits). The pilot then stops for your review.",
-   "where": "Answer in the Showrunner session"
-  },
-  {
-   "title": "Audio plan, about 25 credits",
-   "body": "The Editor's music and sound-effects plan (edit/AUDIO-PLAN.md) is waiting for approval before anything is generated.",
-   "where": "Answer in the Showrunner session"
+   "title": "OK 1 credit for Oalgo's voice?",
+   "body": "Voice & Lip Sync wants to spend 1 credit to swap a pilot line to Oalgo's Cantina voice.",
+   "where": "Open session 4, Voice & Lip Sync"
   }
  ],
  "sheet_qc": {
@@ -110,9 +126,55 @@
   ]
  },
  "media": {
-  "c92532ae-0379-41a6-a363-66c8cabfc0b1": "/_blob/7f211bbb24cc67c9ee66aca059068625"
+  "c92532ae-0379-41a6-a363-66c8cabfc0b1": "/_blob/7f211bbb24cc67c9ee66aca059068625",
+  "594a7e0f-3bfd-4801-b162-c2dbe78994e4": "/_blob/6884b20e4f06bb8d9147b21582b94668"
  },
  "generations": [
+  {
+   "id": "646703fc-02e2-4199-8482-8eeff202aa77",
+   "type": "image",
+   "status": "in_progress",
+   "model": "gpt_image_2_6",
+   "prompt": "The first attached reference image is Oalgo's character sheet: match his face, his stocky build with natural human proportions and his white JUPITER ONE suit exactly. The second attached reference image is the Keys refer",
+   "url": "",
+   "created": 1797156848.386449
+  },
+  {
+   "id": "65f23710-6edc-4a1e-89a1-4204a4dc257f",
+   "type": "image",
+   "status": "in_progress",
+   "model": "gpt_image_2_6",
+   "prompt": "The first attached reference image is the Keys reference and the corridor: match the slim antique brass skeleton keys, each with a long thin shaft, an ornate bit and a small round ornate brass bow holding a tiny lifelike",
+   "url": "",
+   "created": 1797156847.873139
+  },
+  {
+   "id": "594a7e0f-3bfd-4801-b162-c2dbe78994e4",
+   "type": "video",
+   "status": "completed",
+   "model": "wan2_7",
+   "prompt": "Continue exactly from the start frame; keep the shiny gold keys with Oalgo's round screaming face on each head identical to the first frame. Extreme close-up in a red-lit spaceship corridor: the keys lunge at the lens, m",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101251_594a7e0f-3bfd-4801-b162-c2dbe78994e4.mp4",
+   "created": 1797156771.205213
+  },
+  {
+   "id": "86fb4697-1440-492f-a22c-19fdacb382d4",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2_6",
+   "prompt": "the first attached reference image is the source of this man's identity: keep a clear likeness of his face, the same round bald head, the same broad nose, the same wide full lips, the same eyes and the same skin tone, bu",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101219_86fb4697-1440-492f-a22c-19fdacb382d4.png",
+   "created": 1797156739.751702
+  },
+  {
+   "id": "a7758d46-28ee-4d38-b0c6-a375669a65b9",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2_6",
+   "prompt": "The attached reference image is the face that appears on every key. A cinematic photoreal 16:9 reference photograph of a swarm of small flying antique keys inside a bright white, padded zero-gravity spaceship corridor: q",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101219_a7758d46-28ee-4d38-b0c6-a375669a65b9.png",
+   "created": 1797156739.022193
+  },
   {
    "id": "c92532ae-0379-41a6-a363-66c8cabfc0b1",
    "type": "video",

@@ -202,7 +202,7 @@ body::before{content:"";position:fixed;left:0;right:0;top:0;height:env(safe-area
 .shot .st{display:flex;gap:14px;font-size:12.5px;color:var(--dim);margin-top:auto}
 .shot .st span{display:flex;align-items:center;gap:5px}
 .shot .st .dot{width:7px;height:7px;box-shadow:none}
-.shot img{width:100%;border-radius:10px}
+.shot img,.shot video{width:100%;border-radius:10px;aspect-ratio:9/16;object-fit:cover;max-height:340px;background:#000}
 /* log */
 .log{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
 .log li{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:12px;padding:12px 0;border-bottom:1px solid var(--edge);align-items:start}
@@ -407,7 +407,7 @@ $('acts').innerHTML = Object.keys(actCol).map(a => `<span style="--c:${actCol[a]
 $('actList').innerHTML = `<div class="shots">${E.shots.map(s => {
   const a = actOf(s.section), m = s.line.match(/^([^:"“]+?):\s*(.*)$/), who = m ? m[1].trim() : '', line = (m ? m[2] : s.line).replace(/^["“]|["”]$/g, '');
   const base = who.replace(/\s*\(.*\)/, '').toUpperCase(); const col = SPK[base] || '#8a9bbd';
-  return `<div class="panel shot${/AD$/.test(a) ? ' ad' : ''}" id="shot-${esc(s.n)}" style="--c:${actCol[a]}">${s.img ? `<img src="${s.img}" alt="">` : ''}<div class="top"><span class="n">${esc(s.n)}</span><span class="act">${esc(nice(a))}</span></div><div class="spk"><span class="av" style="--a:${col}">${esc(base.slice(0, 1))}</span><span class="sp">${esc(who.toLowerCase())}</span></div><q>${esc(line)}</q><div class="st"><span class="k-${s.still ? 'done' : 'waiting'}"><i class="dot"></i>Still ${s.still ? 'ready' : 'to do'}</span><span class="k-${s.clip ? 'done' : 'waiting'}"><i class="dot"></i>Clip ${s.clip ? 'ready' : 'to do'}</span><span>${esc(s.len)} s</span></div></div>`;
+  return `<div class="panel shot${/AD$/.test(a) ? ' ad' : ''}" id="shot-${esc(s.n)}" style="--c:${actCol[a]}">${s.video ? `<video src="${esc(s.video)}" poster="${s.img || ''}" muted loop playsinline controls preload="none"></video>` : s.img ? `<img src="${s.img}" alt="">` : ''}<div class="top"><span class="n">${esc(s.n)}</span><span class="act">${esc(nice(a))}</span></div><div class="spk"><span class="av" style="--a:${col}">${esc(base.slice(0, 1))}</span><span class="sp">${esc(who.toLowerCase())}</span></div><q>${esc(line)}</q><div class="st"><span class="k-${s.still ? 'done' : 'waiting'}"><i class="dot"></i>Still ${s.still ? 'ready' : 'to do'}</span><span class="k-${s.clip ? 'done' : 'waiting'}"><i class="dot"></i>Clip ${s.clip ? 'ready' : 'to do'}</span><span>${esc(s.len)} s</span></div></div>`;
 }).join('')}</div>`;
 
 /* live studio */
