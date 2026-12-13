@@ -25,7 +25,8 @@
 ## Shot stills (Image Generator)
 | Ep | Shot | Job ID | Status |
 |---|---|---|---|
-| 01 | **01 (pilot v2)** | 646703fc-02e2-4199-8482-8eeff202aa77 | HOLD: built from the rejected Oalgo v3 sheet; redo with 4963a161 if the user wants. |
+| 01 | **01 (pilot v3)** | 34b67a83-70c0-4490-bad8-1562b2f084c2 | CURRENT. Refs: Oalgo sheet v2 4963a161 + Keys v3 a7758d46. Pass: matches the sheet. The watermark band holds only his knee and boot. |
+| 01 | 01 (pilot v2, REJECTED) | 646703fc-02e2-4199-8482-8eeff202aa77 | Built from the rejected Oalgo v3 sheet. Do not use. |
 | 01 | **03 (pilot v2)** | 65f23710-6edc-4a1e-89a1-4204a4dc257f | CURRENT. Refs: Keys v3 a7758d46 + ea7ff3c7. Pass, with a note: the blurred foreground key on the lower left reaches slightly into the watermark band. |
 | 01 | 01 (pilot v1, SUPERSEDED) | 54bdb754-1907-4fb2-9c5d-6e62904557a2 | Image Gen review: pass. Refs: Oalgo sheet 4963a161 + Keys 70a1ba6b. Watermark band shows only his legs. |
 | 01 | 03 (pilot v1, SUPERSEDED) | 30ec83cd-e82d-4e5b-928f-09df33b972d4 | Image Gen review: pass, with a note: the blurred foreground key on the left reaches slightly into the watermark band. Refs: Keys 70a1ba6b + Oalgo photo ea7ff3c7. |

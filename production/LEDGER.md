@@ -37,3 +37,4 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Image Generator | char sheets v3 | Keys v3: slim brass skeleton keys, tiny face in the bow, matches the reference video (user said keys out of proportion) | gpt_image_2_6 | 1.75 | a7758d46-28ee-4d38-b0c6-a375669a65b9 |
 | 2026-12-13 | Image Generator | pilot | ep01 shot 01 still retake (new refs) | gpt_image_2_6 (9:16, 1k, medium) | 1 | 646703fc-02e2-4199-8482-8eeff202aa77 |
 | 2026-12-13 | Image Generator | pilot | ep01 shot 03 still retake (new refs) | gpt_image_2_6 (9:16, 1k, medium) | 1 | 65f23710-6edc-4a1e-89a1-4204a4dc257f |
+| 2026-12-13 | Image Generator | pilot | ep01 shot 01 still v3 (Oalgo sheet v2 4963a161 + Keys v3), user-approved redo | gpt_image_2_6 (9:16, 1k, medium) | 1 | 34b67a83-70c0-4490-bad8-1562b2f084c2 |
