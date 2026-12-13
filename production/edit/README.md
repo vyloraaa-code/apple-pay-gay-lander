@@ -6,15 +6,17 @@ The Editor keeps its edit decision lists and ffmpeg scripts here. Rendered video
 | File | What it does |
 |---|---|
 | `assemble.py` | Builds an episode from a JSON edit list: download → trim → normalize to 1080x1920 at 30 fps → hard-cut concat → one-word captions → ransom title cards → watermark → music/SFX mix → H.264/AAC mp4. |
+| `fx.py` | Animated overlays for the bible §4b ad beats: the 3-2-1 countdown circle, the "PART 2?" fly-in, and the screen/banner paste-over (fixed, keyframed or auto-tracked 4-point warp). |
+| `AUDIO-PLAN.md` | Music/SFX sourcing plan with credit quotes (awaiting approval). |
 | `ransom.py` | Renders ransom-note title PNGs ("3 DAYS EARLIER") with a transparent background. Run it alone to preview: `python3 ransom.py "3 DAYS EARLIER" /tmp/t.png`. |
-| `make_test_assets.py` | Makes free dummy inputs (4 colour-bar clips, a music bed, a whoosh) in `../out/test-assets/`. |
+| `make_test_assets.py` | Makes free dummy inputs (4 colour-bar clips, a music bed, a whoosh, and a synthetic moving "phone" clip with ground-truth corners for the tracker) in `../out/test-assets/`. |
 | `ep00-test.json` | End-to-end test edit list built on the dummy clips. |
 | `assets/made-with-cantina-banner.png` | Official "Made with cantina" watermark (2000x736, alpha). Copy of `../brand/`. |
 | `assets/cantina-app-screen.png` | Official app screenshot for the mid-video phone ad (bible §4b-B). |
 | `epNN.json` | One edit list per real episode. |
 
 ## Requirements
-`ffmpeg` + `ffprobe` (with libass and libx264), Python 3.10+, Pillow (`pip install pillow`), `curl` for clip URLs.
+`ffmpeg` + `ffprobe` (with libass and libx264), Python 3.10+, `pip install pillow opencv-python-headless numpy` (OpenCV is only needed for `paste` effects and the test phone clip), `curl` for clip URLs.
 Caption font: **Inter Black** (installed system-wide here; elsewhere install Inter or set `captions.font` / `captions.fonts_dir`).
 
 ## Run it
@@ -54,7 +56,8 @@ Relative paths resolve against the JSON file's folder. Times are seconds.
       "speech": [0.1, 1.8],                     // optional: when the line is spoken, relative to the trimmed shot
       "volume": 1.0, "mute": false, "captions": true,
       "title": { "text": "3 DAYS EARLIER", "mode": "card", "duration": 1.5, "background": "blur" },
-      "sfx": [ { "path": "sfx/jingle.wav", "at": 0.2, "volume": 0.5 } ]   // relative to shot start
+      "sfx": [ { "path": "sfx/jingle.wav", "at": 0.2, "volume": 0.5 } ],  // relative to shot start
+      "fx": [ ... ]                             // animated overlays, see below
     }
   ]
 }
@@ -65,6 +68,27 @@ Relative paths resolve against the JSON file's folder. Times are seconds.
 - **Music** loops if shorter than its cue, fades in and out, and by default ducks under dialogue (sidechain compression). Set `"duck": false` for stingers. Use a list of cues for orchestral swells or a suspense drone.
 - Audio is mixed without normalization and then peak-limited at -0.4 dBFS.
 
+## Ad-beat effects (`fx`, bible §4b)
+Shot-level list. `at` is seconds from the start of that shot. An effect may run past the shot's end into the next shots; the countdown does this across the 2-shot phone ad. Coordinates are in the 1080x1920 output frame.
+```jsonc
+// 4b-B: blue 3-2-1 countdown circle, top-left, over the phone-ad shots
+{ "type": "countdown", "at": 0.0, "duration": 3.0, "from": 3, "size": 150, "x": 48, "y": 170 }
+
+// 4b-C: "PART 2?" letters fly in, overshoot, settle, then idle-wobble until the shot ends
+{ "type": "flyin", "text": "PART 2?", "at": 0.0, "y": 0.15, "style": "ransom" }   // style "bold" = caption font
+
+// Fallback when Veo warps the phone screen or the banner sign: paste the exact PNG onto a quad.
+// corners are TL, TR, BR, BL in the frame.
+{ "type": "paste", "image": "assets/cantina-app-screen.png", "track": true, "radius": 0.06,
+  "corners": [[390,470],[810,470],[810,1330],[390,1330]] }               // auto-track from these starting corners
+{ "type": "paste", "image": "assets/made-with-cantina-banner.png",
+  "keys": [ { "t": 0.0, "corners": [[260,1050],[820,1030],[830,1250],[250,1260]] },
+            { "t": 3.0, "corners": [[200,1020],[880,995],[895,1265],[185,1285]] } ] }   // keyframed (e.g. slow push-in)
+```
+- Layering: paste-over → captions → titles / countdown / fly-in → watermark (on top of everything, so it is never covered).
+- **Tracking** uses OpenCV optical flow with a per-frame RANSAC homography on features in and around the screen (bezel, hand). On the synthetic test phone it held **≤0.7 px corner error** over 3 s of movement and tilt. To get starting corners, grab the first frame of the trimmed shot (`ffmpeg -ss <in> -i clip.mp4 -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920 -frames:v 1 f.png`) and read the 4 screen corners off it. With `--keep`, each paste writes its per-frame `quads.json` for checking. If tracking drifts on a real clip, fall back to `keys`.
+- `duration` defaults to the rest of the shot for `paste` and `flyin`. `radius` rounds the pasted image's corners (phone screens about 0.06).
+
 ## Before a real export
-1. Add the music bed and SFX files, then set their volumes (a bed at about 0.15–0.2 sits under dialogue).
+1. Add the music and SFX files (sourcing plan in `AUDIO-PLAN.md`), then set their volumes (a bed at about 0.15–0.2 sits under dialogue).
 2. Fill `epNN.json` from the approved script's shot list and the clip IDs/URLs in `../ASSETS.md`.

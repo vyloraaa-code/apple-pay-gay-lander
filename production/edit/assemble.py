@@ -31,6 +31,7 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fx  # noqa: E402
 import ransom  # noqa: E402
 
 W, H, FPS, SR = 1080, 1920, 30, 48000
@@ -123,6 +124,29 @@ def render_card(title_png: Path, dur: float, out: Path, bg_src: Path | None, bg_
     run(cmd)
 
 
+# ---------------------------------------------------------------- animated fx (BIBLE 4b)
+def render_fx(e: dict, seg: Path, seg_dur: float, t0: float, out: Path, base: Path, cache: Path, sid: str):
+    """Render one shot-level effect. Returns (layer, frames dir, x expr, y expr, global start)."""
+    kind = e.get("type")
+    at = float(e.get("at", 0.0))
+    if kind == "countdown":
+        dur = float(e.get("duration", 3.0))
+        d, w, h = fx.countdown(out, dur, int(e.get("from", 3)), int(e.get("size", 150)))
+        return ("over", d, str(int(e.get("x", 48))), str(int(e.get("y", 170))), t0 + at)
+    if kind == "flyin":
+        # default: hold until the end of this shot (the last shot = end of video)
+        dur = float(e.get("duration") or (seg_dur - at))
+        d, w, h = fx.flyin(e.get("text", "PART 2?"), out, dur, e.get("style", "ransom"), int(e.get("size", 150)))
+        return ("over", d, "(W-w)/2", f"{int(H * float(e.get('y', 0.15)))}-h/2", t0 + at)
+    if kind == "paste":
+        dur = float(e.get("duration") or (seg_dur - at))
+        d, w, h = fx.paste(seg, fetch(e["image"], base, cache), out, at, dur,
+                           corners=e.get("corners"), keys=e.get("keys"), track=bool(e.get("track", False)),
+                           radius=float(e.get("radius", 0.0)), opacity=float(e.get("opacity", 1.0)))
+        return ("under", d, "0", "0", t0 + at)
+    raise SystemExit(f"{sid}: unknown fx type {kind!r} (countdown | flyin | paste)")
+
+
 # ---------------------------------------------------------------- captions
 def ass_escape(s: str) -> str:
     return s.replace("\\", "\\\\").replace("{", "(").replace("}", ")")
@@ -199,6 +223,7 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
     captions: list[tuple[float, float, str]] = []
     overlays: list[tuple[Path, float, float, dict]] = []  # (png, start, end, cfg)
     sfx: list[tuple[Path, float, float]] = []             # (file, global time, volume)
+    anims: list[tuple[str, Path, str, str, float]] = []   # (layer, frames dir, x expr, y expr, global start)
     t = 0.0
     dialogue_gain = float(edl.get("dialogue_volume", 1.0))
 
@@ -252,7 +277,10 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
                 captions.append((t + s0 + k * step, t + s0 + (k + 1) * step, w))
         for s in shot.get("sfx", []):
             sfx.append((fetch(s["path"], base, cache), t + float(s.get("at", 0)), float(s.get("volume", 0.8))))
-        print(f"  shot  {sid:6} {d:5.2f}s @ {t:6.2f}  {len(words):2d} words  {text[:40]!r}")
+        for k, e in enumerate(shot.get("fx", [])):
+            anims.append(render_fx(e, seg, d, t, work / f"fx_{i:03d}_{k}", base, cache, sid))
+        print(f"  shot  {sid:6} {d:5.2f}s @ {t:6.2f}  {len(words):2d} words  {text[:40]!r}"
+              + (f"  fx={[e['type'] for e in shot.get('fx', [])]}" if shot.get("fx") else ""))
         t += d
 
     total = t
@@ -275,7 +303,22 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
     cap_cfg = edl.get("captions", {})
     fontsdir = cap_cfg.get("fonts_dir")
     ass_opt = f"ass='{ff_filter_path(ass)}'" + (f":fontsdir='{ff_filter_path(Path(fontsdir))}'" if fontsdir else "")
-    fc.append(f"[0:v]{ass_opt}[v0]")
+    vlast = "0:v"
+
+    def add_anims(layer: str) -> None:
+        nonlocal n, vlast, inputs
+        for k, (lay, d, x, y, st) in enumerate(anims):
+            if lay != layer:
+                continue
+            inputs += ["-framerate", str(FPS), "-i", str(d / "%04d.png")]
+            lbl = f"{layer}{k}"
+            fc.append(f"[{n}:v]format=rgba,setpts=PTS-STARTPTS+{st:.3f}/TB[a{lbl}]")
+            fc.append(f"[{vlast}][a{lbl}]overlay={x}:{y}:eof_action=pass:format=auto[v{lbl}]")
+            vlast = f"v{lbl}"
+            n += 1
+
+    add_anims("under")  # screen/banner paste-overs sit under captions
+    fc.append(f"[{vlast}]{ass_opt}[v0]")
     vlast = "v0"
 
     for k, (png, a, b, cfg) in enumerate(overlays):
@@ -286,6 +329,8 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
                   f"enable='between(t,{a:.3f},{b:.3f})'[vt{k}]")
         vlast = f"vt{k}"
         n += 1
+
+    add_anims("over")  # countdown, PART 2? fly-in
 
     wm = edl.get("watermark")
     if wm:

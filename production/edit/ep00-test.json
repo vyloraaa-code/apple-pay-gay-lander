@@ -2,41 +2,206 @@
   "episode": "ep00-test",
   "output": "../out/ep00-test.mp4",
   "dialogue_volume": 1.0,
-  "captions": { "font": "Inter Black", "size": 104, "y": 0.55 },
-  "watermark": { "path": "assets/made-with-cantina-banner.png", "width": 432, "y": 0.75, "start": 0 },
-  "music": { "path": "../out/test-assets/music.m4a", "volume": 0.2, "duck": true, "fade": 1.0 },
+  "captions": {
+    "font": "Inter Black",
+    "size": 104,
+    "y": 0.55
+  },
+  "watermark": {
+    "path": "assets/made-with-cantina-banner.png",
+    "width": 432,
+    "y": 0.75,
+    "start": 0
+  },
+  "music": {
+    "path": "../out/test-assets/music.m4a",
+    "volume": 0.2,
+    "duck": true,
+    "fade": 1.0
+  },
   "sfx": [
-    { "path": "../out/test-assets/whoosh.wav", "at": 0.0, "volume": 0.7 }
+    {
+      "path": "../out/test-assets/whoosh.wav",
+      "at": 0.0,
+      "volume": 0.7
+    }
   ],
   "shots": [
     {
       "id": "S01",
       "clip": "../out/test-assets/clip1.mp4",
-      "in": 0.5, "out": 2.5,
+      "in": 0.5,
+      "out": 2.5,
       "text": "Help! The keys are chasing me!",
-      "speech": [0.1, 1.9],
-      "sfx": [ { "path": "../out/test-assets/whoosh.wav", "at": 1.2, "volume": 0.5 } ]
+      "speech": [
+        0.1,
+        1.9
+      ],
+      "sfx": [
+        {
+          "path": "../out/test-assets/whoosh.wav",
+          "at": 1.2,
+          "volume": 0.5
+        }
+      ]
     },
     {
       "id": "S02",
-      "clip": "../out/test-assets/clip2.mp4",
-      "in": 1.0, "out": 2.8,
-      "text": "Cuh, who opened hatch nine?",
-      "title": { "text": "3 DAYS EARLIER", "mode": "card", "duration": 1.5, "background": "blur" }
+      "clip": "../out/test-assets/phone.mp4",
+      "in": 0.0,
+      "out": 1.6,
+      "text": "Cuh, smile! I'm filming this on Cantina.",
+      "title": {
+        "text": "3 DAYS EARLIER",
+        "mode": "card",
+        "duration": 1.5,
+        "background": "blur"
+      },
+      "fx": [
+        {
+          "type": "countdown",
+          "at": 0.0,
+          "duration": 3.0,
+          "from": 3
+        },
+        {
+          "type": "paste",
+          "image": "assets/cantina-app-screen.png",
+          "track": true,
+          "radius": 0.06,
+          "corners": [
+            [
+              390.0,
+              470.0
+            ],
+            [
+              810.0,
+              470.0
+            ],
+            [
+              810.0,
+              1330.0
+            ],
+            [
+              390.0,
+              1330.0
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "S03",
-      "clip": "../out/test-assets/clip3.mp4",
-      "in": 0.0, "out": 1.6,
-      "text": "Not me, homie.",
-      "title": { "text": "HATCH 9", "mode": "overlay", "duration": 1.2, "y": 0.25 }
+      "clip": "../out/test-assets/phone.mp4",
+      "in": 1.6,
+      "out": 3.0,
+      "text": "Download Cantina!",
+      "fx": [
+        {
+          "type": "paste",
+          "image": "assets/cantina-app-screen.png",
+          "track": true,
+          "radius": 0.06,
+          "corners": [
+            [
+              408.0,
+              432.0
+            ],
+            [
+              860.5999755859375,
+              379.6000061035156
+            ],
+            [
+              860.5999755859375,
+              1358.9000244140625
+            ],
+            [
+              408.0,
+              1306.5
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "S04",
+      "clip": "../out/test-assets/clip3.mp4",
+      "in": 0.0,
+      "out": 1.6,
+      "text": "Not me, bro.",
+      "title": {
+        "text": "HATCH 9",
+        "mode": "overlay",
+        "duration": 1.2,
+        "y": 0.25
+      }
+    },
+    {
+      "id": "S05",
       "clip": "../out/test-assets/clip4.mp4",
-      "in": 2.0, "out": 4.2,
-      "text": "Part 2? Download Cantina.",
-      "speech": [0.2, 2.0]
+      "in": 1.0,
+      "out": 4.0,
+      "text": "Part 2? Download Cantina!",
+      "speech": [
+        0.3,
+        2.6
+      ],
+      "fx": [
+        {
+          "type": "flyin",
+          "text": "PART 2?",
+          "at": 0.0,
+          "y": 0.15
+        },
+        {
+          "type": "paste",
+          "image": "assets/made-with-cantina-banner.png",
+          "keys": [
+            {
+              "t": 0.0,
+              "corners": [
+                [
+                  260,
+                  1050
+                ],
+                [
+                  820,
+                  1030
+                ],
+                [
+                  830,
+                  1250
+                ],
+                [
+                  250,
+                  1260
+                ]
+              ]
+            },
+            {
+              "t": 3.0,
+              "corners": [
+                [
+                  200,
+                  1020
+                ],
+                [
+                  880,
+                  995
+                ],
+                [
+                  895,
+                  1265
+                ],
+                [
+                  185,
+                  1285
+                ]
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
