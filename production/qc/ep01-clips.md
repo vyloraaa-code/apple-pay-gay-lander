@@ -150,3 +150,8 @@ Still to come: clips 11, 14, 17, 22 and 26.
 
 ## EP01 CLIP SET: COMPLETE
 All 29 generated clips (01–29 including 27a and 27b, without 04) are gated: **28 PASS with trims, plus 24 PASS on picture with its dialogue to be replaced.** No video retakes are needed.
+
+## Shot 24 retake: 2afcb2b0 (veo3_1, same still 52345d9b), 2026-12-13. Replaces 60e3be51 for audio.
+**Whisper:** small.en `[0.00–1.40] "Enjoy Jupiter, bro."` (Enjoy 0.95 · Jupiter 0.87 · bro 0.97), and base.en gives the same at 0.00–1.34. **Exact line, clear, starting at 0.00 ✅.** The audio peaks during the line (about −16 to −21 dB) and then fades, with no thruster roar over it.
+**Picture:** Bex waves from the porthole as the pod pulls away and shrinks toward Jupiter, on model ✅. Only the thruster plume crosses the band, and no face does ✅.
+**VERDICT: PASS. Trim 0.00–2.00** (the full line plus the pod receding). Drop the dialogue replacement and the caption fallback.
