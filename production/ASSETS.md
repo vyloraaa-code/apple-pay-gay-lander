@@ -7,7 +7,8 @@
 | Oalgo | #2 outfit flat-lay | seedream_5_5 | c1c18c31-4d7b-4b97-954e-6c06cbb35fcf | APPROVED |
 | Oalgo | #3 sheet v1 | gpt_image_2_6 | 9c5f5322-20e1-45a4-bb8f-f09ae6f8e295 | REJECTED (off-model) |
 | Oalgo | face ref: user-supplied official Oalgo photo (upload) | — | ea7ff3c7-78d3-4360-a664-8834fa85f695 | REFERENCE |
-| Oalgo | **#3 sheet v2** (face ref ea7ff3c7 + outfit #2) | gpt_image_2_6 | 4963a161-86ee-42e6-ac57-2163e5d21bb3 | APPROVED by user 2026-12-13 |
+| Oalgo | #3 sheet v2 (face ref ea7ff3c7 + outfit #2) | gpt_image_2_6 | 4963a161-86ee-42e6-ac57-2163e5d21bb3 | SUPERSEDED: user said he looked too fat in the pilot. Its patch design is still the master. |
+| Oalgo | **#3 sheet v3**: natural stocky build matching the reference video (refs ea7ff3c7 + outfit #2) | gpt_image_2_6 | 86fb4697-1440-492f-a22c-19fdacb382d4 | CURRENT. Image Gen review: pass. Awaiting the user. |
 | Piegengoo | #4 sheet v1 (plump) | seedream_5_5 | e3ec1006-052f-4af5-8ed9-2590d827b436 | SUPERSEDED (user asked for athletic build) |
 | Piegengoo | #4 sheet v2 (ref v1) | seedream_5_5 | a1c3a1d2-e28f-464c-bacc-32929ce94201 | REJECTED (build barely changed) |
 | Piegengoo | **#4 sheet v3, athletic** | seedream_5_5 | 67b414c0-f830-4554-8602-49baeb7b6ee9 | APPROVED by user 2026-12-13 (the rear view shows a sliver of the eye). Patch is Saturn, off-master: fix it per shot |
@@ -16,15 +17,18 @@
 | Banana character | **#5 sheet** (ref 291db26a) | seedream_5_5 | a3f85761-8d5e-42a1-8e84-a4e4833cde9a | APPROVED by user 2026-12-13 |
 | Kid Oalgo | #7 flashback ref (refs 4963a161 + ea7ff3c7) | gpt_image_2_6 | 6a2e0439-de3c-471f-90ee-3386fdc69d20 | APPROVED by user 2026-12-13 |
 | The Keys | #6 v1 antique keys | seedream_5_5 | 4683348d-33fa-44e8-bfb1-1e9fd175d268 | REJECTED (off-model) |
-| The Keys | **#6 v2, gold Oalgo-face keys** (Keyalgo frame 44a9a865 + Oalgo ref) | gpt_image_2_6 | 70a1ba6b-c990-4421-b148-010ef55d99c4 | APPROVED by user 2026-12-13 |
+| The Keys | #6 v2, gold Oalgo-face keys | gpt_image_2_6 | 70a1ba6b-c990-4421-b148-010ef55d99c4 | SUPERSEDED: user said they were out of proportion |
+| The Keys | **#6 v3**: slim antique brass skeleton keys with a tiny skin-toned Oalgo face in the round bow, white padded zero-G corridor, red alarms; matches the reference video (ref ea7ff3c7) | gpt_image_2_6 | a7758d46-28ee-4d38-b0c6-a375669a65b9 | CURRENT. Image Gen review: pass. Awaiting the user. |
 
 > Patch rule for stills (user decision 2026-12-13): the sheets are NOT regenerated for the patch. Every shot-still prompt with a suit adds: "the round chest patch is the master JUPITER ONE patch: an orange disc with a small rocket, cream border, the words JUPITER ONE, no rings and no Saturn." This matters most for Piegengoo, whose sheet shows a Saturn.
 
 ## Shot stills (Image Generator)
 | Ep | Shot | Job ID | Status |
 |---|---|---|---|
-| 01 | 01 (pilot) | 54bdb754-1907-4fb2-9c5d-6e62904557a2 | Image Gen review: pass. Refs: Oalgo sheet 4963a161 + Keys 70a1ba6b. Watermark band shows only his legs. |
-| 01 | 03 (pilot) | 30ec83cd-e82d-4e5b-928f-09df33b972d4 | Image Gen review: pass, with a note: the blurred foreground key on the left reaches slightly into the watermark band. Refs: Keys 70a1ba6b + Oalgo photo ea7ff3c7. |
+| 01 | **01 (pilot v2)** | 646703fc-02e2-4199-8482-8eeff202aa77 | CURRENT. Refs: Oalgo v3 86fb4697 + Keys v3 a7758d46. Pass. The watermark band holds only his leg. |
+| 01 | **03 (pilot v2)** | 65f23710-6edc-4a1e-89a1-4204a4dc257f | CURRENT. Refs: Keys v3 a7758d46 + ea7ff3c7. Pass, with a note: the blurred foreground key on the lower left reaches slightly into the watermark band. |
+| 01 | 01 (pilot v1, SUPERSEDED) | 54bdb754-1907-4fb2-9c5d-6e62904557a2 | Image Gen review: pass. Refs: Oalgo sheet 4963a161 + Keys 70a1ba6b. Watermark band shows only his legs. |
+| 01 | 03 (pilot v1, SUPERSEDED) | 30ec83cd-e82d-4e5b-928f-09df33b972d4 | Image Gen review: pass, with a note: the blurred foreground key on the left reaches slightly into the watermark band. Refs: Keys 70a1ba6b + Oalgo photo ea7ff3c7. |
 
 ## Video clips (Video Creator)
 | Ep | Shot | Job ID | Length | Status |

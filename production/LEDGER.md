@@ -33,3 +33,7 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Editor | music library (user-approved plan) | sting.mp3 10s, instrumental | elevenlabs_music_v2_5 | 1.45 | 36ec8d62-f23a-425b-9c46-cbd8626f1328 |
 | 2026-12-13 | Editor | music library | batch total check: balance 5,092.49 → 5,069.23 = 23.26 (matches the 5 rows above) | — | (23.26) | — |
 | 2026-12-13 | Video Creator | pilot | ep01 shot 03 clip (start_image 30ec83cd + audio_references 81dab365 meme chant, user decision) | wan2_7 (720p, 9:16, 5 s) | 7.5 | 594a7e0f-3bfd-4801-b162-c2dbe78994e4 |
+| 2026-12-13 | Image Generator | char sheets v3 | Oalgo sheet v3: natural stocky build, matches the reference video (user said pilot Oalgo too fat) | gpt_image_2_6 | 1.75 | 86fb4697-1440-492f-a22c-19fdacb382d4 |
+| 2026-12-13 | Image Generator | char sheets v3 | Keys v3: slim brass skeleton keys, tiny face in the bow, matches the reference video (user said keys out of proportion) | gpt_image_2_6 | 1.75 | a7758d46-28ee-4d38-b0c6-a375669a65b9 |
+| 2026-12-13 | Image Generator | pilot | ep01 shot 01 still retake (new refs) | gpt_image_2_6 (9:16, 1k, medium) | 1 | 646703fc-02e2-4199-8482-8eeff202aa77 |
+| 2026-12-13 | Image Generator | pilot | ep01 shot 03 still retake (new refs) | gpt_image_2_6 (9:16, 1k, medium) | 1 | 65f23710-6edc-4a1e-89a1-4204a4dc257f |
