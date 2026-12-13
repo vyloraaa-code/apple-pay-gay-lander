@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T10:55:41Z",
+ "fetched_at": "2026-12-13T11:01:37Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
@@ -7,28 +7,28 @@
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
    "bucket": "waiting",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Reviewing the pilot",
+   "note": "Pilot shot 03 locked; waiting on shot 01",
    "needs": null
   },
   "Script Writer": {
    "id": "session_01VJvi8FQeycmDL7FgF5ct7A",
-   "bucket": "completed",
+   "bucket": "waiting",
    "created_at": "2026-12-13T08:17:43Z",
-   "note": "Shot 03 rewritten: keys streak at the lens; QC PASS",
+   "note": "Script ready for the full episode",
    "needs": null
   },
   "Image Generator": {
    "id": "session_01VJvi8GkrvYRgB5XDyjJc1N",
-   "bucket": "working",
+   "bucket": "waiting",
    "created_at": "2026-12-13T08:17:45Z",
-   "note": "Making the rewritten shot 03 still",
+   "note": "Shot 03 rework still passed QC",
    "needs": null
   },
   "Video Creator": {
    "id": "session_01VJvi8Jm5dd4VKAVgzCdLPb",
-   "bucket": "waiting",
+   "bucket": "working",
    "created_at": "2026-12-13T08:17:47Z",
-   "note": "Shot 03 clip passed QC; shot 01 clip still rendering on Veo",
+   "note": "Shot 01 Veo clip has been rendering ~18 min (unusually long)",
    "needs": null
   },
   "Voice & Lip Sync": {
@@ -40,16 +40,16 @@
   },
   "Editor": {
    "id": "session_01VJvi8FM891xh1dUd7WLniN",
-   "bucket": "waiting",
+   "bucket": "done",
    "created_at": "2026-12-13T08:17:50Z",
-   "note": "Pilot shot 03 cut with the meme chant laid in",
+   "note": "Shot 03 locked: 1.5 s key chase, red-alert grade, chant",
    "needs": null
   },
   "QC Checker": {
    "id": "session_01VJvi8Findc1wkbboeVCbxa",
    "bucket": "waiting",
    "created_at": "2026-12-13T08:17:52Z",
-   "note": "Pilot clip 03 PASS",
+   "note": "Shot 03 rework clip PASS (you approved it)",
    "needs": null
   },
   "Dashboard": {
@@ -93,7 +93,8 @@
   "5338b6f4-2c35-48d1-8049-b2277f748e54": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_103501_5338b6f4-2c35-48d1-8049-b2277f748e54.png",
   "6d8b98c1-4643-47ed-a23f-a5c26fbcf137": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_103501_6d8b98c1-4643-47ed-a23f-a5c26fbcf137.png",
   "d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_104335_d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e.mp4",
-  "15558a86-779b-4c65-a36b-71f3cde65d11": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_105440_15558a86-779b-4c65-a36b-71f3cde65d11.png"
+  "15558a86-779b-4c65-a36b-71f3cde65d11": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_105440_15558a86-779b-4c65-a36b-71f3cde65d11.png",
+  "1c072b87-8f69-49df-847f-f0b93891bcbb": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_105701_1c072b87-8f69-49df-847f-f0b93891bcbb.mp4"
  },
  "stage_overrides": {
   "Images": {
@@ -133,9 +134,19 @@
   "c92532ae-0379-41a6-a363-66c8cabfc0b1": "/_blob/7f211bbb24cc67c9ee66aca059068625",
   "594a7e0f-3bfd-4801-b162-c2dbe78994e4": "/_blob/6884b20e4f06bb8d9147b21582b94668",
   "67af44d9-6078-41f8-a81b-c02fa0540022": "/_blob/163fa2fab2875ed13b6b1cd8bee319bb",
-  "d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e": "/_blob/0a95554e352971cf11e95d8647aa9d02"
+  "d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e": "/_blob/0a95554e352971cf11e95d8647aa9d02",
+  "1c072b87-8f69-49df-847f-f0b93891bcbb": "/_blob/25d0345e5e178c944ed137c1be4454d7"
  },
  "generations": [
+  {
+   "id": "1c072b87-8f69-49df-847f-f0b93891bcbb",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "Shot 03 (locked, user-approved): locked-off camera, dozens of brass keys with tiny screaming Oalgo faces rocket down the corridor straight at the lens under red strobes.",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_105701_1c072b87-8f69-49df-847f-f0b93891bcbb.mp4",
+   "created": 1797159421.144365
+  },
   {
    "id": "15558a86-779b-4c65-a36b-71f3cde65d11",
    "type": "image",
