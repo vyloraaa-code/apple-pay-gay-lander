@@ -113,3 +113,15 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Video Creator | ep01 | shot 26 clip (start_image 9f0fedb3) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 7c951112-0893-4439-a4a3-d86cea346d44 |
 | 2026-12-13 | Voice | voice | EP01 shot 13 Piegengoo V.O. "Cuh that's Jupiter. That's REALLY Jupiter." (restores dropped "Cuh"; EP01 voice set) | elevenlabs_v4_turbo (element cf73807a) | 0.15 | 7379228d-20ba-417c-955f-065b98ff3050 |
 | 2026-12-13 | Video Creator | ep01 retake | shot 24 retake: line before the thrusters (start_image 52345d9b) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 2afcb2b0-c506-4123-b955-81955a279c7c |
+| 2026-12-13 | Voice | voice | EP01 s09 oalgo line "Told y'all I'd make it." voice swap (EP01 voice set, user-approved) | voice_change (element 73867e00) | 1 | 34d4796a-9748-4c9f-85ee-0eb655b77369 |
+| 2026-12-13 | Voice | voice | EP01 s14 oalgo line "Mama. Your telescope kid made it." voice swap (EP01 voice set, user-approved) | voice_change (element 73867e00) | 1 | 89ebfb4b-36ee-41c1-8ead-f799a4a7ccc8 |
+| 2026-12-13 | Voice | voice | EP01 s23 oalgo line "Bex what did you DO?!" voice swap (EP01 voice set, user-approved) | voice_change (element 73867e00) | 1 | 721d65fe-db13-40b4-85c2-6166da4d324c |
+| 2026-12-13 | Voice | voice | EP01 s25 oalgo line "Piegengoo RUN!" voice swap (EP01 voice set, user-approved) | voice_change (element 73867e00) | 1 | 7fea45dc-34e0-4d96-9dc2-4d93b23fce51 |
+| 2026-12-13 | Voice | voice | EP01 s27a oalgo line "If anyone finds this black box" voice swap (EP01 voice set, user-approved) | voice_change (element 73867e00) | 1 | e1045cef-b2b8-40b8-80e8-3e5872b72668 |
+| 2026-12-13 | Voice | voice | EP01 s27b oalgo line "It was Bex." voice swap (EP01 voice set, user-approved) | voice_change (element 73867e00) | 1 | 10973478-c8b2-4929-80da-29b3450443ed |
+| 2026-12-13 | Voice | voice | EP01 s29 oalgo line "Part 2? Download Cantina!" voice swap (EP01 voice set, user-approved) | voice_change (element 73867e00) | 1 | e25d79cc-6faf-43be-ab08-18891c3ca1a5 |
+| 2026-12-13 | Voice | voice | EP01 s02 piegengoo line "Cuh who opened the door?!" voice swap (EP01 voice set, user-approved) | voice_change (element cf73807a) | 1 | a1819bdd-e8e0-4bfe-a6dc-0ad8044fa0d7 |
+| 2026-12-13 | Voice | voice | EP01 s10 piegengoo line "Cuh smile! I'm filming this on Cantina." voice swap (EP01 voice set, user-approved) | voice_change (element cf73807a) | 1 | 83098e59-8f9a-4302-abe5-dde8638fab18 |
+| 2026-12-13 | Voice | voice | EP01 s11 piegengoo line "Download Cantina!" voice swap (EP01 voice set, user-approved) | voice_change (element cf73807a) | 1 | eb1a8506-727f-4ef6-a592-17e67006e2f0 |
+| 2026-12-13 | Voice | voice | EP01 s15 piegengoo line "Cuh I'm proud of you fr." voice swap (EP01 voice set, user-approved) | voice_change (element cf73807a) | 1 | 730454db-e9a9-4bfb-ac85-d6fdebf0226e |
+| 2026-12-13 | Voice | voice | EP01 s20 piegengoo line "Cuh Bex? What you doing?!" voice swap (EP01 voice set, user-approved) | voice_change (element cf73807a) | 1 | a902fb2e-7406-4f9e-b7fd-6b1be8884d60 |

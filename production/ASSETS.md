@@ -114,6 +114,18 @@
 | EP01 s05 V.O. (adult Oalgo) | job `ce742d94` → `production/voice/ep01_s05_oalgo_vo.wav` | "I was nine. I picked a planet." 2.20 s, trimmed, -16 LUFS. 0.15 cr. |
 | EP01 s07 V.O. (adult Oalgo) | job `4418bea3` → `production/voice/ep01_s07_oalgo_vo.wav` | "They laughed. I kept looking up." 2.20 s, trimmed, -16 LUFS. 0.15 cr. |
 | EP01 s13 V.O. (Piegengoo) | job `7379228d` → `production/voice/ep01_s13_piegengoo_vo.wav` | "Cuh that's Jupiter. That's REALLY Jupiter." Replaces the Veo line (which dropped "Cuh"). -16 LUFS. 0.15 cr. |
+| EP01 s09 Oalgo line, clip ed7a895e | job `34d4796a` → `production/voice/ep01_s09_ed7a895e_oalgo_vc.wav` | "Told y'all I'd make it." 3.85 s, same timing as Editor stem (0.00-3.85s). 1 cr. |
+| EP01 s14 Oalgo line, clip c97c4725 | job `89ebfb4b` → `production/voice/ep01_s14_c97c4725_oalgo_vc.wav` | "Mama. Your telescope kid made it." 3.45 s, same timing as Editor stem (0.00-3.45s). 1 cr. |
+| EP01 s23 Oalgo line, clip 13c02567 | job `721d65fe` → `production/voice/ep01_s23_13c02567_oalgo_vc.wav` | "Bex what did you DO?!" 3.35 s, same timing as Editor stem (0.00-3.35s). 1 cr. |
+| EP01 s25 Oalgo line, clip ce6a6f08 | job `7fea45dc` → `production/voice/ep01_s25_ce6a6f08_oalgo_vc.wav` | "Piegengoo RUN!" 1.59 s, same timing as Editor stem (0.00-1.59s). 1 cr. |
+| EP01 s27a Oalgo line, clip 85e4396b | job `e1045cef` → `production/voice/ep01_s27a_85e4396b_oalgo_vc.wav` | "If anyone finds this black box" 2.41 s, same timing as Editor stem (0.00-2.41s). 1 cr. |
+| EP01 s27b Oalgo line, clip f0923073 | job `10973478` → `production/voice/ep01_s27b_f0923073_oalgo_vc.wav` | "It was Bex." 1.7 s, same timing as Editor stem (0.20-1.90s). 1 cr. |
+| EP01 s29 Oalgo line, clip 9e8441b3 | job `e25d79cc` → `production/voice/ep01_s29_9e8441b3_oalgo_vc.wav` | "Part 2? Download Cantina!" 3.25 s, same timing as Editor stem (0.00-3.25s). 1 cr. |
+| EP01 s02 Piegengoo line, clip 8738a8db | job `a1819bdd` → `production/voice/ep01_s02_8738a8db_piegengoo_vc.wav` | "Cuh who opened the door?!" 1.95 s, same timing as Editor stem (0.00-1.95s). 1 cr. |
+| EP01 s10 Piegengoo line, clip 66849c59 | job `83098e59` → `production/voice/ep01_s10_66849c59_piegengoo_vc.wav` | "Cuh smile! I'm filming this on Cantina." 3.69 s, same timing as Editor stem (0.08-3.77s). 1 cr. |
+| EP01 s11 Piegengoo line, clip 4714920f | job `eb1a8506` → `production/voice/ep01_s11_4714920f_piegengoo_vc.wav` | "Download Cantina!" 2.0 s, same timing as Editor stem (0.00-2.00s). 1 cr. |
+| EP01 s15 Piegengoo line, clip b0e94146 | job `730454db` → `production/voice/ep01_s15_b0e94146_piegengoo_vc.wav` | "Cuh I'm proud of you fr." 1.85 s, same timing as Editor stem (0.26-2.11s). 1 cr. |
+| EP01 s20 Piegengoo line, clip 21caa4bf | job `a902fb2e` → `production/voice/ep01_s20_21caa4bf_piegengoo_vc.wav` | "Cuh Bex? What you doing?!" 2.67 s, same timing as Editor stem (0.00-2.67s). 1 cr. |
 | Bex voice | pending | USER: no ready-made preset; the user will supply a voice sample. |
 
 ## Brand assets (Image Generator)
