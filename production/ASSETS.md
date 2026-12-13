@@ -15,3 +15,4 @@
 ## Voice (Voice & Lip Sync)
 | Item | ID | Notes |
 |---|---|---|
+| Oalgo voice (existing, NOT yet confirmed as Cantina-sourced) | `73867e00-f8d4-42b8-a998-a9d8e06b1298` (element) | "Oalgo clean" in workspace; user to confirm source. Plan: `voice/voice-plan.md` |
