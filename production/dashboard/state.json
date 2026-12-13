@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T11:55:47Z",
+ "fetched_at": "2026-12-13T12:06:49Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
@@ -7,7 +7,7 @@
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
    "bucket": "blocked",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Full EP01 renders end to end (~57 s, slates for missing shots); opening sent for your review",
+   "note": "Waiting for your still approval and Bex voice choice",
    "needs": null
   },
   "Script Writer": {
@@ -21,7 +21,7 @@
    "id": "session_01VJvi8GkrvYRgB5XDyjJc1N",
    "bucket": "blocked",
    "created_at": "2026-12-13T08:17:45Z",
-   "note": "Making Episode 1 stills (batch 1 of 12 sent); waiting on a Sandbox Exec permission",
+   "note": "27 Episode 1 images made, 23 passing so far; waiting on a Sandbox Exec permission",
    "needs": null
   },
   "Video Creator": {
@@ -47,9 +47,9 @@
   },
   "QC Checker": {
    "id": "session_01VJvi8Findc1wkbboeVCbxa",
-   "bucket": "waiting",
+   "bucket": "working",
    "created_at": "2026-12-13T08:17:52Z",
-   "note": "Shot 01 pilot clip PASS",
+   "note": "Checking Episode 1 image contact sheets",
    "needs": null
   },
   "Dashboard": {
@@ -125,7 +125,11 @@
   "4e30a62c-4baa-40c0-af9d-fa7f7325dd1f": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114614_4e30a62c-4baa-40c0-af9d-fa7f7325dd1f.png",
   "73b2ba32-381a-4a51-82bb-e6a36410d625": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114614_73b2ba32-381a-4a51-82bb-e6a36410d625.png",
   "c9776b53-6c7a-43c3-b963-afa1d72b29ef": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114613_c9776b53-6c7a-43c3-b963-afa1d72b29ef.png",
-  "ba5af3df-0cdf-4f5b-9bfa-c52e6f05b3d3": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114526_ba5af3df-0cdf-4f5b-9bfa-c52e6f05b3d3.mp4"
+  "ba5af3df-0cdf-4f5b-9bfa-c52e6f05b3d3": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114526_ba5af3df-0cdf-4f5b-9bfa-c52e6f05b3d3.mp4",
+  "547487be-7048-482b-a580-b71ff68c6318": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120513_547487be-7048-482b-a580-b71ff68c6318.png",
+  "9bd2173a-2b65-4c83-bb84-2bfb9c85902b": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120513_9bd2173a-2b65-4c83-bb84-2bfb9c85902b.png",
+  "a510e458-3a63-4612-91b9-6174730fa3f2": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120512_a510e458-3a63-4612-91b9-6174730fa3f2.png",
+  "55234d90-1efd-44da-be56-4c97897b51a1": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120512_55234d90-1efd-44da-be56-4c97897b51a1.png"
  },
  "stage_overrides": {
   "Images": {
@@ -182,6 +186,42 @@
   "ba5af3df-0cdf-4f5b-9bfa-c52e6f05b3d3": "/_blob/fa4bd7d2f68eb02f53b95e73fff841ba"
  },
  "generations": [
+  {
+   "id": "547487be-7048-482b-a580-b71ff68c6318",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference images in order: 1) Oalgo's character sheet: match his face, head, body proportions and white JUPITER ONE suit exactly; do not exaggerate his body. 2) Kid Oalgo reference: the homemade helmet he holds is THE SA",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120513_547487be-7048-482b-a580-b71ff68c6318.png",
+   "created": 1797163513.567925
+  },
+  {
+   "id": "9bd2173a-2b65-4c83-bb84-2bfb9c85902b",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Keys reference: slim antique brass skeleton keys, each with a tiny skin-toned Oalgo face in its small round bow. Vertical 9:16 cinematic exterior still. The white hull of a spaceship in deep space, Jupit",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120513_9bd2173a-2b65-4c83-bb84-2bfb9c85902b.png",
+   "created": 1797163513.203207
+  },
+  {
+   "id": "a510e458-3a63-4612-91b9-6174730fa3f2",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference images in order: 1) Piegengoo's character sheet: match his rock-pigeon head, orange-red side eye, glossy pink human lips and white suit exactly, EXCEPT the chest patch. 2) The Cantina app screenshot: the phone ",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120512_a510e458-3a63-4612-91b9-6174730fa3f2.png",
+   "created": 1797163512.89972
+  },
+  {
+   "id": "55234d90-1efd-44da-be56-4c97897b51a1",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Keys reference: slim antique brass skeleton keys, each with a tiny skin-toned Oalgo face in its small round bow, and the white padded corridor. Vertical 9:16 cinematic wide still. A huge round outer airl",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120512_55234d90-1efd-44da-be56-4c97897b51a1.png",
+   "created": 1797163512.552139
+  },
   {
    "id": "ce742d94-f2f7-4ff8-a357-d26fe01716f7",
    "type": "audio",
