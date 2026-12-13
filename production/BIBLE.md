@@ -1,0 +1,99 @@
+# OALGO × JUPITER INCIDENT: Series Bible and Production Plan
+
+This is the **single source of truth for every session**. Read all of it before doing anything.
+If something isn't covered here, stop and ask the Showrunner (the main session). Don't improvise, and don't spend credits on experiments.
+
+## 1. Goal
+Make short AI drama videos for the AffiliateNetwork **Cantina (Jupiter Incident Dramas)** campaign.
+- Pay: $1 per 1K views. A post needs at least 1.5K views to earn, and pay caps at $500 per post. Only views in the first 7 days count. Up to 3 posts a day.
+- We copy the **format** of @piegengooclips, the reference video: its model, look, pacing and story structure.
+  See `research/competitor-breakdown-piegengoo-part1.md`.
+- We **never** copy their story, shots, footage or characters. The campaign bans stolen content, and copying would get our posts rejected. Our stories are our own.
+
+## 2. Campaign rules (a video gets rejected if it breaks any of these)
+1. **Oalgo** is the main character of every video and uses his **official voice from the Cantina app**.
+2. The plot is about **Oalgo + the Keys + the Jupiter Incident**. Unrelated AI stories get rejected.
+3. Characters speak naturally. The story needs humor, action, drama, suspense or a twist.
+4. **Mid-video ad:** within the first 50% of the video, a character holds a phone or tablet showing the Cantina app, or a "Made with Cantina" sign. It must fit naturally into the story.
+5. **Cantina watermark:** visible by second 5 and until the end, with no black corners. Position: center-bottom, like the reference.
+6. **Ending:** in the last scene, a character holds the Cantina watermark or sign and tells viewers to download the app.
+7. **#madewithcantina** is the first hashtag.
+8. At 100K+ views, the video needs Cantina-related comments. On Instagram and YouTube, pin one and reply to it. On TikTok, like and reply.
+9. No sexual content, nothing aimed at kids, nothing illegal, no self-harm jokes, no bullying. English only. Nothing else copyrighted.
+10. Platform rules: no fake engagement, at least 35% of viewers from the US, UK and Canada, submit the post link right after posting, and never delete a post.
+
+## 3. Cast (fixed: never redesign without the Showrunner's OK)
+| Character | Who | Voice and catchphrase |
+|---|---|---|
+| **Oalgo** | Hero. Heavyset bald astronaut captain, big expressive face, soft-hearted, always hungry, cries easily, brave when it counts. | **His Cantina voice is required.** |
+| **Piegengoo** | Loyal, nervous best friend: a pigeon head with glossy pink human lips. Nosy, films everything on his phone. | Starts lines with "cuh". |
+| **Commander Dill** | Smug pickle-headed co-pilot. Fake-friendly, secretly scheming. | Ends lines with "bro". |
+| **The Keys** | Small flying brass keys, each with a tiny screaming face. They jingle, whisper "turn me…", and swarm. | Jingle, whisper, scream. |
+| **Houston** | Voice on the radio only. | Calm, ominous. |
+
+Everyone wears the **JUPITER ONE** suit: white padded spacesuit, glossy blue neck ring, US flag patch on the left arm, round orange-and-cream JUPITER ONE patch on the chest, grey chest box with red and white buttons.
+The exact sheet prompts are in `prompts/character-sheets.md`. Approved reference images and their IDs go in `ASSETS.md`.
+
+## 4. Look and editing style (copied from the reference)
+- **Look:** hyperreal 3D film. Photoreal human beside photoreal animal or fruit characters, cinematic lighting, 9:16 vertical.
+- **Shots:** one spoken line per shot. The final cut averages about 1.8 seconds per shot, and about 25–35 shots makes a 60–95 second episode.
+- **Structure:**
+  1. Open on the most chaotic moment (the Keys chase).
+  2. A title card such as "X DAYS EARLIER".
+  3. Setup.
+  4. Ad, by about 35% of the video.
+  5. Emotional beat.
+  6. A forbidden-rule tease.
+  7. Twist.
+  8. Loop back to the opening chase.
+  9. "Part 2?" with the ending ad.
+- **Captions:** one word at a time, bold white uppercase with a soft shadow, centered in the middle of the frame. Title cards in a ransom-note style font.
+- **Sound:** dialogue from Veo, plus orchestral swells for emotional beats, a drone for suspense, and alarms, jingling and screams for the chase.
+
+## 5. Locked models and prices (Higgsfield; don't swap models)
+| Step | Model | Settings | Credits |
+|---|---|---|---|
+| Oalgo's face | `soul_2` | 3:4, 2k | ~1 |
+| Oalgo's outfit flat-lay | `seedream_5_5` | 3:4, 2k | 1.5 |
+| Oalgo's sheet | `gpt_image_2_6` | 16:9, 2k, attach the face and then the outfit | ~1.75 |
+| Pigeon and pickle sheets | `seedream_5_5` | 16:9, 2k | 1.5 each |
+| **Shot still (first frame of each clip)** | `gpt_image_2_6` | 9:16, 1k, medium quality, attach the sheets of every character in the shot plus the previous still for continuity | 1 |
+| **Video clip** | `veo3_1` | variant `veo-3-1-fast`, quality `basic`, 9:16, 4 seconds (6 only when a line won't fit), the shot still as `start_image` | 16 (4s) / 24 (6s) |
+| Oalgo voice swap | Higgsfield voice change, from a Cantina voice sample | — | small |
+
+Why Veo 3.1: it is the most likely model used for the reference, judging from the dialogue spoken with lip sync inside the shot and the polished look. Character consistency comes from the shot stills, which are built from the same reference sheets.
+
+## 6. Budget (hard caps)
+| Stage | Cap |
+|---|---|
+| Character sheets (one-time) | 15 credits |
+| Pilot test: 2 shots, a still and a clip each | 40 credits, **then stop for the user's review** |
+| Each full episode (about 28 shots) | **650 credits** total: stills ~30 + clips ~500 + retakes ~100 + voice ~20 |
+| Retakes | **One per shot.** If the retake also fails, flag it to QC and the Showrunner; never loop. |
+| Video analysis (research) | 3 analyses at most per research round |
+
+- Every session logs **every** paid call in `LEDGER.md` (date, session, what, model, credits, job id) before moving on.
+- Before any batch, quote it with `estimate_*`. If the stage would go over its cap, stop and report.
+
+## 7. Workflow (in this order; each stage waits for the one before)
+1. **Script Writer:** research the meme, then write `scripts/epNN.md` with a full shot list (the format is in `scripts/TEMPLATE.md`).
+2. **QC:** check the script against the rules and the bible, and approve or return it.
+3. **Image Generator:** make the character sheets once, then one still per shot. Record IDs in `ASSETS.md`.
+4. **QC:** check the stills for consistent faces, suits and props.
+5. **Video Creator:** make one Veo clip per still. Record the IDs.
+6. **Voice & Lip Sync:** replace Oalgo's lines with his Cantina voice and fix any bad lip sync.
+7. **Editor:** trim each clip to its line, then add captions, the watermark, the ads, music and sound effects. Export a 1080x1920 mp4 to `out/epNN.mp4`. Don't commit the video files.
+8. **QC:** run the final checklist (section 2 plus the bible), approve, and write the caption and hashtags.
+
+## 8. How sessions coordinate
+- Everything is shared through this repo on the branch **`claude/funny-archimedes-8d6qfw`**. Always `git pull --rebase` before you start and before you push.
+- Each session edits **only its own files**:
+  - Writer: `scripts/`, `research/`
+  - Images: the `ASSETS.md` image sections
+  - Video: the `ASSETS.md` clip sections
+  - Voice: the `ASSETS.md` voice section
+  - Editor: `edit/`
+  - QC: `qc/`
+  - Everyone: `LEDGER.md`, appending only
+- Higgsfield job IDs work across sessions, so pass IDs, not files.
+- When you finish a stage: commit, push, then report "DONE: <stage>, <credits spent>, <what's next>" to the Showrunner. Then stop and wait; never start the next stage yourself.
