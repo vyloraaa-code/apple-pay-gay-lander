@@ -25,10 +25,10 @@ Make short AI drama videos for the AffiliateNetwork **Cantina (Jupiter Incident 
 ## 3. Cast (fixed: never redesign without the Showrunner's OK)
 | Character | Who | Voice and catchphrase |
 |---|---|---|
-| **Oalgo** | Hero. Heavyset bald astronaut captain, big expressive face, soft-hearted, always hungry, cries easily, brave when it counts. | **His Cantina voice is required.** |
-| **Piegengoo** | Loyal, nervous best friend: a pigeon head with glossy pink human lips. Nosy, films everything on his phone. | Starts lines with "cuh". |
+| **Oalgo** | Hero. Must match the **official Cantina Oalgo** (@oalgoo: very round, puffy face, wide pouty mouth). Heavyset bald astronaut captain, big expressive face, soft-hearted, always hungry, cries easily, brave when it counts. | **His Cantina voice is required.** |
+| **Piegengoo** | Matches Cantina's **@pigeongoo** bot, whose voice we clone. Loyal, nervous best friend: a pigeon head with glossy pink human lips. Nosy, films everything on his phone. | Starts lines with "cuh". |
 | **Commander Dill** | Smug pickle-headed co-pilot. Fake-friendly, secretly scheming. | Ends lines with "bro". |
-| **The Keys** | Small flying brass keys, each with a tiny screaming face. They jingle, whisper "turn me…", and swarm. | Jingle, whisper, scream. |
+| **The Keys** | The official Cantina **"Keyalgo"** look: shiny **gold** modern keys whose round head **is Oalgo's face**. They swarm, scream, whisper "turn me…" and "hungry…". **Lil Key** is a tiny, cute baby-faced version. | Cloned from the @keyalgo Cantina voice. |
 | **Houston** | Voice on the radio only. | Calm, ominous. |
 
 Everyone wears the **JUPITER ONE** suit: white padded spacesuit, glossy blue neck ring, US flag patch on the left arm, round orange-and-cream JUPITER ONE patch on the chest, grey chest box with red and white buttons.
