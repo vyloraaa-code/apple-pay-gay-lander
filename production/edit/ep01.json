@@ -117,7 +117,7 @@
         "offset": 0.0
       },
       "lock": true,
-      "_trim": "QC window",
+      "_trim": "QC",
       "words": [
         [
           0.0,
@@ -162,14 +162,14 @@
       ],
       "_job": "8738a8db-969c-4543-9e51-e65abd0ecfd3",
       "in": 0,
-      "out": 1.7,
+      "out": 1.8,
       "_heard": "Huh, who opened the door?",
       "_stem": {
         "path": "stems/ep01_s02_8738a8db_0.00-1.95s_norm.wav",
         "offset": 0.0,
         "voice": "piegengoo"
       },
-      "_trim": "QC window",
+      "_trim": "Editor, QC-ok",
       "words": [
         [
           0,
@@ -246,7 +246,7 @@
         1.1,
         1.25
       ],
-      "_trim": "QC window",
+      "_trim": "QC",
       "mute": true
     },
     {
@@ -296,8 +296,8 @@
       "_note": "Kid Oalgo silent in Veo; adult Oalgo V.O. (Voice 63f3512) replaces the clip audio from the shot's in-point (set audio.offset = clip in-point when the clip lands). Trim the clip to ~2.4 s.",
       "_job": "82d00ffb-c2ee-4ea9-85ee-cba0224d438b",
       "in": 0,
-      "out": 2.25,
-      "_trim": "QC window (05/07 +0.05 s so the 2.18 s V.O. fits)"
+      "out": 2.4,
+      "_trim": "Editor, QC-ok"
     },
     {
       "id": "S06",
@@ -306,9 +306,9 @@
       "look": "flashback",
       "_job": "520cda83-1d11-495a-bdc7-76e958b4c46d",
       "in": 0,
-      "out": 2.9,
+      "out": 3.0,
       "_heard": "Jupiter you can't even ride a bike",
-      "_trim": "QC window",
+      "_trim": "Editor, QC-ok",
       "words": [
         [
           0,
@@ -372,8 +372,8 @@
       "_note": "Kid Oalgo silent; adult Oalgo V.O. (Voice 63f3512). Set audio.offset = clip in-point when the clip lands; trim ~2.4 s.",
       "_job": "4e11a2c4-24f2-4b64-be0a-59ad4611e69b",
       "in": 0,
-      "out": 2.25,
-      "_trim": "QC window (05/07 +0.05 s so the 2.18 s V.O. fits)"
+      "out": 2.4,
+      "_trim": "Editor, QC-ok"
     },
     {
       "id": "S08",
@@ -397,39 +397,39 @@
         }
       ],
       "_job": "c39b7ae0-1df3-46ee-b1c9-e487cbdbd900",
-      "in": 1.2,
-      "out": 3.0,
-      "_trim": "QC window",
+      "in": 1.1,
+      "out": 3.08,
+      "_trim": "Editor, QC-ok",
       "_heard": "We'll go for launch, Captain bro.",
       "words": [
         [
-          0,
-          0.42,
+          0.08,
+          0.52,
           "We're"
         ],
         [
-          0.42,
           0.52,
+          0.62,
           "go"
         ],
         [
-          0.52,
-          0.68,
+          0.62,
+          0.78,
           "for"
         ],
         [
-          0.68,
-          0.9,
+          0.78,
+          1.0,
           "launch"
         ],
         [
-          1.12,
-          1.36,
+          1.22,
+          1.46,
           "Captain"
         ],
         [
-          1.36,
-          1.58,
+          1.46,
+          1.68,
           "bro."
         ]
       ]
@@ -450,9 +450,9 @@
         }
       ],
       "_job": "ed7a895e-fbc4-445d-b144-82d39e9e9649",
-      "in": 1.3,
-      "out": 3.8,
-      "_trim": "QC window",
+      "in": 0,
+      "out": 3.7,
+      "_trim": "Editor, QC-ok (with the laugh)",
       "_heard": "told y 'all I'd make it!",
       "_stem": {
         "path": "stems/ep01_s09_ed7a895e_0.00-3.85s_norm.wav",
@@ -462,7 +462,7 @@
       "speech": [
         [
           0,
-          2.28,
+          3.58,
           "Told y'all I'd make it."
         ]
       ]
@@ -504,9 +504,9 @@
       ],
       "_ad": "bible 4b-B: screen must show cantina-app-screen.png exactly; if Veo warps it add fx paste (track) with assets/cantina-app-screen.png",
       "_job": "66849c59-9904-42b1-a758-944965aae7e4",
-      "in": 0,
-      "out": 3.5,
-      "_trim": "QC window",
+      "in": 0.08,
+      "out": 3.62,
+      "_trim": "Editor, QC-ok",
       "_heard": "Cuss Mile, I'm filming this on Cantina.",
       "_stem": {
         "path": "stems/ep01_s10_66849c59_0.08-3.77s_norm.wav",
@@ -516,37 +516,37 @@
       "words": [
         [
           0,
-          0.4,
+          0.32,
           "Cuh"
         ],
         [
-          0.4,
-          0.78,
+          0.32,
+          0.7,
           "smile!"
         ],
         [
-          1.5,
-          1.76,
+          1.42,
+          1.68,
           "I'm"
         ],
         [
-          1.76,
-          2.02,
+          1.68,
+          1.94,
           "filming"
         ],
         [
-          2.02,
-          2.38,
+          1.94,
+          2.3,
           "this"
         ],
         [
-          2.38,
-          2.62,
+          2.3,
+          2.54,
           "on"
         ],
         [
-          2.62,
-          3.32,
+          2.54,
+          3.24,
           "Cantina."
         ]
       ]
@@ -559,8 +559,8 @@
       "_ad": "4b-B part 2; same paste fallback",
       "_job": "4714920f-dc55-4ff0-803d-f782616d0bec",
       "in": 0,
-      "out": 2.0,
-      "_trim": "QC window",
+      "out": 1.85,
+      "_trim": "Editor, QC-ok",
       "_heard": "Download Cantina.",
       "_stem": {
         "path": "stems/ep01_s11_4714920f_0.00-2.00s_norm.wav",
@@ -587,9 +587,9 @@
       "look": "warm",
       "_job": "f4a635e6-e430-43fd-826a-3cd043a7f562",
       "in": 0,
-      "out": 3.2,
+      "out": 3.3,
       "_heard": "Jupiter here we come history bro",
-      "_trim": "QC window",
+      "_trim": "Editor, QC-ok",
       "words": [
         [
           0,
@@ -637,7 +637,7 @@
         "offset": 0.0,
         "voice": "piegengoo"
       },
-      "_trim": "QC 0-2.90 extended to 3.30 to fit Voice's 3.19 s Piegengoo V.O. (wide shot, no lips; Voice 4a5395c)",
+      "_trim": "Editor, sized to the Voice V.O.",
       "audio": {
         "path": "../voice/ep01_s13_piegengoo_vo.wav",
         "offset": 0.0
@@ -683,7 +683,7 @@
       "_job": "c97c4725-2300-494a-81ed-59d5e02f9ede",
       "in": 0,
       "out": 3.3,
-      "_trim": "QC window 0-3.40; cut at 3.30 because the helmet slips from ~3.3",
+      "_trim": "Editor, QC-ok",
       "_heard": "Mama, your telescope kid made it.",
       "_stem": {
         "path": "stems/ep01_s14_c97c4725_0.00-3.45s_norm.wav",
@@ -729,44 +729,44 @@
       "text": "Cuh I'm proud of you fr.",
       "look": "warm",
       "_job": "b0e94146-bc90-4aa1-9819-8c5365365552",
-      "in": 0,
-      "out": 1.9,
+      "in": 0.26,
+      "out": 1.96,
       "_heard": "Cool, I'm proud of you, Far.",
       "_stem": {
         "path": "stems/ep01_s15_b0e94146_0.26-2.11s_norm.wav",
         "offset": 0.26,
         "voice": "piegengoo"
       },
-      "_trim": "QC window",
+      "_trim": "Editor, QC-ok",
       "words": [
         [
-          0.34,
-          0.66,
+          0.08,
+          0.4,
           "Cuh"
         ],
         [
-          0.8,
-          0.88,
+          0.54,
+          0.62,
           "I'm"
         ],
         [
-          0.88,
-          1.06,
+          0.62,
+          0.8,
           "proud"
         ],
         [
-          1.06,
-          1.3,
+          0.8,
+          1.04,
           "of"
         ],
         [
-          1.3,
-          1.44,
+          1.04,
+          1.18,
           "you"
         ],
         [
-          1.6,
-          1.66,
+          1.34,
+          1.4,
           "fr."
         ]
       ]
@@ -784,34 +784,34 @@
         }
       ],
       "_job": "71fac035-190d-43e9-884a-aabc5a246b15",
-      "in": 1.5,
-      "out": 3.6,
-      "_trim": "QC window",
+      "in": 1.4,
+      "out": 3.84,
+      "_trim": "Editor, QC-ok",
       "_heard": "Nobody unlocks this door, bro.",
       "words": [
         [
-          0,
-          0.7,
+          0.08,
+          0.8,
           "Nobody"
         ],
         [
-          0.7,
-          1.02,
+          0.8,
+          1.12,
           "unlocks"
         ],
         [
-          1.02,
-          1.38,
+          1.12,
+          1.48,
           "this"
         ],
         [
-          1.38,
-          1.68,
+          1.48,
+          1.78,
           "door"
         ],
         [
-          1.68,
-          2.04,
+          1.78,
+          2.14,
           "bro."
         ]
       ]
@@ -832,7 +832,7 @@
       "_job": "313b98db-1b97-488d-8def-c75172dc3e74",
       "in": 0,
       "out": 2.0,
-      "_trim": "QC window"
+      "_trim": "Editor, QC-ok"
     },
     {
       "id": "S18",
@@ -841,9 +841,9 @@
       "look": "night",
       "_job": "ecb6d3a4-df91-45f2-ac48-cb7b4c68090d",
       "in": 0,
-      "out": 2.9,
+      "out": 3.1,
       "_heard": "Open it and Earth's mind, bro!",
-      "_trim": "QC window",
+      "_trim": "Editor, QC-ok",
       "words": [
         [
           0,
@@ -883,19 +883,19 @@
       "text": "Deal bro.",
       "look": "night",
       "_job": "2c50e043-df0b-4f44-8e0b-59b67503530f",
-      "in": 0.5,
-      "out": 1.6,
-      "_trim": "QC window",
+      "in": 0,
+      "out": 1.64,
+      "_trim": "Editor, QC-ok",
       "_heard": "Deal, bro.",
       "words": [
         [
           0,
-          0.4,
+          0.9,
           "Deal"
         ],
         [
-          0.7,
-          0.84,
+          1.2,
+          1.34,
           "bro."
         ]
       ]
@@ -914,8 +914,8 @@
       ],
       "_job": "21caa4bf-ea62-48bd-8d5a-68e8c6f0b987",
       "in": 0,
-      "out": 2.5,
-      "_trim": "QC window",
+      "out": 2.52,
+      "_trim": "Editor, QC-ok",
       "_heard": "Comebacks? What you doing?",
       "_stem": {
         "path": "stems/ep01_s20_21caa4bf_0.00-2.67s_norm.wav",
@@ -948,24 +948,24 @@
         }
       ],
       "_job": "5b212261-472e-42e8-b244-f3d3e4f4ec3e",
-      "in": 1.0,
-      "out": 2.7,
-      "_trim": "QC window",
+      "in": 0.88,
+      "out": 2.78,
+      "_trim": "Editor, QC-ok",
       "_heard": "Nothing personal, bro.",
       "words": [
         [
-          0,
-          0.68,
+          0.08,
+          0.8,
           "Nothing"
         ],
         [
-          0.68,
-          1.0,
+          0.8,
+          1.12,
           "personal"
         ],
         [
-          1.12,
-          1.48,
+          1.24,
+          1.6,
           "bro."
         ]
       ]
@@ -1019,7 +1019,7 @@
       "_job": "86f96d48-109e-40e6-a6b9-f54ba3200338",
       "in": 0,
       "out": 1.8,
-      "_trim": "QC window",
+      "_trim": "Editor, QC-ok",
       "mute": true
     },
     {
@@ -1035,39 +1035,39 @@
         }
       ],
       "_job": "13c02567-0d84-4f99-977f-375de2d4843f",
-      "in": 0.8,
-      "out": 3.5,
+      "in": 0,
+      "out": 3.2,
       "_heard": "BEX, what did you do?",
       "_stem": {
         "path": "stems/ep01_s23_13c02567_0.00-3.35s_norm.wav",
         "offset": 0.0,
         "voice": "oalgo"
       },
-      "_trim": "QC window",
+      "_trim": "Editor, QC-ok",
       "words": [
         [
           0,
-          0.62,
+          1.42,
           "Bex"
         ],
         [
-          0.98,
-          1.1,
+          1.78,
+          1.9,
           "what"
         ],
         [
-          1.1,
-          1.38,
+          1.9,
+          2.18,
           "did"
         ],
         [
-          1.38,
-          1.64,
+          2.18,
+          2.44,
           "you"
         ],
         [
-          1.64,
-          2.1,
+          2.44,
+          2.9,
           "DO?!"
         ]
       ]
@@ -1085,9 +1085,9 @@
         }
       ],
       "_job": "60e3be51-7fdf-4943-bd0e-3718ed2a1feb",
-      "in": 0.8,
-      "out": 3.7,
-      "_trim": "QC window",
+      "in": 1.2,
+      "out": 3.8,
+      "_trim": "QC interim, decision pending with the Showrunner",
       "_heard": "Enjoying the silly suits and be better bro.",
       "speech": [
         [
@@ -1098,7 +1098,7 @@
       ],
       "volume": 1.0,
       "_todo": "User: keep Veo's raw Bex for now. Thrusters ducked with the af chain (cut the lows, denoise, lift the 2.5 kHz voice band). Swap in a clean Bex line when the user picks his voice.",
-      "af": "highpass=f=220,afftdn=nf=-25,equalizer=f=2500:t=q:w=1.2:g=5,equalizer=f=90:t=q:w=1:g=-10"
+      "af": "highpass=f=300,afftdn=nf=-30,equalizer=f=2500:t=q:w=1.2:g=6,equalizer=f=90:t=q:w=1:g=-18,equalizer=f=180:t=q:w=1:g=-10"
     },
     {
       "id": "S25",
@@ -1117,14 +1117,14 @@
       ],
       "_job": "ce6a6f08-0810-4b1b-b04c-8a8c69cecdb2",
       "in": 0,
-      "out": 1.6,
+      "out": 1.44,
       "_heard": "Peashing or Run!",
       "_stem": {
         "path": "stems/ep01_s25_ce6a6f08_0.00-1.59s_norm.wav",
         "offset": 0.0,
         "voice": "oalgo"
       },
-      "_trim": "QC window",
+      "_trim": "Editor, QC-ok",
       "speech": [
         [
           0,
@@ -1151,7 +1151,7 @@
       "_job": "7c951112-0893-4439-a4a3-d86cea346d44",
       "in": 0,
       "out": 2.0,
-      "_trim": "QC window",
+      "_trim": "QC",
       "_heard": "Go keep the black box recording!",
       "_stem": {
         "path": "stems/ep01_s26_7c951112_0.00-2.05s_norm.wav",
@@ -1201,14 +1201,14 @@
       ],
       "_job": "85e4396b-d6de-4276-b8ce-81faccc1eb53",
       "in": 0,
-      "out": 2.3,
+      "out": 2.26,
       "_heard": "If anyone finds this black box",
       "_stem": {
         "path": "stems/ep01_s27a_85e4396b_0.00-2.41s_norm.wav",
         "offset": 0.0,
         "voice": "oalgo"
       },
-      "_trim": "QC window",
+      "_trim": "Editor, QC-ok",
       "words": [
         [
           0,
@@ -1258,29 +1258,29 @@
         }
       ],
       "_job": "f0923073-b771-48da-ac13-8333026a63eb",
-      "in": 0,
-      "out": 1.4,
+      "in": 0.2,
+      "out": 1.35,
       "_heard": "It was back",
       "_stem": {
         "path": "stems/ep01_s27b_f0923073_0.20-1.90s_norm.wav",
         "offset": 0.2,
         "voice": "oalgo"
       },
-      "_trim": "QC window",
+      "_trim": "QC: out 1.35 before the hand-to-chin",
       "words": [
         [
-          0,
-          0.48,
+          0.0,
+          0.28,
           "It"
         ],
         [
+          0.28,
           0.48,
-          0.68,
           "was"
         ],
         [
-          0.68,
-          1.02,
+          0.48,
+          1.14,
           "Bex."
         ]
       ]
@@ -1308,7 +1308,7 @@
         ],
         [
           0.82,
-          1.25,
+          1.6,
           "Keys!"
         ]
       ],
@@ -1317,17 +1317,17 @@
           "path": "../voice/keys_chant_meme.mp3",
           "at": 0.0,
           "offset": 0.15,
-          "duration": 1.25,
+          "duration": 1.6,
           "volume": 1.0,
           "fade": 0.02
         }
       ],
       "_job": "225e1e8d-b706-4351-ae05-b04d153eca28",
       "in": 0,
-      "out": 1.25,
-      "_trim": "QC window",
+      "out": 1.6,
+      "_trim": "Editor, QC-ok: the VHS glitch carries into the static",
       "mute": true,
-      "_note": "QC HARD cut at 1.25 (glitch 1.33, off-model 1.67). Chant cut hard with the picture, into the static 'RECORDING ENDS' card."
+      "_note": "QC OK 0-1.6: the VHS glitch from ~1.2 s carries into the static 'RECORDING ENDS' card; chant cut hard with the picture."
     },
     {
       "id": "S28x",
@@ -1353,8 +1353,8 @@
       "_ad": "bible 4b-C: Oalgo holds the banner; if the logo warps add fx paste with assets/made-with-cantina-banner.png (keys/track)",
       "_job": "9e8441b3-565e-451e-998f-b7b8fbebd3ff",
       "in": 0,
-      "out": 3.2,
-      "_trim": "QC window",
+      "out": 3.1,
+      "_trim": "Editor, QC-ok",
       "_heard": "Part 2, download Cantina.",
       "_stem": {
         "path": "stems/ep01_s29_9e8441b3_0.00-3.25s_norm.wav",
