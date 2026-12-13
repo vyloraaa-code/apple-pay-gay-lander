@@ -3,14 +3,19 @@
 ## Character sheets (Image Generator)
 | Character | Picture | Model | Job ID | Status |
 |---|---|---|---|---|
-| Oalgo | #1 face | soul_2 | 3161ba07-dc3b-40a0-918b-396d4f8f9196 | GENERATED: visual QC pending (not yet approved) |
-| Oalgo | #2 outfit flat-lay | seedream_5_5 | c1c18c31-4d7b-4b97-954e-6c06cbb35fcf | GENERATED: visual QC pending (not yet approved) |
-| Oalgo | #3 sheet (refs #1, #2) | gpt_image_2_6 | 9c5f5322-20e1-45a4-bb8f-f09ae6f8e295 | GENERATED: visual QC pending (not yet approved) |
-| Piegengoo | #4 sheet | seedream_5_5 | e3ec1006-052f-4af5-8ed9-2590d827b436 | GENERATED: visual QC pending (not yet approved) |
-| Commander Dill | #5 sheet | seedream_5_5 | 8e75e0a6-84b5-4c40-9a3b-fd33e860a74d | GENERATED: visual QC pending (not yet approved) |
-| The Keys | #6 swarm | seedream_5_5 | 4683348d-33fa-44e8-bfb1-1e9fd175d268 | GENERATED: visual QC pending (not yet approved) |
-
-> Image Generator note (2026-12-13): this session's network blocks the image hosts (d8j0ntlcm91z4.cloudfront.net, cdn.higgsfield.ai), so I could not inspect the results. No retakes have been made yet. Someone who can see the images (the user, or a session that can reach those hosts) must approve each one or flag a defect before shot stills start.
+| Oalgo | #1 face | soul_2 | 3161ba07-dc3b-40a0-918b-396d4f8f9196 | REJECTED (off-model) |
+| Oalgo | #2 outfit flat-lay | seedream_5_5 | c1c18c31-4d7b-4b97-954e-6c06cbb35fcf | APPROVED |
+| Oalgo | #3 sheet v1 | gpt_image_2_6 | 9c5f5322-20e1-45a4-bb8f-f09ae6f8e295 | REJECTED (off-model) |
+| Oalgo | face ref: user-supplied official Oalgo photo (upload) | — | ea7ff3c7-78d3-4360-a664-8834fa85f695 | REFERENCE |
+| Oalgo | **#3 sheet v2** (face ref ea7ff3c7 + outfit #2) | gpt_image_2_6 | 4963a161-86ee-42e6-ac57-2163e5d21bb3 | PENDING user/QC sign-off (Image Gen review: pass) |
+| Piegengoo | #4 sheet v1 (plump) | seedream_5_5 | e3ec1006-052f-4af5-8ed9-2590d827b436 | SUPERSEDED (user asked for athletic build) |
+| Piegengoo | #4 sheet v2 (ref v1) | seedream_5_5 | a1c3a1d2-e28f-464c-bacc-32929ce94201 | REJECTED (build barely changed) |
+| Piegengoo | **#4 sheet v3, athletic** | seedream_5_5 | 67b414c0-f830-4554-8602-49baeb7b6ee9 | PENDING user/QC sign-off (pass; the rear view shows a sliver of the pigeon's eye) |
+| Commander Dill | #5 pickle sheet | seedream_5_5 | 8e75e0a6-84b5-4c40-9a3b-fd33e860a74d | SUPERSEDED: user replaced the pickle with the banana character |
+| Banana character | ref: user-supplied banana bot image (upload) | — | 291db26a-63a7-428a-a213-865ceea359cd | REFERENCE |
+| Banana character | **#5 sheet** (ref 291db26a) | seedream_5_5 | a3f85761-8d5e-42a1-8e84-a4e4833cde9a | PENDING user/QC sign-off (Image Gen review: pass) |
+| The Keys | #6 v1 antique keys | seedream_5_5 | 4683348d-33fa-44e8-bfb1-1e9fd175d268 | REJECTED (off-model) |
+| The Keys | **#6 v2, gold Oalgo-face keys** (Keyalgo frame 44a9a865 + Oalgo ref) | gpt_image_2_6 | 70a1ba6b-c990-4421-b148-010ef55d99c4 | PENDING user/QC sign-off (Image Gen review: pass) |
 
 ## Shot stills (Image Generator)
 | Ep | Shot | Job ID | Status |

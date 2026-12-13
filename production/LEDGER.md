@@ -16,3 +16,8 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Script Writer | research r2 | competitor reel DfK_3SmJUjd "Last Man in the World" (glance) | video_analysis | 0.27 | 314a0f06-4947-4679-a1d9-6ae45a671546 |
 | 2026-12-13 | Script Writer | research r2 | competitor reel DfYIT2ChajC "The Weak Dragon" (glance) | video_analysis | 0.26 | 4f9f0125-51e2-408b-b878-a34e1c21494e |
 | 2026-12-13 | Script Writer | research r2 | competitor reel DgVyMadBjow "Forehead fortune" (glance) | video_analysis | 0.32 | b35e38ce-ca61-4b6e-a820-cbc840e7ed3f |
+| 2026-12-13 | Image Generator | char sheets redo | Oalgo sheet v2 (user's Oalgo photo + outfit #2) | gpt_image_2_6 | 1.75 | 4963a161-86ee-42e6-ac57-2163e5d21bb3 |
+| 2026-12-13 | Image Generator | char sheets redo | Keys v2 (Keyalgo frame + Oalgo photo) | gpt_image_2_6 | 1.75 | 70a1ba6b-c990-4421-b148-010ef55d99c4 |
+| 2026-12-13 | Image Generator | char sheets redo | Piegengoo v2 athletic build (ref #4) | seedream_5_5 | 1.5 | a1c3a1d2-e28f-464c-bacc-32929ce94201 |
+| 2026-12-13 | Image Generator | char sheets redo | Banana character sheet (user ref, replaces Dill) | seedream_5_5 | 1.5 | a3f85761-8d5e-42a1-8e84-a4e4833cde9a |
+| 2026-12-13 | Image Generator | char sheets redo | Piegengoo v3 retake, athletic build, text only (v2 build barely changed) | seedream_5_5 | 1.5 | 67b414c0-f830-4554-8602-49baeb7b6ee9 |
