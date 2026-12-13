@@ -52,6 +52,7 @@ Relative paths resolve against the JSON file's folder. Times are seconds.
   "music": { "path": "music/bed.m4a", "volume": 0.18, "duck": true, "fade": 1.0,
              "start": 0, "end": 95, "offset": 0 },   // or a list of cues for swells/drones
   "sfx": [ { "path": "sfx/alarm.wav", "at": 0.0, "volume": 0.6 } ],  // global timeline
+                                                // optional per SFX: "offset" (s into the file), "duration", "fade" (out)
   "shots": [
     {
       "id": "S01",

@@ -208,6 +208,17 @@ def render_fx(e: dict, seg: Path, seg_dur: float, t0: float, out: Path, base: Pa
     raise SystemExit(f"{sid}: unknown fx type {kind!r} (countdown | flyin | paste)")
 
 
+def sfx_trim(c: dict) -> str:
+    """Optional source trim for an SFX/stinger: "offset" (s into the file), "duration" (s), "fade" (s out-fade)."""
+    off, dur, fade = float(c.get("offset", 0)), c.get("duration"), float(c.get("fade", 0.05))
+    if not off and dur is None:
+        return ""
+    chain = f"atrim=start={off:.3f}" + (f":duration={float(dur):.3f}" if dur is not None else "") + ",asetpts=PTS-STARTPTS,"
+    if dur is not None and fade > 0:
+        chain += f"afade=t=out:st={max(0.0, float(dur) - fade):.3f}:d={fade:.3f},"
+    return chain
+
+
 # ---------------------------------------------------------------- captions
 def ass_escape(s: str) -> str:
     return s.replace("\\", "\\\\").replace("{", "(").replace("}", ")")
@@ -283,7 +294,7 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
     seg_dur: list[float] = []
     captions: list[tuple[float, float, str]] = []
     overlays: list[tuple[Path, float, float, dict]] = []  # (png, start, end, cfg)
-    sfx: list[tuple[Path, float, float]] = []             # (file, global time, volume)
+    sfx: list[tuple[Path, float, float, dict]] = []       # (file, global time, volume, cfg with offset/duration/fade)
     anims: list[tuple[str, Path, str, str, float]] = []   # (layer, frames dir, x expr, y expr, global start)
     shot_lens: list[tuple[str, float, float | None]] = []  # (id, duration, line start) for the pacing report
     t = 0.0
@@ -313,7 +324,7 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
                 segments.append(seg)
                 seg_dur.append(d)
                 for s in title.get("sfx", []):
-                    sfx.append((fetch(s["path"], base, cache), t + float(s.get("at", 0)), float(s.get("volume", 0.8))))
+                    sfx.append((fetch(s["path"], base, cache), t + float(s.get("at", 0)), float(s.get("volume", 0.8)), s))
                 print(f"  card  {title['text']!r:28} {d:5.2f}s @ {t:6.2f}")
                 t += d
             elif mode == "overlay":
@@ -347,7 +358,7 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
                 for k, w in enumerate(pw):
                     captions.append((t + s0 + k * step, t + s0 + (k + 1) * step, w))
         for s in shot.get("sfx", []):
-            sfx.append((fetch(s["path"], base, cache), t + float(s.get("at", 0)), float(s.get("volume", 0.8))))
+            sfx.append((fetch(s["path"], base, cache), t + float(s.get("at", 0)), float(s.get("volume", 0.8)), s))
         sp0 = shot.get("speech")
         first = (sp0[0][0] if sp0 and isinstance(sp0[0], list) else (sp0[0] if sp0 else (0.0 if words else None)))
         shot_lens.append((sid, d, None if first is None else float(first)))
@@ -359,7 +370,7 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
 
     total = t
     for s in edl.get("sfx", []):
-        sfx.append((fetch(s["path"], base, cache), float(s.get("at", 0)), float(s.get("volume", 0.8))))
+        sfx.append((fetch(s["path"], base, cache), float(s.get("at", 0)), float(s.get("volume", 0.8)), s))
 
     # ---- concat with hard cuts (all segments share identical codec params)
     lst = work / "concat.txt"
@@ -461,10 +472,10 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
             fc.append(chain + f"[m{j}]")
         mix.append(f"[m{j}]")
         n += 1
-    for j, (spath, at, vol) in enumerate(sfx):
+    for j, (spath, at, vol, scfg) in enumerate(sfx):
         inputs += ["-i", str(spath)]
         fc.append(f"[{n}:a]aformat=sample_fmts=fltp:sample_rates={SR}:channel_layouts=stereo,"
-                  f"volume={vol},adelay={int(at * 1000)}:all=1[s{j}]")
+                  f"{sfx_trim(scfg)}volume={vol},adelay={int(at * 1000)}:all=1[s{j}]")
         mix.append(f"[s{j}]")
         n += 1
     if len(mix) > 1:
