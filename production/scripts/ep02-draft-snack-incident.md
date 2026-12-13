@@ -1,4 +1,5 @@
 # EP02 (DRAFT, superseded as EP01 in research round 2): The Snack Incident
+> Note: this draft predates the bible §3 Keyalgo look and the §4b ad spec. Update the Keys descriptions and ad shots before QC.
 Hook text on screen: "HELP! THEY'RE STILL HUNGRY!"   Target length: 60–95 s   Shots: 28
 Ad shot number: 09 (9/28 = 32%, inside the first 50%)   Ending ad shot: 28
 
