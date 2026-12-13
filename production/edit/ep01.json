@@ -558,9 +558,9 @@
       "look": "none",
       "_ad": "4b-B part 2; same paste fallback",
       "_job": "4714920f-dc55-4ff0-803d-f782616d0bec",
-      "in": 0.0,
-      "out": 1.85,
-      "_trim": "ad (b); phone vanishes after 3.3",
+      "in": 0,
+      "out": 2.0,
+      "_trim": "QC window",
       "_heard": "Download Cantina.",
       "_stem": {
         "path": "stems/ep01_s11_4714920f_0.00-2.00s_norm.wav",
@@ -630,19 +630,48 @@
       "look": "none",
       "_job": "b8bc82c3-d911-4429-a626-79ff03bbb629",
       "in": 0,
-      "out": 2.9,
+      "out": 3.3,
       "_heard": "That's Jupiter. That's really Jupiter.",
       "_stem": {
         "path": "stems/ep01_s13_b8bc82c3_0.00-3.03s_norm.wav",
         "offset": 0.0,
         "voice": "piegengoo"
       },
-      "_trim": "QC window",
-      "speech": [
+      "_trim": "QC 0-2.90 extended to 3.30 to fit Voice's 3.19 s Piegengoo V.O. (wide shot, no lips; Voice 4a5395c)",
+      "audio": {
+        "path": "../voice/ep01_s13_piegengoo_vo.wav",
+        "offset": 0.0
+      },
+      "words": [
         [
-          0,
-          2.58,
-          "Cuh that's Jupiter. That's REALLY Jupiter."
+          0.0,
+          0.35,
+          "Cuh"
+        ],
+        [
+          0.35,
+          0.78,
+          "that's"
+        ],
+        [
+          0.78,
+          1.1,
+          "Jupiter."
+        ],
+        [
+          1.7,
+          2.0,
+          "That's"
+        ],
+        [
+          2.0,
+          2.36,
+          "REALLY"
+        ],
+        [
+          2.36,
+          2.9,
+          "Jupiter."
         ]
       ]
     },
@@ -652,9 +681,9 @@
       "text": "Mama. Your telescope kid made it.",
       "look": "warm",
       "_job": "c97c4725-2300-494a-81ed-59d5e02f9ede",
-      "in": 0.0,
+      "in": 0,
       "out": 3.3,
-      "_trim": "helmet slips after 3.3",
+      "_trim": "QC window 0-3.40; cut at 3.30 because the helmet slips from ~3.3",
       "_heard": "Mama, your telescope kid made it.",
       "_stem": {
         "path": "stems/ep01_s14_c97c4725_0.00-3.45s_norm.wav",
@@ -801,9 +830,9 @@
         }
       ],
       "_job": "313b98db-1b97-488d-8def-c75172dc3e74",
-      "in": 0.0,
+      "in": 0,
       "out": 2.0,
-      "_trim": "no dialogue, by eye"
+      "_trim": "QC window"
     },
     {
       "id": "S18",
@@ -949,7 +978,6 @@
         "red_alert",
         "blackbox"
       ],
-      "volume": 0.35,
       "lock": true,
       "speech": [
         [
@@ -989,9 +1017,10 @@
         }
       ],
       "_job": "86f96d48-109e-40e6-a6b9-f54ba3200338",
-      "in": 0.0,
+      "in": 0,
       "out": 1.8,
-      "_trim": "keys drop after 1.8"
+      "_trim": "QC window",
+      "mute": true
     },
     {
       "id": "S23",
@@ -1067,8 +1096,9 @@
           "Enjoy Jupiter bro."
         ]
       ],
-      "volume": 0.3,
-      "_todo": "QC: REPLACE dialogue with a clean 'Enjoy Jupiter bro.' from Voice (Bex voice on hold, user to supply); keep thrusters lower. Until then the clip audio sits at 0.3 and captions show the scripted line."
+      "volume": 1.0,
+      "_todo": "User: keep Veo's raw Bex for now. Thrusters ducked with the af chain (cut the lows, denoise, lift the 2.5 kHz voice band). Swap in a clean Bex line when the user picks his voice.",
+      "af": "highpass=f=220,afftdn=nf=-25,equalizer=f=2500:t=q:w=1.2:g=5,equalizer=f=90:t=q:w=1:g=-10"
     },
     {
       "id": "S25",
@@ -1119,9 +1149,15 @@
         }
       ],
       "_job": "7c951112-0893-4439-a4a3-d86cea346d44",
-      "in": 0.0,
-      "out": 1.9,
-      "_trim": "Editor: line 0-1.64 (Whisper), phone up early; QC pending",
+      "in": 0,
+      "out": 2.0,
+      "_trim": "QC window",
+      "_heard": "Go keep the black box recording!",
+      "_stem": {
+        "path": "stems/ep01_s26_7c951112_0.00-2.05s_norm.wav",
+        "offset": 0.0,
+        "voice": "piegengoo"
+      },
       "words": [
         [
           0,
@@ -1153,13 +1189,7 @@
           1.64,
           "recording!"
         ]
-      ],
-      "_heard": "Go keep the black box recording!",
-      "_stem": {
-        "path": "stems/ep01_s26_7c951112_0.00-2.05s_norm.wav",
-        "offset": 0.0,
-        "voice": "piegengoo"
-      }
+      ]
     },
     {
       "id": "S27a",

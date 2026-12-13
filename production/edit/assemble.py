@@ -139,7 +139,7 @@ def film_grade(cfg: dict) -> str:
 # ---------------------------------------------------------------- segments
 def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gain: float,
                 lufs: float | None = None, audio: tuple[Path, float] | None = None, look: str = "none",
-                zoom: float | list | None = None) -> None:
+                zoom: float | list | None = None, af_extra: str = "") -> None:
     """audio=(file, offset): replace the clip's sound with `file` (e.g. the voice-swapped line),
     where `offset` is the clip time at which the file starts (a 0-3 s stem cut from the clip = 0)."""
     dur = t_out - t_in
@@ -155,7 +155,7 @@ def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gai
             pre = f"adelay={int(-rel * 1000)}:all=1,"
         amap = "1:a:0"
         ln = f"loudnorm=I={lufs}:TP=-1.5:LRA=11," if lufs is not None else ""
-        af = f"{pre}{ln}volume={gain},{NORM_A}"
+        af = f"{pre}{af_extra + ',' if af_extra else ''}{ln}volume={gain},{NORM_A}"
     elif mute or not has_audio(src):
         cmd += ["-f", "lavfi", "-t", f"{dur:.3f}", "-i", f"anullsrc=r={SR}:cl=stereo"]
         amap = "1:a"
@@ -164,7 +164,7 @@ def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gai
         amap = "0:a:0"
         # optional loudness match (e.g. Wan clips with the chant baked in) before the gain trim
         ln = f"loudnorm=I={lufs}:TP=-1.5:LRA=11," if lufs is not None else ""
-        af = f"{ln}volume={gain},{NORM_A}"
+        af = f"{af_extra + ',' if af_extra else ''}{ln}volume={gain},{NORM_A}"
     vstream = next(x for x in probe(src)["streams"] if x["codec_type"] == "video")
     vf = NORM_V + (f",{UPSCALE_SHARPEN}" if int(vstream["height"]) < H else "")
     vf += zoom_filter(zoom, t_out - t_in)
@@ -408,7 +408,7 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
                     float(shot["lufs"]) if "lufs" in shot else None,
                     (fetch(shot["audio"]["path"], base, cache), float(shot["audio"].get("offset", 0.0)))
                     if shot.get("audio") else None,
-                    shot.get("look", "none"), shot.get("zoom"))
+                    shot.get("look", "none"), shot.get("zoom"), shot.get("af", ""))
         d = duration(seg)
         segments.append(seg)
         seg_dur.append(d)
