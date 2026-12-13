@@ -54,3 +54,12 @@ Ledger: both stills are logged at 1 credit each ✅. **Pilot spend so far: 27.5 
   - 03: add "**no key face in the lower-middle of the frame; lower-middle shows only corridor floor or key shafts**".
 
 Ledger: both are logged at 1.25 each ✅. **Pilot: 28.5 + 2.5 = 31 of 40.** Option B would make it 33.5, which leaves about 6.5 credits, not enough to re-render both clips (about 23.5). **The pilot clips will need the user's OK to go over the 40 cap either way.**
+
+## FINAL pilot stills on gpt_image_2 (chosen by the user), 2026-12-13
+| Shot | Job ID | Result | Findings |
+|---|---|---|---|
+| **01** | 5338b6f4 | ✅ **PASS** | **Gravity:** a running stride with his boots at floor level and his shadow on the deck under him. Not floating ✅. **Model:** Oalgo matches 4963a161 (egg dome, puffy cheeks, pout, tan skin), mid-scream ✅. **Patch:** the master design (orange, navy center, rocket, no rings). The text is slightly garbled at full size and illegible on a phone, and there's **no NASA** ✅. Blue ring, two-button box, gloves ✅. **Keys v3:** a brass swarm in the white padded corridor with red beacons ✅. **Watermark band:** only his boots are behind the banner. The blurred keys are at the left edge, outside the band ✅. |
+| **03** | 6d8b98c1 | ✅ **PASS** | **Keys v3** are on model: ornate brass bows with screaming Oalgo faces that match 4963a161 well ✅. **Watermark band:** all five faces are above about 60% of the height, and only a blurred foreground key shaft passes behind the banner ✅. This is the cleanest 03 yet. |
+
+Ledger: both are logged at 1.25 each ✅. **Pilot total: 31 + 2.5 = 33.5 of 40.** Clips for these stills (about 16 for Veo on 01 and 7.5 for Wan on 03) would make it about 57, **over the 40 cap, so it needs the user's OK**.
+**Pilot stills locked: 01 = 5338b6f4, 03 = 6d8b98c1.** Alternates: 34b67a83, 65f23710.
