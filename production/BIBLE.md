@@ -28,7 +28,7 @@ Make short AI drama videos for the AffiliateNetwork **Cantina (Jupiter Incident 
 | **Oalgo** | Hero. Must match the **official Cantina Oalgo**: the user's photo ref ea7ff3c7, sheet 4963a161. Heavyset bald astronaut captain, big expressive face, soft-hearted, always hungry, cries easily, brave when it counts. | **His Cantina voice is required.** |
 | **Piegengoo** | **User-approved sheet 67b414c0 is the look** (the user chose it over the official @pigeongoo bot look). Athletic build; realistic rock-pigeon head: blue-grey feathers, round orange-red eyes set on the sides, short grey beak, full glossy pink human lips, iridescent green-purple neck. Voice = clone cf73807a (from Cantina @pigeongoo). Loyal, nervous best friend; nosy, films everything on his phone. | Starts lines with "cuh". |
 | **Sanana Bex** | Replaces Commander Dill. The user reviewed the copy risk and chose to keep the name and story. Smug co-pilot with a peeled-banana head, in the JUPITER ONE suit. Fake-friendly, secretly scheming. Look: ref 291db26a, sheet a3f85761. | Ends lines with "bro". |
-| **The Keys** | The official Cantina **"Keyalgo"** look: shiny **gold** modern keys whose round head **is Oalgo's face**. They swarm and scream silently. **Lil Key** is a tiny, cute baby-faced version. | **NO voice, no spoken lines, no whispers** (user decision). Their only sound is the "Keys keys keys O Algo" chant SFX, laid in by the Editor. That audio must be our own or properly licensed, never ripped (see the Editor's AUDIO-PLAN.md). |
+| **The Keys** | The official Cantina **"Keyalgo"** look: shiny **gold** modern keys whose round head **is Oalgo's face**. They swarm and scream silently. **Lil Key** is a tiny, cute baby-faced version. | **NO voice, no spoken lines, no whispers** (user decision). Their only sound is the "Keys keys keys O Algo" chant SFX, laid in by the Editor. USER DECISION: use the meme chant (production/voice/keys_chant_meme.mp3, Higgsfield audio media 81dab365). The user was told about the copyright/claim risk and accepted it. |
 
 > **Houston was removed by the user.** No radio voice. Rules, warnings and teases come from the cast or on-screen text.
 
@@ -83,7 +83,7 @@ The files are `brand/made-with-cantina-banner.png` (the "Made with cantina" bann
 | Pigeon and pickle sheets | `seedream_5_5` | 16:9, 2k | 1.5 each |
 | **Shot still (first frame of each clip)** | `gpt_image_2_6` | 9:16, 1k, medium quality, attach the sheets of every character in the shot plus the previous still for continuity | 1 |
 | **Video clip** | `veo3_1` | variant `veo-3-1-fast`, quality `basic`, 9:16, 4 seconds (6 only when a line won't fit), the shot still as `start_image` | 16 (4s) / 24 (6s) |
-| **Keys-only shots (03, 22, 28): user exception** | `Wan 2.7` | start_image = the shot still + audio_references = OUR generated keys chant; 9:16, 720p, 5 s | ~7.5 |
+| **Keys-only shots (03, 22, 28): user exception** | `Wan 2.7` | start_image = the shot still + audio_references = the meme keys chant 81dab365 (user decision); 9:16, 720p, 5 s | ~7.5 |
 | Oalgo voice swap | Higgsfield voice change, from a Cantina voice sample | — | small |
 
 Why Veo 3.1: it is the most likely model used for the reference, judging from the dialogue spoken with lip sync inside the shot and the polished look. Character consistency comes from the shot stills, which are built from the same reference sheets.
