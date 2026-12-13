@@ -113,6 +113,7 @@
 | EP01 s01 Oalgo line, clip 845e9b67 (CURRENT) | job `ba5af3df-0cdf-4f5b-9bfa-c52e6f05b3d3` → `production/voice/ep01_s01_845e9b67_oalgo_vc.wav` | "Help! The keys are chasing me!", exactly 3.0 s, drop in at offset 0. 1 cr. |
 | EP01 s05 V.O. (adult Oalgo) | job `ce742d94` → `production/voice/ep01_s05_oalgo_vo.wav` | "I was nine. I picked a planet." 2.20 s, trimmed, -16 LUFS. 0.15 cr. |
 | EP01 s07 V.O. (adult Oalgo) | job `4418bea3` → `production/voice/ep01_s07_oalgo_vo.wav` | "They laughed. I kept looking up." 2.20 s, trimmed, -16 LUFS. 0.15 cr. |
+| EP01 s13 V.O. (Piegengoo) | job `7379228d` → `production/voice/ep01_s13_piegengoo_vo.wav` | "Cuh that's Jupiter. That's REALLY Jupiter." Replaces the Veo line (which dropped "Cuh"). -16 LUFS. 0.15 cr. |
 | Bex voice | pending | USER: no ready-made preset; the user will supply a voice sample. |
 
 ## Brand assets (Image Generator)
