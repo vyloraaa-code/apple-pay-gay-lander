@@ -32,3 +32,4 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Editor | music library (user-approved plan) | flashback.mp3 30s, instrumental | elevenlabs_music_v2_5 | 4.36 | c0b91d14-76a2-4a66-b99a-02b4ba5522bc |
 | 2026-12-13 | Editor | music library (user-approved plan) | sting.mp3 10s, instrumental | elevenlabs_music_v2_5 | 1.45 | 36ec8d62-f23a-425b-9c46-cbd8626f1328 |
 | 2026-12-13 | Editor | music library | batch total check: balance 5,092.49 → 5,069.23 = 23.26 (matches the 5 rows above) | — | (23.26) | — |
+| 2026-12-13 | Video Creator | pilot | ep01 shot 03 clip (start_image 30ec83cd + audio_references 81dab365 meme chant, user decision) | wan2_7 (720p, 9:16, 5 s) | 7.5 | 594a7e0f-3bfd-4801-b162-c2dbe78994e4 |
