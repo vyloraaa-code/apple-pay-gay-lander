@@ -105,3 +105,7 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Video Creator | ep01 | shot 27b clip (start_image fa906130) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | f0923073-b771-48da-ac13-8333026a63eb |
 | 2026-12-13 | Video Creator | ep01 | shot 28 clip (start_image a76d3f39) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 225e1e8d-b706-4351-ae05-b04d153eca28 |
 | 2026-12-13 | Video Creator | ep01 | shot 29 clip (start_image b2e945d4) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 9e8441b3-565e-451e-998f-b7b8fbebd3ff |
+| 2026-12-13 | Video Creator | ep01 | shot 11 clip (start_image a510e458) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 4714920f-dc55-4ff0-803d-f782616d0bec |
+| 2026-12-13 | Video Creator | ep01 | shot 14 clip (start_image 547487be) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | c97c4725-2300-494a-81ed-59d5e02f9ede |
+| 2026-12-13 | Video Creator | ep01 | shot 17 clip (start_image 9bd2173a) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 313b98db-1b97-488d-8def-c75172dc3e74 |
+| 2026-12-13 | Video Creator | ep01 | shot 22 clip (start_image 55234d90) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 86f96d48-109e-40e6-a6b9-f54ba3200338 |
