@@ -32,7 +32,7 @@ Make short AI drama videos for the AffiliateNetwork **Cantina (Jupiter Incident 
 
 > **Houston was removed by the user.** No radio voice. Rules, warnings and teases come from the cast or on-screen text.
 
-**Main set:** a white padded zero-G spaceship corridor with red alarm lights (user: match the reference video).
+**Main set:** a white padded spaceship corridor with red alarm lights (user: match the reference video). GRAVITY RULE: normal gravity everywhere; characters run and stand, no floating. No real agency names (no "NASA") on suits or sets.
 
 Everyone wears the **JUPITER ONE** suit: white padded spacesuit, glossy blue neck ring, US flag patch on the left arm, ONE round JUPITER ONE patch on the chest (master design = the patch on Oalgo sheet 4963a161: orange disc with a rocket, "JUPITER ONE" text; NO ringed/Saturn planet). The sheets are not regenerated: every still prompt with a suit must describe this master patch, which overrides the Saturn on the Piegengoo sheet), grey chest box with red and white buttons.
 The exact sheet prompts are in `prompts/character-sheets.md`. Approved reference images and their IDs go in `ASSETS.md`.
