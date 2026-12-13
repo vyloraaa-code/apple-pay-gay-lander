@@ -63,9 +63,9 @@
     },
     {
       "id": "S03",
-      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101251_594a7e0f-3bfd-4801-b162-c2dbe78994e4.mp4",
-      "in": 0.15,
-      "out": 1.95,
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_104335_d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e.mp4",
+      "in": 0.0,
+      "out": 1.8,
       "text": "Keys! Keys! Keys!",
       "speech": [
         [
@@ -84,9 +84,16 @@
           "Keys!"
         ]
       ],
-      "lufs": -16,
-      "_note": "Wan 2.7 clip with the meme chant baked in (user decision, risk accepted). QC trim 0.15-1.95: the three 'Keys!' (measured 0.00-0.30, 0.45-0.70, 0.85-1.60 s), drops the fade-in and the 'O-algo' part.",
+      "_note": "Veo d5ba14d9 (no words). 0.0-1.8: dense keys lunging at the lens (scatter after ~1.9). Meme chant laid in (user decision, risk accepted): source 0.15-1.95 = the three 'Keys!'.",
       "sfx": [
+        {
+          "path": "../voice/keys_chant_meme.mp3",
+          "at": 0.0,
+          "offset": 0.15,
+          "duration": 1.8,
+          "volume": 1.0,
+          "fade": 0.08
+        },
         {
           "path": "sfx/keys_jingle.wav",
           "at": 0.0,
@@ -94,7 +101,8 @@
         }
       ],
       "look": "alarm",
-      "lock": true
+      "lock": true,
+      "volume": 0.35
     }
   ],
   "grade": {
