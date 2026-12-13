@@ -53,3 +53,16 @@ Method: full-resolution frames at several points in time, side by side and cropp
 - **Format.** Wan outputs 30 fps at 718×1282, against Veo's 24 fps at 720×1280. That's fixable in the edit, but it's one more conform step.
 
 **Verdict:** Wan is fine for **non-character or abstract shots trimmed to the first ~1.5–2 s**, where we only use the part that's still close to the still: the Keys swarm (03, 22, 28), the hull exterior (17), the ship near Jupiter (13) and maybe the silent kid wides (05). **QC wouldn't use Wan for close-ups or reactions of the main cast** (Oalgo, Piegengoo, Bex, Kid Oalgo close-up 07). Likeness is what the post sells, and Wan's face drift after about 1.5 s would look cheaper next to the Veo shots. If credits are tight, **A/B one character reaction shot first** (about 7.5 credits) before committing. Savings if Wan is limited to those 6 shots: about 6 × (16 − 7.5) ≈ 51 credits.
+
+---
+
+## Pilot v3: shot 03, d5ba14d9 (veo3_1, 4 s, start_image 6d8b98c1, no words), 2026-12-13
+**Technical:** 720×1280, 24 fps, 4.0 s. No burned-in text ✅.
+| Check | Result | Findings |
+|---|---|---|
+| **No speech** | ✅ | Whisper small.en returns **no segments at all**. The audio is low room tone (−35 to −24 dB) with one loud non-speech burst (whoosh or scream, up to about −14 dB) at about 1.5–2.3 s, outside the trim. The Editor lays in the meme chant; mute the Veo track under it or duck it low. |
+| **Keys on model** | ✅ in the trim | 0–1.3 s: the ornate brass bows with screaming Oalgo faces match 6d8b98c1 exactly, with only a gentle drift. From about 1.5 s the center key swings at the lens, and at 2.0–3.0 s one key turns side-on and shows a **bow with no face** (its back) while smearing. That's all outside the trim. |
+| **Watermark band** | ✅ | 0–1.3 s: only the blurred foreground shaft is behind the banner, as in the approved still, and every face is above the band. |
+| **Trim** | ✅ | The Video Creator's **0.0–1.3 s** is right. 1.3 s is a bit under the bible's average of about 1.8 s, but this is a fast hook beat and the chant carries it. Don't go past about 1.4 s, where the center key starts its swing. |
+
+**VERDICT: PASS** (trim 0.0–1.3 s).
