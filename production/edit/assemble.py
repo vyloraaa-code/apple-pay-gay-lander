@@ -415,7 +415,14 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
 
         text = (shot.get("text") or "").strip()
         words = caption_words(text) if shot.get("captions", True) else []
-        if words:
+        if words and shot.get("words"):
+            # exact per-word timing (e.g. from a Whisper transcript), relative to the trimmed shot
+            for s0, s1, w in shot["words"]:
+                s0, s1 = max(0.0, float(s0)), min(d, float(s1))
+                cw = caption_words(w)
+                if cw and s1 > s0:
+                    captions.append((t + s0, t + s1, " ".join(cw)))
+        elif words:
             sp = shot.get("speech") or [0.0, d]
             # "speech" is either [start, end] for the whole line, or a list of phrase segments
             # [[start, end, "phrase"], ...] so words don't land in pauses (QC measures the bursts).
