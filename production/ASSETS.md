@@ -33,7 +33,7 @@
 |---|---|---|
 | Oalgo voice — CONFIRMED official by user | `73867e00-f8d4-42b8-a998-a9d8e06b1298` (element) | "Oalgo clean". Use for all Oalgo lines. |
 | Piegengoo voice — cloned from Cantina pigeongoo intro (user-approved) | `cf73807a-0687-44a2-a189-11a7a14a38fb` (element) | Source upload media f4b686f3 (vocals stem, 12.6 s). Clone cost 40 cr. |
-| Keys voice | — | Cantina keyalgo bot reuses Oalgo's voice, so it was NOT cloned. User is supplying a different voice (YouTube link); pending. |
+| Keys voice — meme sound, NO clone (user decision) | `production/voice/keys_chant_meme.mp3` | "KIES KIES KIES, O ALGO O ALGO" SFX (YTSFX), 4.8 s. The Keys only ever chant this; the Editor lays it in directly. 0 credits. |
 
 ## Brand assets (Image Generator)
 | Item | Source file | Higgsfield media ID |
