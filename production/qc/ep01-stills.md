@@ -63,3 +63,9 @@ Ledger: both are logged at 1.25 each ✅. **Pilot: 28.5 + 2.5 = 31 of 40.** Opti
 
 Ledger: both are logged at 1.25 each ✅. **Pilot total: 31 + 2.5 = 33.5 of 40.** Clips for these stills (about 16 for Veo on 01 and 7.5 for Wan on 03) would make it about 57, **over the 40 cap, so it needs the user's OK**.
 **Pilot stills locked: 01 = 5338b6f4, 03 = 6d8b98c1.** Alternates: 34b67a83, 65f23710.
+
+## Shot 03 rework: 15558a86 (gpt_image_2, fast chase per the user), 2026-12-13. Replaces 6d8b98c1.
+✅ **PASS.**
+- **Speed:** a dense swarm of brass skeleton keys streaks down the white padded corridor at the lens. Radial motion blur, keys whipping past on both sides, red beacons. It reads instantly as "they're coming at YOU" ✅.
+- **Keys on model:** ornate brass bows with screaming Oalgo faces. The **nearest key's face is sharp and readable** (center), which also answers the blur concern from the script re-check ✅.
+- **Watermark band:** every face is above about 65% of the height. Only the center key's shaft passes behind the banner, and the blurred near-key at the far left edge is outside the band ✅.
