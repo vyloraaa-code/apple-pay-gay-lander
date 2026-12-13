@@ -1,0 +1,404 @@
+#!/usr/bin/env python3
+"""Assemble an episode from a JSON edit list into a 1080x1920 H.264/AAC mp4.
+
+    python3 production/edit/assemble.py production/edit/ep01.json
+
+Pipeline (BIBLE.md section 4):
+  1. download each shot's clip (URL or local path; cached),
+  2. trim it to its line and normalize to 1080x1920 @ 30 fps, 48 kHz stereo,
+  3. render optional ransom-note title cards as their own segments,
+  4. concatenate everything with hard cuts,
+  5. burn one-word-at-a-time captions (bold white uppercase, soft shadow, ~55% height),
+  6. overlay ransom-note titles in "overlay" mode,
+  7. overlay the Cantina watermark PNG centre-bottom from 0 s to the end (alpha kept),
+  8. mix dialogue + optional music bed + SFX at set volumes (music can duck under dialogue),
+  9. export H.264 (yuv420p, +faststart) / AAC.
+
+See README.md for the edit-list format. Relative paths in the JSON resolve
+against the JSON file's own directory.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ransom  # noqa: E402
+
+W, H, FPS, SR = 1080, 1920, 30, 48000
+EDIT_DIR = Path(__file__).resolve().parent
+DEFAULT_CACHE = EDIT_DIR.parent / "out" / "cache"
+
+
+# ---------------------------------------------------------------- helpers
+def run(cmd: list[str], quiet: bool = True) -> None:
+    if not quiet:
+        print("  $", " ".join(cmd))
+    p = subprocess.run(cmd, capture_output=True, text=True)
+    if p.returncode != 0:
+        sys.stderr.write(p.stderr[-4000:])
+        raise SystemExit(f"command failed ({p.returncode}): {' '.join(cmd[:6])} ...")
+
+
+def probe(path: str | Path) -> dict:
+    out = subprocess.run(
+        ["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", str(path)],
+        capture_output=True, text=True, check=True,
+    ).stdout
+    return json.loads(out)
+
+
+def duration(path: str | Path) -> float:
+    return float(probe(path)["format"]["duration"])
+
+
+def has_audio(path: str | Path) -> bool:
+    return any(s["codec_type"] == "audio" for s in probe(path)["streams"])
+
+
+def fetch(src: str, base: Path, cache: Path) -> Path:
+    """Return a local path for `src`, downloading URLs into the cache once."""
+    if re.match(r"^https?://", src):
+        cache.mkdir(parents=True, exist_ok=True)
+        ext = Path(src.split("?")[0]).suffix or ".mp4"
+        dest = cache / (hashlib.sha1(src.encode()).hexdigest()[:16] + ext)
+        if not dest.exists() or dest.stat().st_size == 0:
+            print(f"  downloading {src[:80]}")
+            tmp = dest.with_suffix(dest.suffix + ".part")
+            run(["curl", "-fsSL", "--retry", "3", "-o", str(tmp), src])
+            tmp.rename(dest)
+        return dest
+    p = Path(src)
+    p = p if p.is_absolute() else (base / p)
+    if not p.exists():
+        raise SystemExit(f"missing file: {p}")
+    return p.resolve()
+
+
+ENC_V = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-r", str(FPS)]
+ENC_A = ["-c:a", "aac", "-b:a", "192k", "-ar", str(SR), "-ac", "2"]
+NORM_V = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+          f"setsar=1,fps={FPS},format=yuv420p")
+NORM_A = f"aresample={SR},aformat=sample_fmts=fltp:channel_layouts=stereo,apad"
+
+
+# ---------------------------------------------------------------- segments
+def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gain: float) -> None:
+    dur = t_out - t_in
+    cmd = ["ffmpeg", "-y", "-v", "error", "-ss", f"{t_in:.3f}", "-t", f"{dur:.3f}", "-i", str(src)]
+    if mute or not has_audio(src):
+        cmd += ["-f", "lavfi", "-t", f"{dur:.3f}", "-i", f"anullsrc=r={SR}:cl=stereo"]
+        amap = "1:a"
+        af = NORM_A
+    else:
+        amap = "0:a:0"
+        af = f"volume={gain},{NORM_A}"
+    cmd += ["-map", "0:v:0", "-map", amap, "-vf", NORM_V, "-af", af, "-t", f"{dur:.3f}",
+            *ENC_V, *ENC_A, str(out)]
+    run(cmd)
+
+
+def render_card(title_png: Path, dur: float, out: Path, bg_src: Path | None, bg_in: float) -> None:
+    """Standalone title card: ransom title over a blurred, darkened frame of the next shot (or black)."""
+    cmd = ["ffmpeg", "-y", "-v", "error"]
+    if bg_src is not None:
+        cmd += ["-ss", f"{bg_in:.3f}", "-t", f"{dur:.3f}", "-i", str(bg_src)]
+        bg = f"[0:v]{NORM_V},boxblur=24:2,eq=brightness=-0.25:saturation=0.6[bg]"
+    else:
+        cmd += ["-f", "lavfi", "-t", f"{dur:.3f}", "-i", f"color=c=black:s={W}x{H}:r={FPS}"]
+        bg = "[0:v]format=yuv420p[bg]"
+    cmd += ["-loop", "1", "-t", f"{dur:.3f}", "-i", str(title_png),
+            "-f", "lavfi", "-t", f"{dur:.3f}", "-i", f"anullsrc=r={SR}:cl=stereo",
+            "-filter_complex",
+            f"{bg};[1:v]format=rgba[t];[bg][t]overlay=(W-w)/2:(H-h)/2:format=auto,format=yuv420p[v]",
+            "-map", "[v]", "-map", "2:a", "-t", f"{dur:.3f}", *ENC_V, *ENC_A, str(out)]
+    run(cmd)
+
+
+# ---------------------------------------------------------------- captions
+def ass_escape(s: str) -> str:
+    return s.replace("\\", "\\\\").replace("{", "(").replace("}", ")")
+
+
+def ts(t: float) -> str:
+    t = max(0.0, t)
+    cs = int(round(t * 100))
+    return f"{cs // 360000}:{cs // 6000 % 60:02d}:{cs // 100 % 60:02d}.{cs % 100:02d}"
+
+
+def caption_words(text: str) -> list[str]:
+    words = []
+    for w in text.split():
+        w = re.sub(r"^[\"'“”‘’(\[]+|[\"'“”‘’)\],.;:]+$", "", w).upper()
+        if w and not re.fullmatch(r"[-–—…]+", w):
+            words.append(w)
+    return words
+
+
+def write_ass(events: list[tuple[float, float, str]], path: Path, cfg: dict) -> None:
+    font = cfg.get("font", "Inter Black")
+    size = int(cfg.get("size", 104))
+    x, y = W // 2, int(H * float(cfg.get("y", 0.55)))
+    blur = cfg.get("shadow_blur", 9)
+    off = cfg.get("shadow_offset", 6)
+    # ASS alpha: 00 = opaque, FF = transparent.
+    sh_alpha = cfg.get("shadow_alpha", "50")
+    head = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {W}
+PlayResY: {H}
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Word,{font},{size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,0,0,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    lines = []
+    for start, end, word in events:
+        w = ass_escape(word)
+        # Layer 0: blurred black copy = soft shadow. Layer 1: crisp white word (thin dark edge for bright frames).
+        lines.append(f"Dialogue: 0,{ts(start)},{ts(end)},Word,,0,0,0,,"
+                     f"{{\\pos({x + off},{y + off})\\1c&H000000&\\1a&H{sh_alpha}&\\3c&H000000&\\3a&H{sh_alpha}&\\bord4\\blur{blur}}}{w}")
+        lines.append(f"Dialogue: 1,{ts(start)},{ts(end)},Word,,0,0,0,,"
+                     f"{{\\pos({x},{y})\\bord1.5\\3c&H000000&\\3a&H90&}}{w}")
+    path.write_text(head + "\n".join(lines) + "\n", encoding="utf-8")
+
+
+def ff_filter_path(p: Path) -> str:
+    """Escape a path for use inside an ffmpeg filtergraph option."""
+    return str(p).replace("\\", "/").replace(":", "\\:").replace("'", "\\'").replace(",", "\\,")
+
+
+# ---------------------------------------------------------------- main
+def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
+    edl = json.loads(edl_path.read_text())
+    base = edl_path.parent.resolve()
+    cache = Path(edl.get("cache_dir", DEFAULT_CACHE))
+    cache = cache if cache.is_absolute() else base / cache
+    out = Path(out_override or edl.get("output") or EDIT_DIR.parent / "out" / f"{edl_path.stem}.mp4")
+    out = out if out.is_absolute() else (base / out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+
+    work = Path(tempfile.mkdtemp(prefix="assemble-", dir=out.parent))
+    print(f"episode {edl.get('episode', edl_path.stem)}: {len(edl['shots'])} shots -> {out}")
+
+    segments: list[Path] = []
+    seg_dur: list[float] = []
+    captions: list[tuple[float, float, str]] = []
+    overlays: list[tuple[Path, float, float, dict]] = []  # (png, start, end, cfg)
+    sfx: list[tuple[Path, float, float]] = []             # (file, global time, volume)
+    t = 0.0
+    dialogue_gain = float(edl.get("dialogue_volume", 1.0))
+
+    for i, shot in enumerate(edl["shots"]):
+        sid = shot.get("id", f"S{i + 1:02d}")
+        src = fetch(shot["clip"], base, cache)
+        t_in = float(shot.get("in", 0.0))
+        t_out = float(shot["out"]) if "out" in shot else duration(src)
+        if t_out <= t_in:
+            raise SystemExit(f"{sid}: out ({t_out}) must be after in ({t_in})")
+
+        title = shot.get("title")
+        if isinstance(title, str):
+            title = {"text": title}
+        if title:
+            png = work / f"title_{i:03d}.png"
+            ransom.render(title["text"], png, max_width=int(title.get("max_width", 980)))
+            mode = title.get("mode", "card")
+            if mode == "card":
+                cd = float(title.get("duration", 1.5))
+                seg = work / f"seg_{i:03d}_card.mp4"
+                bg = None if title.get("background", "blur") == "black" else src
+                render_card(png, cd, seg, bg, t_in)
+                d = duration(seg)
+                segments.append(seg)
+                seg_dur.append(d)
+                for s in title.get("sfx", []):
+                    sfx.append((fetch(s["path"], base, cache), t + float(s.get("at", 0)), float(s.get("volume", 0.8))))
+                print(f"  card  {title['text']!r:28} {d:5.2f}s @ {t:6.2f}")
+                t += d
+            elif mode == "overlay":
+                od = float(title.get("duration", min(1.5, t_out - t_in)))
+                overlays.append((png, t, t + od, title))
+            else:
+                raise SystemExit(f"{sid}: title mode must be 'card' or 'overlay'")
+
+        seg = work / f"seg_{i:03d}.mp4"
+        render_shot(src, t_in, t_out, seg, bool(shot.get("mute", False)),
+                    dialogue_gain * float(shot.get("volume", 1.0)))
+        d = duration(seg)
+        segments.append(seg)
+        seg_dur.append(d)
+
+        text = (shot.get("text") or "").strip()
+        words = caption_words(text) if shot.get("captions", True) else []
+        if words:
+            sp = shot.get("speech") or [0.0, d]
+            s0, s1 = max(0.0, float(sp[0])), min(d, float(sp[1]))
+            step = (s1 - s0) / len(words)
+            for k, w in enumerate(words):
+                captions.append((t + s0 + k * step, t + s0 + (k + 1) * step, w))
+        for s in shot.get("sfx", []):
+            sfx.append((fetch(s["path"], base, cache), t + float(s.get("at", 0)), float(s.get("volume", 0.8))))
+        print(f"  shot  {sid:6} {d:5.2f}s @ {t:6.2f}  {len(words):2d} words  {text[:40]!r}")
+        t += d
+
+    total = t
+    for s in edl.get("sfx", []):
+        sfx.append((fetch(s["path"], base, cache), float(s.get("at", 0)), float(s.get("volume", 0.8))))
+
+    # ---- concat with hard cuts (all segments share identical codec params)
+    lst = work / "concat.txt"
+    lst.write_text("".join(f"file '{p.as_posix()}'\n" for p in segments))
+    joined = work / "joined.mp4"
+    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)])
+
+    ass = work / "captions.ass"
+    write_ass(captions, ass, edl.get("captions", {}))
+
+    # ---- final pass: captions, title overlays, watermark, audio mix
+    inputs = ["-i", str(joined)]
+    n = 1
+    fc = []
+    cap_cfg = edl.get("captions", {})
+    fontsdir = cap_cfg.get("fonts_dir")
+    ass_opt = f"ass='{ff_filter_path(ass)}'" + (f":fontsdir='{ff_filter_path(Path(fontsdir))}'" if fontsdir else "")
+    fc.append(f"[0:v]{ass_opt}[v0]")
+    vlast = "v0"
+
+    for k, (png, a, b, cfg) in enumerate(overlays):
+        inputs += ["-loop", "1", "-i", str(png)]
+        y = float(cfg.get("y", 0.25))
+        fc.append(f"[{n}:v]format=rgba[t{k}]")
+        fc.append(f"[{vlast}][t{k}]overlay=(W-w)/2:{int(H * y)}-h/2:format=auto:"
+                  f"enable='between(t,{a:.3f},{b:.3f})'[vt{k}]")
+        vlast = f"vt{k}"
+        n += 1
+
+    wm = edl.get("watermark")
+    if wm:
+        wm_png = fetch(wm["path"], base, cache)
+        inputs += ["-loop", "1", "-i", str(wm_png)]
+        width = int(wm.get("width", 430))
+        mb = int(wm.get("margin_bottom", 110))
+        start = float(wm.get("start", 0))
+        opacity = float(wm.get("opacity", 1.0))
+        op = f",colorchannelmixer=aa={opacity}" if opacity < 1 else ""
+        fc.append(f"[{n}:v]format=rgba,scale={width}:-1:flags=lanczos{op}[wm]")
+        en = f":enable='gte(t,{start:.3f})'" if start > 0 else ""
+        fc.append(f"[{vlast}][wm]overlay=(W-w)/2:H-h-{mb}:format=auto{en}[vw]")
+        vlast = "vw"
+        n += 1
+    fc.append(f"[{vlast}]format=yuv420p[vout]")
+
+    # audio
+    fc.append(f"[0:a]aformat=sample_fmts=fltp:sample_rates={SR}:channel_layouts=stereo[dlg]")
+    mix = []
+    music = edl.get("music")
+    music_list = music if isinstance(music, list) else ([music] if music else [])
+    duck_needed = [m for m in music_list if m.get("duck", True)]
+    if duck_needed:
+        fc.append(f"[dlg]asplit={1 + len(duck_needed)}" + "".join(f"[sc{j}]" for j in range(len(duck_needed))) + "[dlgm]")
+        mix.append("[dlgm]")
+    else:
+        mix.append("[dlg]")
+    di = 0
+    for j, m in enumerate(music_list):
+        mpath = fetch(m["path"], base, cache)
+        inputs += ["-stream_loop", "-1", "-i", str(mpath)]
+        m_start = float(m.get("start", 0))
+        m_end = float(m.get("end", total))
+        vol = float(m.get("volume", 0.18))
+        fade = float(m.get("fade", 1.0))
+        seg_len = max(0.1, m_end - m_start)
+        chain = (f"[{n}:a]aformat=sample_fmts=fltp:sample_rates={SR}:channel_layouts=stereo,"
+                 f"atrim=start={float(m.get('offset', 0)):.3f}:duration={seg_len:.3f},asetpts=PTS-STARTPTS,"
+                 f"volume={vol},afade=t=in:d={min(fade, seg_len / 2):.2f},"
+                 f"afade=t=out:st={max(0, seg_len - fade):.3f}:d={min(fade, seg_len / 2):.2f},"
+                 f"adelay={int(m_start * 1000)}:all=1")
+        if m.get("duck", True):
+            fc.append(chain + f"[mraw{j}]")
+            fc.append(f"[mraw{j}][sc{di}]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[m{j}]")
+            di += 1
+        else:
+            fc.append(chain + f"[m{j}]")
+        mix.append(f"[m{j}]")
+        n += 1
+    for j, (spath, at, vol) in enumerate(sfx):
+        inputs += ["-i", str(spath)]
+        fc.append(f"[{n}:a]aformat=sample_fmts=fltp:sample_rates={SR}:channel_layouts=stereo,"
+                  f"volume={vol},adelay={int(at * 1000)}:all=1[s{j}]")
+        mix.append(f"[s{j}]")
+        n += 1
+    if len(mix) > 1:
+        fc.append("".join(mix) + f"amix=inputs={len(mix)}:duration=first:normalize=0:dropout_transition=0,"
+                  "alimiter=limit=0.95:level=disabled[aout]")
+    else:
+        fc.append(f"{mix[0]}alimiter=limit=0.95:level=disabled[aout]")
+
+    graph = work / "filter.txt"
+    graph.write_text(";\n".join(fc))
+    run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex_script", str(graph),
+         "-map", "[vout]", "-map", "[aout]", "-t", f"{total:.3f}",
+         "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-profile:v", "high", "-level", "4.2",
+         "-pix_fmt", "yuv420p", "-r", str(FPS), "-g", str(FPS * 2),
+         *ENC_A, "-movflags", "+faststart", str(out)])
+
+    if keep:
+        print(f"  work dir kept: {work}")
+    else:
+        shutil.rmtree(work, ignore_errors=True)
+
+    verify(out, total, len(edl["shots"]), len(captions))
+    return out
+
+
+def verify(out: Path, expected: float, n_shots: int, n_words: int) -> None:
+    info = probe(out)
+    v = next(s for s in info["streams"] if s["codec_type"] == "video")
+    a = next((s for s in info["streams"] if s["codec_type"] == "audio"), None)
+    dur = float(info["format"]["duration"])
+    problems = []
+    if (v["width"], v["height"]) != (W, H):
+        problems.append(f"size {v['width']}x{v['height']}")
+    if v["codec_name"] != "h264" or v.get("pix_fmt") != "yuv420p":
+        problems.append(f"video {v['codec_name']}/{v.get('pix_fmt')}")
+    if v["r_frame_rate"] not in (f"{FPS}/1",):
+        problems.append(f"fps {v['r_frame_rate']}")
+    if not a or a["codec_name"] != "aac":
+        problems.append("audio not AAC")
+    if abs(dur - expected) > 0.15:
+        problems.append(f"duration {dur:.2f}s vs expected {expected:.2f}s")
+    print(f"done: {out}  {dur:.2f}s  {v['width']}x{v['height']} {v['r_frame_rate']} "
+          f"{v['codec_name']}+{a['codec_name'] if a else '-'}  shots={n_shots} caption-words={n_words}  "
+          f"avg shot {dur / max(1, n_shots):.2f}s")
+    if problems:
+        raise SystemExit("VERIFY FAILED: " + "; ".join(problems))
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("edit_list", type=Path, help="episode JSON edit list, e.g. production/edit/ep01.json")
+    ap.add_argument("-o", "--output", help="override the output path")
+    ap.add_argument("--keep", action="store_true", help="keep the intermediate work dir (segments, captions.ass, filter graph)")
+    args = ap.parse_args()
+    for tool in ("ffmpeg", "ffprobe"):
+        if not shutil.which(tool):
+            raise SystemExit(f"{tool} not found on PATH")
+    assemble(args.edit_list.resolve(), args.output, args.keep)
+
+
+if __name__ == "__main__":
+    main()

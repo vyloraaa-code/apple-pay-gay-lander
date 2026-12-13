@@ -1,2 +1,70 @@
 # Edit
-The Editor keeps its edit decision lists and ffmpeg scripts here. Rendered videos go in ../out/ and are never committed.
+
+The Editor keeps its edit decision lists and ffmpeg scripts here. Rendered videos go in `../out/` (gitignored) and are **never committed**.
+
+## Files
+| File | What it does |
+|---|---|
+| `assemble.py` | Builds an episode from a JSON edit list: download → trim → normalize to 1080x1920 at 30 fps → hard-cut concat → one-word captions → ransom title cards → watermark → music/SFX mix → H.264/AAC mp4. |
+| `ransom.py` | Renders ransom-note title PNGs ("3 DAYS EARLIER") with a transparent background. Run it alone to preview: `python3 ransom.py "3 DAYS EARLIER" /tmp/t.png`. |
+| `make_test_assets.py` | Makes free dummy inputs (4 colour-bar clips, a music bed, a whoosh) in `../out/test-assets/` and the placeholder watermark. |
+| `ep00-test.json` | End-to-end test edit list built on the dummy clips. |
+| `assets/watermark-placeholder.png` | **Placeholder only.** Replace with the official Cantina watermark PNG before any real export. |
+| `epNN.json` | One edit list per real episode. |
+
+## Requirements
+`ffmpeg` + `ffprobe` (with libass and libx264), Python 3.10+, Pillow (`pip install pillow`), `curl` for clip URLs.
+Caption font: **Inter Black** (installed system-wide here; elsewhere install Inter or set `captions.font` / `captions.fonts_dir`).
+
+## Run it
+From the repo root:
+```bash
+# one-time test, costs nothing
+python3 production/edit/make_test_assets.py
+python3 production/edit/assemble.py production/edit/ep00-test.json        # -> production/out/ep00-test.mp4
+
+# a real episode
+python3 production/edit/assemble.py production/edit/ep01.json             # -> production/out/ep01.mp4
+python3 production/edit/assemble.py production/edit/ep01.json --keep      # keep segments, captions.ass, filter graph for debugging
+```
+At the end the script verifies the export (1080x1920, 30 fps, H.264 yuv420p, AAC, expected duration) and fails loudly if anything is off.
+Downloaded clips are cached in `production/out/cache/`, so re-running after an edit only re-encodes.
+
+## Edit list format (`epNN.json`)
+Relative paths resolve against the JSON file's folder. Times are seconds.
+```jsonc
+{
+  "episode": "ep01",
+  "output": "../out/ep01.mp4",                 // optional; default ../out/<json name>.mp4
+  "dialogue_volume": 1.0,                       // gain on all clip audio
+  "captions": { "font": "Inter Black", "size": 104, "y": 0.55,   // y = fraction of frame height
+                "shadow_blur": 9, "shadow_offset": 6, "shadow_alpha": "50" },
+  "watermark": { "path": "assets/cantina-watermark.png",          // PNG with alpha; URL also OK
+                 "width": 430, "margin_bottom": 110, "start": 0, "opacity": 1.0 },
+  "music": { "path": "music/bed.m4a", "volume": 0.18, "duck": true, "fade": 1.0,
+             "start": 0, "end": 95, "offset": 0 },   // or a list of cues for swells/drones
+  "sfx": [ { "path": "sfx/alarm.wav", "at": 0.0, "volume": 0.6 } ],  // global timeline
+  "shots": [
+    {
+      "id": "S01",
+      "clip": "https://.../veo_clip.mp4",      // URL or local path
+      "in": 0.4, "out": 2.3,                    // trim to the spoken line (out defaults to clip end)
+      "text": "Help! The keys are chasing me!", // captioned one word at a time
+      "speech": [0.1, 1.8],                     // optional: when the line is spoken, relative to the trimmed shot
+      "volume": 1.0, "mute": false, "captions": true,
+      "title": { "text": "3 DAYS EARLIER", "mode": "card", "duration": 1.5, "background": "blur" },
+      "sfx": [ { "path": "sfx/jingle.wav", "at": 0.2, "volume": 0.5 } ]   // relative to shot start
+    }
+  ]
+}
+```
+- **Captions:** words are spread evenly across `speech` (default: the whole shot). Punctuation at word ends is stripped except `?` and `!`.
+- **Title `mode: "card"`** inserts a standalone segment *before* the shot (ransom title over a blurred, darkened frame of that shot, or `"background": "black"`). **`mode: "overlay"`** draws it on top of the first `duration` seconds of the shot at height `y` (default 0.25). `"title": "TEXT"` is shorthand for a 1.5 s card.
+- **Watermark** sits centre-bottom from `start` (default 0 s) to the last frame. Alpha is preserved, so there are no black corners. Rule 5 needs it visible by 5 s; keep `start` at 0.
+- **Music** loops if shorter than its cue, fades in and out, and by default ducks under dialogue (sidechain compression). Set `"duck": false` for stingers. Use a list of cues for orchestral swells or a suspense drone.
+- Audio is mixed without normalization and then peak-limited at -0.4 dBFS.
+
+## Before a real export
+1. Drop the official Cantina watermark PNG into `assets/` and point `watermark.path` at it.
+2. Add the music bed and SFX files, then set their volumes (a bed at about 0.15–0.2 sits under dialogue).
+3. Fill `epNN.json` from the approved script's shot list and the clip IDs/URLs in `../ASSETS.md`.
