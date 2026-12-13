@@ -1127,7 +1127,7 @@
       "_job": "2afcb2b0-c506-4123-b955-81955a279c7c",
       "in": 0.0,
       "out": 1.8,
-      "_trim": "Retake 2afcb2b0 (supersedes 60e3be51): Whisper base+small both hear 'Enjoy Jupiter, bro.' 0.00-1.40 (p>=0.87). Trim 0-1.8 while Bex's wave still reads; QC to confirm.",
+      "_trim": "Retake 2afcb2b0 (supersedes 60e3be51): Whisper base+small both hear 'Enjoy Jupiter, bro.' 0.00-1.40 (p>=0.87). Trim 0-1.8 while Bex's wave still reads; QC to confirm. QC PASS + confirmed 0-1.8.",
       "volume": 1.0,
       "words": [
         [
@@ -1241,7 +1241,12 @@
           1.64,
           "recording!"
         ]
-      ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s26_7c951112_piegengoo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
     },
     {
       "id": "S27a",
