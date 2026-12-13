@@ -60,3 +60,16 @@ EP01 SCRIPT stays **PASS**.
 
 ## Waiver recorded (2026-12-13): the meme chant audio
 **User decision (bible §3):** the Keys use the original meme chant audio (media 81dab365). The copyright risk was explained and accepted. This supersedes QC's earlier condition that the chant SFX had to be our own audio. QC won't fail clips or the final cut for it, but it stays noted as an accepted risk in the final pre-post report.
+
+## Re-check: pacing pass 02269a2 (30 shots), 2026-12-13
+| Check | Result | Note |
+|---|---|---|
+| Line length | ✅ | Every line is ≤ 6 words, except 06 (7, an off-screen kid) and 10 (7, the exact bible §4b-B line). |
+| Fast line start | ✅ | The cue "Right away, within the first half second, the line starts" is in 23 Veo prompts, covering every dialogue shot. Non-dialogue shots don't need it. |
+| Changed lines 06, 08, 14, 16, 18, 20, 21 | ✅ | The meaning holds. 06's new bully line "You can't even ride a bike!" is mild teasing, not abuse ✅. Bex: 08, 12, 16, 18, 19, 21 and 24 all end with "bro" ✅. Piegengoo's "Cuh" ✅. 21 lost "They made me an offer", but 18–19 (the Earth deal) still carry the motive ✅. |
+| 27a/27b split | ✅ | "If anyone finds this black box" / "It was Bex." The reveal gets its own beat, which is stronger. Both are Oalgo-only voice ✅. 27b is an extreme close-up, so no patch is needed ✅. |
+| Ads | ✅ | 10–11 are at 10/30 = 33%. Ending ad 29 unchanged ✅. |
+| Format | ✅ | 30 shots: 04 is made in the edit and the other 29 have a still and a Veo prompt each. All 29 Veo prompts end with "no subtitles, no text, no music" ✅. |
+| Budget | ✅ | Estimate: 29 stills × 1.25 (gpt_image_2) ≈ 36, clips ≈ 23 Veo × 16 + 6 Wan × 7.5 ≈ 413, so about 449. With ~100 retakes and ~20 voice that's about 569, which is ≤ 650 ✅. |
+
+**EP01 SCRIPT stays PASS.**
