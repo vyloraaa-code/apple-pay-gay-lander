@@ -52,3 +52,34 @@ Budget: 7.87 credits spent on the sheets so far, against a cap of 15 (all 6 call
 4. **The Keys:** a new reference that matches **44a9a865**: a shiny gold flat modern house key, a round head with a hole, a short notched blade, and **Oalgo's face** in the head. For the swarm, several of them with screaming, hungry expressions in a dark red-lit background. About 1.5 credits.
    - The script's **Lil Key** then becomes a smaller gold key with a cute, wide-eyed Oalgo face. It needs its own reference too (see `qc/ep01-script.md` fix E).
 5. When the new IDs are pushed, QC re-checks only Oalgo, the Keys, Piegengoo and the cross-cast patch. Expected total: 7.87 + about 1.75 (Oalgo sheet) + 0.12 (face) + 1.5 (Piegengoo) + 1.5 (Keys) ≈ 12.7, which is ≤ 15 ✅. The Lil Key reference (about 1.5) would take it to about 14.2, which is still ≤ 15.
+
+---
+
+# RE-CHECK on 2026-12-13: the user's cast redesign (bible §3 at 1d972fa)
+QC downloaded the sheets at full resolution and compared them with the references: Oalgo photo ea7ff3c7, @pigeongoo b912c5d5, banana bot 291db26a, and Keyalgo 44a9a865.
+
+| Character | Job ID | Result | Findings |
+|---|---|---|---|
+| **Oalgo v2** | 4963a161 | ✅ **PASS** | The face is a strong match to the user's photo ea7ff3c7: an egg-shaped bald dome, inflated puffy cheeks, a heavy pouted lower lip, small eyes and light-tan skin. There's only one face on the sheet (the left panel is cropped at the neck) ✅. The suit is right: a glossy blue ring ✅, the flag on his left arm in the front, back and portrait views ✅, the grey box with red and white buttons ✅, grey ribbed joints ✅, and white gloves and boots ✅. "JUPITER ONE" reads correctly ✅. **This patch (an orange disc with a navy center and a rocket) is now the master patch.** |
+| **Keys v2** | 70a1ba6b | ✅ **PASS** | Shiny gold modern keys with a round head and a hole, notched blades, and a **screaming face that matches the new Oalgo** (puffy cheeks, big lips). This is exactly the Keyalgo look of 44a9a865. Note: the background is a red corridor. That's fine as a swarm reference, but stills should still attach it only for the keys. |
+| **Sanana Bex** | a3f85761 | ✅ **PASS (look)** / ⚠️ see the originality note | A strong match to the user's banana bot 291db26a: the peeled-banana head with a human face grown in, a sly half-smile, and the peel flaps draped over the shoulders. The suit is right: blue ring, flag on the left arm, box with two buttons, and a patch in the master style (orange with a rocket) ✅. Minor: the patch text on the left panel is garbled. Fix it in the stills by attaching the Oalgo sheet for the patch, so no retake is needed. |
+| **Piegengoo v3** | 67b414c0 | ❌ **FAIL** | The athletic build is good ✅. But the **head is still a realistic rock pigeon**: side-set **orange-red** eyes, a real hooked beak, a white cere and **glossy pink** lips. Bible §3 now says forward-facing deadpan **brown human eyes with heavy lids, a stubby nose-like beak with nostrils, and full nude peach-beige lips (match b912c5d5)**. The ledger says v3 was "text only", so the reference was never attached. The patch is also wrong: it shows a **ringed planet**, which breaks the locked master patch ("no rings"). |
+
+## Originality note on "Sanana Bex" (QC must flag this; the user decides)
+The competitor's reference reel (`research/competitor-breakdown-piegengoo-part1.md`) has a **villain called "Bex", a banana man**, and bible §1 bans copying their characters. If the banana is an **official Cantina bot** that any creator can use (like @oalgoo, @pigeongoo and @keyalgo), using its look is fine. In that case:
+- **Confirm that the bot's real name** on Cantina is "Sanana Bex". If "Bex" only comes from the competitor's video, rename him, for example to "Sanana".
+- **Keep his plot role different from theirs:** no jealousy over the captain's seat, no "homie", no turning a key to open a hatch, and no classroom bully backstory. He uses "bro", which is good, and the v3 outline's "a deal with the Keys" motive is fine.
+
+If the banana is **not** a Cantina bot, it's a competitor character, and the episode is at risk of rejection for stolen content. Bring back Dill (already made, 8e75e0a6) instead.
+
+## Budget
+- The ledger sum for the sheet stage is **15.87** (the first round 7.87 + the redo 8.00), not 17.87 as reported. If there were 2.0 credits of calls that aren't logged, please add the rows. Otherwise the figure is 15.87.
+- Either way, it's over the 15 cap. **The Showrunner accepted that in writing** (the user directed the redesign) ✅.
+- The Piegengoo fix below adds about 1.5, for about 17.4 by the ledger.
+
+## VERDICT: Oalgo ✅ PASS · Keys ✅ PASS · Sanana Bex ✅ PASS on the look (pending the name and Cantina-bot confirmation) · Piegengoo ❌ FAIL
+**Piegengoo fix (one retake, `seedream_5_5`, about 1.5 credits):**
+- **Attach b912c5d5 as an image reference** ("the head matches the attached reference exactly").
+- Remove "rock pigeon", "orange-red eyes", "cere" and "pink" from prompt 4, and describe: a big smooth blue-grey pigeon head; forward-facing brown human eyes with heavy, half-lowered lids and a deadpan stare; a short, stubby, nose-like beak with nostrils; full nude peach-beige lips; a teal iridescent neck. Keep the athletic build.
+- **Patch:** exactly one, in the master design (an orange disc with a navy center and a rocket, JUPITER ONE, **no rings**). Better still, also attach Oalgo sheet 4963a161 for the suit.
+- If this retake also misses, flag it to the Showrunner. Don't loop (bible §6). An alternative is to make his still-time head from the reference directly with `gpt_image_2_6`.
