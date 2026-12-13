@@ -44,3 +44,16 @@ QC treats these as waivers. It does **not** re-fail the items they cover, but th
 - 3. The waiver is recorded in bible §3, in Bex's row ✅
 
 **All conditions are closed. EP01 SCRIPT: PASS (final).** Stills may start once the Kid Oalgo reference and the Piegengoo head retake have passed QC.
+
+## Re-check of 5017e0c (Keys voiceless; shots 18 and 28 changed), 2026-12-13
+| Shot | Result | Note |
+|---|---|---|
+| 18 | ✅ | The key is silent, with an Earth hologram as the offer, and Bex says it aloud: "Let you in and Earth is mine bro?" It ends with "bro" ✅. The offer now reads visually and in words, and 19 "Deal bro." follows cleanly. Bex is the only voice in the clip ✅. |
+| 28 | ✅ | A silent lunging scream, then the edit cuts hard to static with "RECORDING ENDS". The cliffhanger still lands. |
+| 03, 17, 22 | ✅ | No generated voices. The chant is SFX added in the edit. |
+
+**Two conditions on the chant SFX and the bible (they don't block stills):**
+1. **The "keys chant meme" SFX must be our own audio.** Generate it (`generate_audio` or a voice-cloned chant), or record it. **Don't rip it from an existing meme video or someone else's post**: that's copyrighted or stolen audio (rule 9 and the stolen-content ban). The Editor should log where it came from in `edit/AUDIO-PLAN.md`.
+2. **Bible §3** still says the Keys "whisper 'turn me…'" and are "cloned from the @keyalgo Cantina voice". The Showrunner should update it to match the episode decision (no Keys voice in EP01, the chant as SFX), or mark it as per-episode, so later stages don't add whispers back.
+
+EP01 SCRIPT stays **PASS**.
