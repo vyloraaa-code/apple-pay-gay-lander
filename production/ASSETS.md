@@ -14,6 +14,7 @@
 | Commander Dill | #5 pickle sheet | seedream_5_5 | 8e75e0a6-84b5-4c40-9a3b-fd33e860a74d | SUPERSEDED: user replaced the pickle with the banana character |
 | Banana character | ref: user-supplied banana bot image (upload) | — | 291db26a-63a7-428a-a213-865ceea359cd | REFERENCE |
 | Banana character | **#5 sheet** (ref 291db26a) | seedream_5_5 | a3f85761-8d5e-42a1-8e84-a4e4833cde9a | PENDING user/QC sign-off (Image Gen review: pass) |
+| Kid Oalgo | #7 flashback ref (refs 4963a161 + ea7ff3c7) | gpt_image_2_6 | 6a2e0439-de3c-471f-90ee-3386fdc69d20 | PENDING user/QC sign-off (Image Gen review: pass) |
 | The Keys | #6 v1 antique keys | seedream_5_5 | 4683348d-33fa-44e8-bfb1-1e9fd175d268 | REJECTED (off-model) |
 | The Keys | **#6 v2, gold Oalgo-face keys** (Keyalgo frame 44a9a865 + Oalgo ref) | gpt_image_2_6 | 70a1ba6b-c990-4421-b148-010ef55d99c4 | PENDING user/QC sign-off (Image Gen review: pass) |
 
@@ -29,3 +30,9 @@
 | Item | ID | Notes |
 |---|---|---|
 | Oalgo voice (existing, NOT yet confirmed as Cantina-sourced) | `73867e00-f8d4-42b8-a998-a9d8e06b1298` (element) | "Oalgo clean" in workspace; user to confirm source. Plan: `voice/voice-plan.md` |
+
+## Brand assets (Image Generator)
+| Item | Source file | Higgsfield media ID |
+|---|---|---|
+| "Made with Cantina" banner | brand/made-with-cantina-banner.png | e7472e3a-cc95-4ebb-8c66-807434a36d22 |
+| Cantina app screen | brand/cantina-app-screen.png | 15c53782-f164-40da-b8ea-d8a65d8380e9 |
