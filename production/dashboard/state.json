@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T11:13:49Z",
+ "fetched_at": "2026-12-13T11:42:08Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
@@ -7,7 +7,7 @@
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
    "bucket": "blocked",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Asks: third try at shot 01 with a calmer prompt (16 cr) if both jobs are still stuck at ~11:17?",
+   "note": "Asked about a third shot 01 try; the resubmit has now finished",
    "needs": null
   },
   "Script Writer": {
@@ -28,7 +28,7 @@
    "id": "session_01VJvi8Jm5dd4VKAVgzCdLPb",
    "bucket": "waiting",
    "created_at": "2026-12-13T08:17:47Z",
-   "note": "Shot 01 resubmit rendering ~9 min; first try also stalled",
+   "note": "Shot 01 resubmit finished (took ~37 min); needs QC",
    "needs": null
   },
   "Voice & Lip Sync": {
@@ -94,7 +94,8 @@
   "6d8b98c1-4643-47ed-a23f-a5c26fbcf137": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_103501_6d8b98c1-4643-47ed-a23f-a5c26fbcf137.png",
   "d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_104335_d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e.mp4",
   "15558a86-779b-4c65-a36b-71f3cde65d11": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_105440_15558a86-779b-4c65-a36b-71f3cde65d11.png",
-  "1c072b87-8f69-49df-847f-f0b93891bcbb": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_105701_1c072b87-8f69-49df-847f-f0b93891bcbb.mp4"
+  "1c072b87-8f69-49df-847f-f0b93891bcbb": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_105701_1c072b87-8f69-49df-847f-f0b93891bcbb.mp4",
+  "845e9b67-3249-481e-9437-da0a29271ac7": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_110446_845e9b67-3249-481e-9437-da0a29271ac7.mp4"
  },
  "stage_overrides": {
   "Images": {
@@ -109,8 +110,8 @@
  },
  "needs": [
   {
-   "title": "Shot 01: third try if still stuck?",
-   "body": "Both Veo jobs for shot 01 are still rendering. If neither finishes by about 11:17, should Video Creator make a third try with a calmer prompt for 16 credits?",
+   "title": "Shot 01 finished: third try probably not needed",
+   "body": "The shot 01 resubmit came back at about 11:41 and plays in the Live studio. Tell the Showrunner whether to keep it or still make the calmer third try (16 credits).",
    "where": "Answer in the Showrunner session"
   },
   {
@@ -146,16 +147,17 @@
   "594a7e0f-3bfd-4801-b162-c2dbe78994e4": "/_blob/6884b20e4f06bb8d9147b21582b94668",
   "67af44d9-6078-41f8-a81b-c02fa0540022": "/_blob/163fa2fab2875ed13b6b1cd8bee319bb",
   "d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e": "/_blob/0a95554e352971cf11e95d8647aa9d02",
-  "1c072b87-8f69-49df-847f-f0b93891bcbb": "/_blob/25d0345e5e178c944ed137c1be4454d7"
+  "1c072b87-8f69-49df-847f-f0b93891bcbb": "/_blob/25d0345e5e178c944ed137c1be4454d7",
+  "845e9b67-3249-481e-9437-da0a29271ac7": "/_blob/b4ee1acb2e414cf30f196b6b472fa9f3"
  },
  "generations": [
   {
    "id": "845e9b67-3249-481e-9437-da0a29271ac7",
    "type": "video",
-   "status": "in_progress",
+   "status": "completed",
    "model": "veo3_1",
-   "prompt": "Shot 01 resubmit: Oalgo sprints at the camera screaming \"Help! The keys are chasing me!\" as brass keys swarm behind him.",
-   "url": "",
+   "prompt": "Shot 01 (resubmit): Oalgo sprints at the camera screaming \"Help! The keys are chasing me!\" as brass keys swarm behind him under red alarm lights.",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_110446_845e9b67-3249-481e-9437-da0a29271ac7.mp4",
    "created": 1797159886.385089
   },
   {
