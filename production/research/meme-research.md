@@ -53,7 +53,8 @@ Limits: the web-fetch agent couldn't reach Know Your Meme, Fandom, Yahoo or cont
 10. **Dare:** "Do not ask what happened on Jupiter in 2011." Then show it.
 
 ## 5. Recurring lines and memes to reference (safe versions)
-- "Help! The keys are chasing me!" Use variants so it's ours: "Help! They're still hungry!"
+- **"Help! The keys are chasing me!"** Use it verbatim as the cold open. It's the meme's signature line, and the user approved it.
+- The **"Keys! Keys! Keys!"** swarm chant, as SFX or the swarm's war cry.
 - "Turn me..." is what the keys whisper (bible), plus jingling and screaming.
 - "Keis / kies": a misspelling gag that works in on-screen captions or comment bait (e.g. Piegengoo: "cuh, the keis!").
 - "We don't talk about 2011." / "I was there in 2011." (comment roleplay to encourage)
@@ -64,11 +65,9 @@ Limits: the web-fetch agent couldn't reach Know Your Meme, Fandom, Yahoo or cont
 - Our own catchphrases: Piegengoo's "cuh", Dill's "bro", and Oalgo crying and being always hungry.
 
 ## 6. Things to avoid
-- **The self-harm angle, entirely.** Our Keys are just hungry space creatures.
-  - No "keys keys keys" chant used as a taunt.
-  - No word that sounds like the acronym.
-  - No dialogue telling anyone to "turn" or "go" in a dark sense.
-  - **I recommend dropping `#keyskeyskeys` from the template hashtags** and using `#thekeys` instead.
+- **The self-harm angle, entirely** (user decision, 2026-12-13): the meme is famous for **the keys chasing Oalgo**, and that is all we use.
+  - The swarm, "Help! The keys are chasing me!", and the **"Keys! Keys! Keys!" swarm chant as a sound effect** are all **allowed**. So is `#keyskeyskeys`.
+  - Never write a line where anyone tells someone else to "go" or do something to themselves, and never explain what the acronym means.
 - **Real streamers** (IShowSpeed, CaseOh, KreekCraft, Joe Bartolozzi, Jynxzi): no names, likenesses or voices. That's a campaign rule 9 and likeness risk.
 - **Meximutt / "Mateo O. Algo" stereotype design**, Mexican accents and stereotypes. Our Oalgo is the original design in the bible.
 - Guns and shooting tapes (part of the original lore): leave them out. Keep it slapstick.
@@ -77,7 +76,10 @@ Limits: the web-fetch agent couldn't reach Know Your Meme, Fandom, Yahoo or cont
 - Gore or real horror. Keep it creepy-cute and funny.
 
 ## 7. Five episode ideas, ranked
-1. **The Snack Incident (EP01, written):** starving Oalgo opens a jingling crate labeled DO NOT FEED for chips and shares one with a tiny cute key, and hundreds wake up hungry.
+0. **The King of the Keys manhunt (EP01, written in round 2):** Houston broadcasts that the Keys are hunting one astronaut, identifying mark: a shiny head. Oalgo hides in a homemade key costume.
+   - *Twist:* Dill turns the floodlights on him. *Second twist:* the Keys kneel, because he's their King.
+   - This uses the structure of the competitor's 313K-like reel. See `competitor-pigeon-dramas.md`.
+1. **The Snack Incident (now `scripts/ep02-draft-snack-incident.md`, to update after QC):** starving Oalgo opens a jingling crate labeled DO NOT FEED for chips and shares one with a tiny cute key, and hundreds wake up hungry.
    - *Twist:* Dill planted the crate and watched on camera so Houston would blame Oalgo... but nosy Piegengoo filmed Dill. The fed baby key switches sides.
    - It combines the traitor debate, the swarm, the hungry hero and a heart beat.
 2. **The King of the Keys:** a crowned key leads the swarm and demands "the snack man".

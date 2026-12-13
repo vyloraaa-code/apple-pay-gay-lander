@@ -13,3 +13,6 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Script Writer | research | YT Short analysis rfM8MGDx4EI (glance), FAILED: download error, not charged | video_analysis | 0 | c17527a2-8809-448a-8219-0c6373af6756 |
 | 2026-12-13 | Script Writer | research | YT Short analysis 9u0dEm16Y1Q (glance) | video_analysis | 0.05 | c2c9e0da-3ae1-4a2c-bdfd-b70004a190e5 |
 | 2026-12-13 | Script Writer | research | YT Short analysis YSdvdBnNoTo (glance) | video_analysis | 0.14 | 3c73a02c-d3e0-4744-b897-773d0db0aea3 |
+| 2026-12-13 | Script Writer | research r2 | competitor reel DfK_3SmJUjd "Last Man in the World" (glance) | video_analysis | 0.27 | 314a0f06-4947-4679-a1d9-6ae45a671546 |
+| 2026-12-13 | Script Writer | research r2 | competitor reel DfYIT2ChajC "The Weak Dragon" (glance) | video_analysis | 0.26 | 4f9f0125-51e2-408b-b878-a34e1c21494e |
+| 2026-12-13 | Script Writer | research r2 | competitor reel DgVyMadBjow "Forehead fortune" (glance) | video_analysis | 0.32 | b35e38ce-ca61-4b6e-a820-cbc840e7ed3f |
