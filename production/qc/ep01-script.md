@@ -37,3 +37,8 @@ QC treats these as waivers. It does **not** re-fail the items they cover, but th
 2. **Shot 21:** Bex: "Nothing personal bro. They made me an offer bro." Or shorter: "They made me an offer bro."
 3. **The Showrunner records the user's originality waiver** in the bible or in the script's "User decisions" (it currently lists "Keep Bex" but not "copy risk accepted"). Then the decision is on record if the campaign questions the post.
 4. *(Image Generator)* Before stills 05 and 07, make the Kid Oalgo reference (approved, about 1.5 credits). Before any Piegengoo stills, the Piegengoo head retake from `qc/char-sheets.md` is still open.
+
+## Condition status (updated 2026-12-13)
+- 1. Kid Oalgo's voice: option (b), adult-Oalgo voice-over with Kid Oalgo silent in Veo, was chosen by the Showrunner. ⏳ The Writer hasn't updated shots 05 and 07 yet. QC re-checks them when pushed.
+- 2. Shot 21 "…offer bro." ✅
+- 3. The waiver is recorded in bible §3, in Bex's row ✅
