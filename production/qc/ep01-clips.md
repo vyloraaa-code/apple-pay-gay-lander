@@ -16,6 +16,13 @@ QC downloads each clip and checks: the frames at 4–8 fps, face and mouth crops
 | **Resolution** | ⚠️ for the Editor | Veo basic outputs 720×1280. The final has to be 1080×1920 (bible §7), so it needs an upscale. QC will check sharpness at the final gate. |
 | Ledger | ✅ | Logged: 16 credits. Pilot total: 2 stills + 16 = 18 of 40. |
 
-**VERDICT: PASS (conditional).** It's usable as is with a trim of 0.0–2.6/2.9 s. The conditions:
+**VERDICT: PASS (conditional) → see the transcription update below: PASS (final).** It's usable as is with a trim of 0.0–2.6/2.9 s. The conditions:
 1. Someone **listens once** and confirms the words "Help! The keys are chasing me!" and that there's a single voice. Or allow huggingface.co so QC can transcribe it.
 2. ~~The clip is logged in LEDGER.md~~ ✅ done.
+
+### Clip 01: transcription verified (2026-12-13, openai-whisper small.en, run locally for free)
+`[0.00–2.32] "Help! The keys are chasing me!"`, no_speech 0.08. The words are timed: Help! 0.00–0.34 · The 0.90 · keys 1.06 · are 1.32 · chasing 1.54 · me! 1.90–2.32. Word confidence is 0.95–1.00, except "Help!" at 0.75 (it's shouted). **The exact script line is confirmed ✅.** Only one transcript stream, so a single voice ✅.
+**Trim:** the line ends at about 2.3 s (energy tails to about 2.9 s). The Showrunner accepted **0.0–2.9 s**. 0.0–2.6 s would also keep the whole line with fewer sparse frames, so that's the Editor's call.
+**Clip 01: PASS (final).** Both conditions are closed.
+
+**Method from now on:** every clip is transcribed with whisper small.en (script: QC scratch `asr2.py`), and the words are compared exactly with the script line.
