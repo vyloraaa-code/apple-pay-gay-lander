@@ -69,6 +69,7 @@
 ## Video clips (Video Creator)
 | Ep | Shot | Job ID | Length | Status |
 |---|---|---|---|---|
+| 01 | 24 (retake) | 2afcb2b0-c506-4123-b955-81955a279c7c | 4 s | veo3_1, start_image 52345d9b, prompt: line first, thrusters only after ~2 s. Video Creator check: Bex waves in the pod window, the pod drifts away over Jupiter (thrusters glow from frame 0, as in the still). Audio is loudest at 0–1.5 s and fades after (no late roar). Intelligibility of the line: QC to check by ear. PENDING QC |
 | 01 | 26 | 7c951112-0893-4439-a4a3-d86cea346d44 | 4 s | veo3_1 720x1280, start_image 9f0fedb3. Video Creator frame check: Piegengoo runs down the corridor shouting, phone in hand, rocket patch on model; the recorder isn't clearly in frame. QC PASS, trim ≤2.0. PENDING user review |
 | 01 | 11 | 4714920f-dc55-4ff0-803d-f782616d0bec | 4 s | veo3_1 720x1280, start_image a510e458. Video Creator frame check: AD b: Piegengoo grins with the Cantina app phone steady beside his face. NOTE: the phone vanishes at ~3.5 s; trim ≤3.3 s. QC PASS, trim ≤2.0. PENDING user review |
 | 01 | 14 | c97c4725-2300-494a-81ed-59d5e02f9ede | 4 s | veo3_1 720x1280, start_image 547487be. Video Creator frame check: Oalgo hugs the old helmet in front of the Jupiter window, crying (tears subtle at this size). NOTE: the helmet slips at ~3.5 s; trim ≤3.3 s. QC PASS, trim ≤3.4. PENDING user review |
