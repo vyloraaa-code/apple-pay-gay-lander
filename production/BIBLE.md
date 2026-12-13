@@ -27,7 +27,7 @@ Make short AI drama videos for the AffiliateNetwork **Cantina (Jupiter Incident 
 |---|---|---|
 | **Oalgo** | Hero. Must match the **official Cantina Oalgo**: the user's photo ref ea7ff3c7, sheet 4963a161. Heavyset bald astronaut captain, big expressive face, soft-hearted, always hungry, cries easily, brave when it counts. | **His Cantina voice is required.** |
 | **Piegengoo** | Matches Cantina's **@pigeongoo** bot, whose voice we clone. **Athletic build** (sheet 67b414c0). Loyal, nervous best friend: big smooth blue-grey pigeon head, forward-facing deadpan brown human eyes with heavy lids, stubby nose-like beak, full nude peach-beige human lips, teal iridescent neck (match ref b912c5d5). Nosy, films everything on his phone. | Starts lines with "cuh". |
-| **Sanana Bex** | Replaces Commander Dill (the user's choice). Smug co-pilot with a peeled-banana head, in the JUPITER ONE suit. Fake-friendly, secretly scheming. Look: ref 291db26a, sheet a3f85761. | Ends lines with "bro". |
+| **Sanana Bex** | Replaces Commander Dill. The user reviewed the copy risk and chose to keep the name and story. Smug co-pilot with a peeled-banana head, in the JUPITER ONE suit. Fake-friendly, secretly scheming. Look: ref 291db26a, sheet a3f85761. | Ends lines with "bro". |
 | **The Keys** | The official Cantina **"Keyalgo"** look: shiny **gold** modern keys whose round head **is Oalgo's face**. They swarm, scream, whisper "turn me…" and "hungry…". **Lil Key** is a tiny, cute baby-faced version. | Cloned from the @keyalgo Cantina voice. |
 
 > **Houston was removed by the user.** No radio voice. Rules, warnings and teases come from the cast or on-screen text.
