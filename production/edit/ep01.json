@@ -1,0 +1,1460 @@
+{
+  "episode": "ep01",
+  "output": "out/ep01.mp4",
+  "captions": {
+    "font": "Inter Black",
+    "size": 104,
+    "y": 0.55
+  },
+  "watermark": {
+    "path": "assets/made-with-cantina-banner.png",
+    "width": 432,
+    "y": 0.75,
+    "start": 0
+  },
+  "grade": {
+    "strength": 1.0,
+    "grain": 5,
+    "vignette": true
+  },
+  "pacing": {
+    "avg": 1.8,
+    "max": 5.2,
+    "line_start": 0.5
+  },
+  "music": [
+    {
+      "path": "music/chase.mp3",
+      "from": "S01",
+      "to": "S03",
+      "volume": 0.16,
+      "fade": 0.3
+    },
+    {
+      "path": "music/flashback.mp3",
+      "from": "S05",
+      "to": "S13",
+      "volume": 0.14,
+      "fade": 0.8
+    },
+    {
+      "path": "music/swell.mp3",
+      "from": "S14",
+      "to": "S15",
+      "volume": 0.2,
+      "fade": 0.8,
+      "offset": 8.0
+    },
+    {
+      "path": "music/drone.mp3",
+      "from": "S16",
+      "to": "S21",
+      "volume": 0.18,
+      "fade": 0.6
+    },
+    {
+      "path": "music/sting.mp3",
+      "from": "S22",
+      "to": "S23",
+      "volume": 0.45,
+      "duck": false,
+      "fade": 0.4
+    },
+    {
+      "path": "music/chase.mp3",
+      "from": "S23",
+      "to": "S27b",
+      "volume": 0.15,
+      "fade": 0.4,
+      "offset": 6.0
+    },
+    {
+      "path": "music/flashback.mp3",
+      "from": "S29",
+      "to": "S29",
+      "volume": 0.12,
+      "fade": 0.5,
+      "offset": 18.0
+    }
+  ],
+  "sfx": [
+    {
+      "path": "sfx/alarm.wav",
+      "shot": "S01",
+      "at": 0.0,
+      "volume": 0.2
+    },
+    {
+      "path": "sfx/alarm.wav",
+      "shot": "S02",
+      "at": 0.0,
+      "volume": 0.18
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_110446_845e9b67-3249-481e-9437-da0a29271ac7.mp4",
+      "in": 0,
+      "out": 2.7,
+      "text": "Help! The keys are chasing me!",
+      "lufs": -16,
+      "sfx": [
+        {
+          "path": "sfx/keys_jingle.wav",
+          "at": 0.0,
+          "volume": 0.35
+        }
+      ],
+      "look": [
+        "red_alert",
+        "blackbox"
+      ],
+      "zoom": 1.12,
+      "_note": "Veo 845e9b67, QC window IN 0.00 / OUT 2.00-2.70; using 2.40 (speech ends ~2.05 + 0.35 reaction). Oalgo voice swap from Voice (3d0de7c). HELP! on the 0.00-0.32 bark per QC.",
+      "audio": {
+        "path": "../voice/ep01_s01_845e9b67_oalgo_vc.wav",
+        "offset": 0.0
+      },
+      "lock": true,
+      "_trim": "QC",
+      "words": [
+        [
+          0.0,
+          0.32,
+          "Help!"
+        ],
+        [
+          0.32,
+          0.76,
+          "The"
+        ],
+        [
+          0.76,
+          0.96,
+          "keys"
+        ],
+        [
+          0.96,
+          1.22,
+          "are"
+        ],
+        [
+          1.22,
+          1.52,
+          "chasing"
+        ],
+        [
+          1.52,
+          1.94,
+          "me!"
+        ]
+      ],
+      "_heard": "help the keys are chasing me."
+    },
+    {
+      "id": "S02",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_8738a8db-969c-4543-9e51-e65abd0ecfd3.mp4",
+      "text": "Cuh who opened the door?!",
+      "look": [
+        "red_alert",
+        "blackbox"
+      ],
+      "_job": "8738a8db-969c-4543-9e51-e65abd0ecfd3",
+      "in": 0,
+      "out": 1.8,
+      "_heard": "Huh, who opened the door?",
+      "_stem": {
+        "path": "stems/ep01_s02_8738a8db_0.00-1.95s_norm.wav",
+        "offset": 0.0,
+        "voice": "piegengoo"
+      },
+      "_trim": "Editor, QC-ok",
+      "words": [
+        [
+          0,
+          0.32,
+          "Cuh"
+        ],
+        [
+          0.54,
+          0.66,
+          "who"
+        ],
+        [
+          0.66,
+          0.92,
+          "opened"
+        ],
+        [
+          0.92,
+          1.14,
+          "the"
+        ],
+        [
+          1.14,
+          1.48,
+          "door?!"
+        ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s02_8738a8db_piegengoo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
+    },
+    {
+      "id": "S03",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_105701_1c072b87-8f69-49df-847f-f0b93891bcbb.mp4",
+      "in": 0,
+      "out": 1.5,
+      "text": "Keys! Keys! Keys!",
+      "speech": [
+        [
+          0.0,
+          0.42,
+          "Keys!"
+        ],
+        [
+          0.42,
+          0.82,
+          "Keys!"
+        ],
+        [
+          0.82,
+          1.5,
+          "Keys!"
+        ]
+      ],
+      "_note": "Veo 1c072b87, USER APPROVED + QC PASS. QC trim 0.0-1.5. Meme chant (user decision, risk accepted) from source 0.15 s. Chant 1.8 s: the 3rd 'Keys!' tails ~0.3 s into the S04 static card. Grade per QC: red_alert (strobe pulse, vignette, contrast).",
+      "sfx": [
+        {
+          "path": "../voice/keys_chant_meme.mp3",
+          "at": 0.0,
+          "offset": 0.15,
+          "duration": 1.8,
+          "volume": 1.0,
+          "fade": 0.08
+        },
+        {
+          "path": "sfx/keys_jingle.wav",
+          "at": 0.0,
+          "volume": 0.3
+        }
+      ],
+      "look": [
+        "red_alert",
+        "blackbox"
+      ],
+      "lock": true,
+      "zoom": [
+        1.1,
+        1.25
+      ],
+      "_trim": "QC",
+      "mute": true
+    },
+    {
+      "id": "S04",
+      "card": {
+        "text": "RECOVERED BLACK BOX, JUPITER ONE, 2011",
+        "duration": 2.0,
+        "background": "static"
+      },
+      "sfx": [
+        {
+          "path": "sfx/keys_jingle.wav",
+          "at": 0.6,
+          "volume": 0.12
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_82d00ffb-c2ee-4ea9-85ee-cba0224d438b.mp4",
+      "text": "I was nine. I picked a planet.",
+      "look": "flashback",
+      "mute": false,
+      "title": {
+        "text": "25 YEARS EARLIER",
+        "mode": "overlay",
+        "at": 0.0,
+        "duration": 1.6,
+        "y": 0.22
+      },
+      "audio": {
+        "path": "../voice/ep01_s05_oalgo_vo.wav",
+        "offset": 0.0
+      },
+      "speech": [
+        [
+          0.0,
+          0.78,
+          "I was nine."
+        ],
+        [
+          1.34,
+          2.18,
+          "I picked a planet."
+        ]
+      ],
+      "_note": "Kid Oalgo silent in Veo; adult Oalgo V.O. (Voice 63f3512) replaces the clip audio from the shot's in-point (set audio.offset = clip in-point when the clip lands). Trim the clip to ~2.4 s.",
+      "_job": "82d00ffb-c2ee-4ea9-85ee-cba0224d438b",
+      "in": 0,
+      "out": 2.4,
+      "_trim": "Editor, QC-ok"
+    },
+    {
+      "id": "S06",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_520cda83-1d11-495a-bdc7-76e958b4c46d.mp4",
+      "text": "Jupiter?! You can't even ride a bike!",
+      "look": "flashback",
+      "_job": "520cda83-1d11-495a-bdc7-76e958b4c46d",
+      "in": 0,
+      "out": 3.0,
+      "_heard": "Jupiter you can't even ride a bike",
+      "_trim": "Editor, QC-ok",
+      "words": [
+        [
+          0,
+          0.44,
+          "Jupiter?!"
+        ],
+        [
+          0.44,
+          1.42,
+          "You"
+        ],
+        [
+          1.42,
+          1.76,
+          "can't"
+        ],
+        [
+          1.76,
+          1.92,
+          "even"
+        ],
+        [
+          1.92,
+          2.16,
+          "ride"
+        ],
+        [
+          2.16,
+          2.32,
+          "a"
+        ],
+        [
+          2.32,
+          2.72,
+          "bike!"
+        ]
+      ]
+    },
+    {
+      "id": "S07",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_4e11a2c4-24f2-4b64-be0a-59ad4611e69b.mp4",
+      "text": "They laughed. I kept looking up.",
+      "look": "flashback",
+      "mute": false,
+      "audio": {
+        "path": "../voice/ep01_s07_oalgo_vo.wav",
+        "offset": 0.0
+      },
+      "speech": [
+        [
+          0.0,
+          0.8,
+          "They laughed."
+        ],
+        [
+          1.2,
+          2.18,
+          "I kept looking up."
+        ]
+      ],
+      "_note": "Kid Oalgo silent; adult Oalgo V.O. (Voice 63f3512). Set audio.offset = clip in-point when the clip lands; trim ~2.4 s.",
+      "_job": "4e11a2c4-24f2-4b64-be0a-59ad4611e69b",
+      "in": 0,
+      "out": 2.4,
+      "_trim": "Editor, QC-ok"
+    },
+    {
+      "id": "S08",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120847_c39b7ae0-1df3-46ee-b1c9-e487cbdbd900.mp4",
+      "text": "We're go for launch Captain bro.",
+      "look": "warm",
+      "title": {
+        "text": "2011",
+        "mode": "overlay",
+        "at": 0.0,
+        "duration": 1.2,
+        "y": 0.22
+      },
+      "sfx": [
+        {
+          "path": "sfx/rumble.wav",
+          "at": 0.0,
+          "volume": 0.25,
+          "duration": 3.5,
+          "fade": 0.5
+        }
+      ],
+      "_job": "c39b7ae0-1df3-46ee-b1c9-e487cbdbd900",
+      "in": 1.1,
+      "out": 3.08,
+      "_trim": "Editor, QC-ok",
+      "_heard": "We'll go for launch, Captain bro.",
+      "words": [
+        [
+          0.08,
+          0.52,
+          "We're"
+        ],
+        [
+          0.52,
+          0.62,
+          "go"
+        ],
+        [
+          0.62,
+          0.78,
+          "for"
+        ],
+        [
+          0.78,
+          1.0,
+          "launch"
+        ],
+        [
+          1.22,
+          1.46,
+          "Captain"
+        ],
+        [
+          1.46,
+          1.68,
+          "bro."
+        ]
+      ]
+    },
+    {
+      "id": "S09",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_ed7a895e-fbc4-445d-b144-82d39e9e9649.mp4",
+      "text": "Told y'all I'd make it.",
+      "look": "warm",
+      "sfx": [
+        {
+          "path": "sfx/rumble.wav",
+          "at": 0.0,
+          "volume": 0.45,
+          "offset": 3.0,
+          "duration": 2.0,
+          "fade": 0.3
+        }
+      ],
+      "_job": "ed7a895e-fbc4-445d-b144-82d39e9e9649",
+      "in": 0,
+      "out": 3.7,
+      "_trim": "Editor, QC-ok (with the laugh)",
+      "_heard": "told y 'all I'd make it!",
+      "_stem": {
+        "path": "stems/ep01_s09_ed7a895e_0.00-3.85s_norm.wav",
+        "offset": 0.0,
+        "voice": "oalgo"
+      },
+      "speech": [
+        [
+          0,
+          3.58,
+          "Told y'all I'd make it."
+        ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s09_ed7a895e_oalgo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
+    },
+    {
+      "id": "S10",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120849_66849c59-9904-42b1-a758-944965aae7e4.mp4",
+      "text": "Cuh smile! I'm filming this on Cantina.",
+      "look": "none",
+      "fx": [
+        {
+          "type": "countdown",
+          "at": 0.0,
+          "duration": 3.0,
+          "from": 3
+        }
+      ],
+      "sfx": [
+        {
+          "path": "sfx/shutter.wav",
+          "at": 0.0,
+          "volume": 0.5
+        },
+        {
+          "path": "sfx/beep.wav",
+          "at": 0.0,
+          "volume": 0.45
+        },
+        {
+          "path": "sfx/beep.wav",
+          "at": 1.0,
+          "volume": 0.45
+        },
+        {
+          "path": "sfx/beep_go.wav",
+          "at": 2.0,
+          "volume": 0.45
+        }
+      ],
+      "_ad": "bible 4b-B: screen must show cantina-app-screen.png exactly; if Veo warps it add fx paste (track) with assets/cantina-app-screen.png",
+      "_job": "66849c59-9904-42b1-a758-944965aae7e4",
+      "in": 0.08,
+      "out": 3.62,
+      "_trim": "Editor, QC-ok",
+      "_heard": "Cuss Mile, I'm filming this on Cantina.",
+      "_stem": {
+        "path": "stems/ep01_s10_66849c59_0.08-3.77s_norm.wav",
+        "offset": 0.08,
+        "voice": "piegengoo"
+      },
+      "words": [
+        [
+          0,
+          0.32,
+          "Cuh"
+        ],
+        [
+          0.32,
+          0.7,
+          "smile!"
+        ],
+        [
+          1.42,
+          1.68,
+          "I'm"
+        ],
+        [
+          1.68,
+          1.94,
+          "filming"
+        ],
+        [
+          1.94,
+          2.3,
+          "this"
+        ],
+        [
+          2.3,
+          2.54,
+          "on"
+        ],
+        [
+          2.54,
+          3.24,
+          "Cantina."
+        ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s10_66849c59_piegengoo_vc.wav",
+        "offset": 0.08
+      },
+      "lufs": -16
+    },
+    {
+      "id": "S11",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121244_4714920f-dc55-4ff0-803d-f782616d0bec.mp4",
+      "text": "Download Cantina!",
+      "look": "none",
+      "_ad": "4b-B part 2; same paste fallback",
+      "_job": "4714920f-dc55-4ff0-803d-f782616d0bec",
+      "in": 0,
+      "out": 1.85,
+      "_trim": "Editor, QC-ok",
+      "_heard": "Download Cantina.",
+      "_stem": {
+        "path": "stems/ep01_s11_4714920f_0.00-2.00s_norm.wav",
+        "offset": 0.0,
+        "voice": "piegengoo"
+      },
+      "words": [
+        [
+          0,
+          0.86,
+          "Download"
+        ],
+        [
+          0.86,
+          1.58,
+          "Cantina!"
+        ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s11_4714920f_piegengoo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
+    },
+    {
+      "id": "S12",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_f4a635e6-e430-43fd-826a-3cd043a7f562.mp4",
+      "text": "Jupiter here we come. History bro.",
+      "look": "warm",
+      "_job": "f4a635e6-e430-43fd-826a-3cd043a7f562",
+      "in": 0,
+      "out": 3.3,
+      "_heard": "Jupiter here we come history bro",
+      "_trim": "Editor, QC-ok",
+      "words": [
+        [
+          0,
+          0.9,
+          "Jupiter"
+        ],
+        [
+          0.9,
+          1.22,
+          "here"
+        ],
+        [
+          1.22,
+          1.38,
+          "we"
+        ],
+        [
+          1.38,
+          1.78,
+          "come."
+        ],
+        [
+          1.78,
+          2.48,
+          "History"
+        ],
+        [
+          2.48,
+          3.06,
+          "bro."
+        ]
+      ]
+    },
+    {
+      "id": "S13",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_b8bc82c3-d911-4429-a626-79ff03bbb629.mp4",
+      "text": "Cuh that's Jupiter. That's REALLY Jupiter.",
+      "look": "none",
+      "_job": "b8bc82c3-d911-4429-a626-79ff03bbb629",
+      "in": 0,
+      "out": 3.3,
+      "_heard": "That's Jupiter. That's really Jupiter.",
+      "_stem": {
+        "path": "stems/ep01_s13_b8bc82c3_0.00-3.03s_norm.wav",
+        "offset": 0.0,
+        "voice": "piegengoo"
+      },
+      "_trim": "Editor, sized to the Voice V.O.",
+      "audio": {
+        "path": "../voice/ep01_s13_piegengoo_vo.wav",
+        "offset": 0.0
+      },
+      "words": [
+        [
+          0.0,
+          0.35,
+          "Cuh"
+        ],
+        [
+          0.35,
+          0.78,
+          "that's"
+        ],
+        [
+          0.78,
+          1.1,
+          "Jupiter."
+        ],
+        [
+          1.7,
+          2.0,
+          "That's"
+        ],
+        [
+          2.0,
+          2.36,
+          "REALLY"
+        ],
+        [
+          2.36,
+          2.9,
+          "Jupiter."
+        ]
+      ]
+    },
+    {
+      "id": "S14",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121246_c97c4725-2300-494a-81ed-59d5e02f9ede.mp4",
+      "text": "Mama. Your telescope kid made it.",
+      "look": "warm",
+      "_job": "c97c4725-2300-494a-81ed-59d5e02f9ede",
+      "in": 0,
+      "out": 3.3,
+      "_trim": "Editor, QC-ok",
+      "_heard": "Mama, your telescope kid made it.",
+      "_stem": {
+        "path": "stems/ep01_s14_c97c4725_0.00-3.45s_norm.wav",
+        "offset": 0.0,
+        "voice": "oalgo"
+      },
+      "words": [
+        [
+          0,
+          0.26,
+          "Mama."
+        ],
+        [
+          0.72,
+          1.68,
+          "Your"
+        ],
+        [
+          1.68,
+          2.02,
+          "telescope"
+        ],
+        [
+          2.02,
+          2.6,
+          "kid"
+        ],
+        [
+          2.6,
+          2.86,
+          "made"
+        ],
+        [
+          2.86,
+          3.04,
+          "it."
+        ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s14_c97c4725_oalgo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
+    },
+    {
+      "id": "S15",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120849_b0e94146-bc90-4aa1-9819-8c5365365552.mp4",
+      "text": "Cuh I'm proud of you fr.",
+      "look": "warm",
+      "_job": "b0e94146-bc90-4aa1-9819-8c5365365552",
+      "in": 0.26,
+      "out": 1.96,
+      "_heard": "Cool, I'm proud of you, Far.",
+      "_stem": {
+        "path": "stems/ep01_s15_b0e94146_0.26-2.11s_norm.wav",
+        "offset": 0.26,
+        "voice": "piegengoo"
+      },
+      "_trim": "Editor, QC-ok",
+      "words": [
+        [
+          0.08,
+          0.4,
+          "Cuh"
+        ],
+        [
+          0.54,
+          0.62,
+          "I'm"
+        ],
+        [
+          0.62,
+          0.8,
+          "proud"
+        ],
+        [
+          0.8,
+          1.04,
+          "of"
+        ],
+        [
+          1.04,
+          1.18,
+          "you"
+        ],
+        [
+          1.34,
+          1.4,
+          "fr."
+        ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s15_b0e94146_piegengoo_vc.wav",
+        "offset": 0.26
+      },
+      "lufs": -16
+    },
+    {
+      "id": "S16",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_71fac035-190d-43e9-884a-aabc5a246b15.mp4",
+      "text": "Nobody unlocks this door bro.",
+      "look": "none",
+      "sfx": [
+        {
+          "path": "sfx/beep.wav",
+          "at": 0.1,
+          "volume": 0.35
+        }
+      ],
+      "_job": "71fac035-190d-43e9-884a-aabc5a246b15",
+      "in": 1.4,
+      "out": 3.84,
+      "_trim": "Editor, QC-ok",
+      "_heard": "Nobody unlocks this door, bro.",
+      "words": [
+        [
+          0.08,
+          0.8,
+          "Nobody"
+        ],
+        [
+          0.8,
+          1.12,
+          "unlocks"
+        ],
+        [
+          1.12,
+          1.48,
+          "this"
+        ],
+        [
+          1.48,
+          1.78,
+          "door"
+        ],
+        [
+          1.78,
+          2.14,
+          "bro."
+        ]
+      ]
+    },
+    {
+      "id": "S17",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121244_313b98db-1b97-488d-8def-c75172dc3e74.mp4",
+      "text": "",
+      "look": "night",
+      "captions": false,
+      "sfx": [
+        {
+          "path": "sfx/keys_jingle.wav",
+          "at": 0.0,
+          "volume": 0.15
+        }
+      ],
+      "_job": "313b98db-1b97-488d-8def-c75172dc3e74",
+      "in": 0,
+      "out": 2.0,
+      "_trim": "Editor, QC-ok"
+    },
+    {
+      "id": "S18",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_ecb6d3a4-df91-45f2-ac48-cb7b4c68090d.mp4",
+      "text": "Open it and Earth's mine bro?",
+      "look": "night",
+      "_job": "ecb6d3a4-df91-45f2-ac48-cb7b4c68090d",
+      "in": 0,
+      "out": 3.1,
+      "_heard": "Open it and Earth's mind, bro!",
+      "_trim": "Editor, QC-ok",
+      "words": [
+        [
+          0,
+          0.96,
+          "Open"
+        ],
+        [
+          0.96,
+          1.12,
+          "it"
+        ],
+        [
+          1.12,
+          1.3,
+          "and"
+        ],
+        [
+          1.3,
+          1.74,
+          "Earth's"
+        ],
+        [
+          1.74,
+          2.16,
+          "mine"
+        ],
+        [
+          2.7,
+          2.7,
+          "bro?"
+        ]
+      ]
+    },
+    {
+      "id": "S19",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120916_2c50e043-df0b-4f44-8e0b-59b67503530f.mp4",
+      "text": "Deal bro.",
+      "look": "night",
+      "_job": "2c50e043-df0b-4f44-8e0b-59b67503530f",
+      "in": 0,
+      "out": 1.64,
+      "_trim": "Editor, QC-ok",
+      "_heard": "Deal, bro.",
+      "words": [
+        [
+          0,
+          0.9,
+          "Deal"
+        ],
+        [
+          1.2,
+          1.34,
+          "bro."
+        ]
+      ]
+    },
+    {
+      "id": "S20",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120916_21caa4bf-ea62-48bd-8d5a-68e8c6f0b987.mp4",
+      "text": "Cuh Bex? What you doing?!",
+      "look": "night",
+      "sfx": [
+        {
+          "path": "sfx/beep.wav",
+          "at": 0.0,
+          "volume": 0.3
+        }
+      ],
+      "_job": "21caa4bf-ea62-48bd-8d5a-68e8c6f0b987",
+      "in": 0,
+      "out": 2.52,
+      "_trim": "Editor, QC-ok",
+      "_heard": "Comebacks? What you doing?",
+      "_stem": {
+        "path": "stems/ep01_s20_21caa4bf_0.00-2.67s_norm.wav",
+        "offset": 0.0,
+        "voice": "piegengoo"
+      },
+      "speech": [
+        [
+          0,
+          2.22,
+          "Cuh Bex? What you doing?!"
+        ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s20_21caa4bf_piegengoo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
+    },
+    {
+      "id": "S21",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120916_5b212261-472e-42e8-b244-f3d3e4f4ec3e.mp4",
+      "text": "Nothing personal bro.",
+      "look": "red_alert",
+      "sfx": [
+        {
+          "path": "sfx/hatch.wav",
+          "at": 0.9,
+          "volume": 0.6
+        },
+        {
+          "path": "sfx/alarm.wav",
+          "at": 1.2,
+          "volume": 0.2
+        }
+      ],
+      "_job": "5b212261-472e-42e8-b244-f3d3e4f4ec3e",
+      "in": 0.88,
+      "out": 2.78,
+      "_trim": "Editor, QC-ok",
+      "_heard": "Nothing personal, bro.",
+      "words": [
+        [
+          0.08,
+          0.8,
+          "Nothing"
+        ],
+        [
+          0.8,
+          1.12,
+          "personal"
+        ],
+        [
+          1.24,
+          1.6,
+          "bro."
+        ]
+      ]
+    },
+    {
+      "id": "S22",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121245_86f96d48-109e-40e6-a6b9-f54ba3200338.mp4",
+      "text": "Keys! Keys! Keys!",
+      "look": [
+        "red_alert",
+        "blackbox"
+      ],
+      "lock": true,
+      "speech": [
+        [
+          0.0,
+          0.42,
+          "Keys!"
+        ],
+        [
+          0.42,
+          0.82,
+          "Keys!"
+        ],
+        [
+          0.82,
+          1.8,
+          "Keys!"
+        ]
+      ],
+      "sfx": [
+        {
+          "path": "../voice/keys_chant_meme.mp3",
+          "at": 0.0,
+          "offset": 0.15,
+          "duration": 2.0,
+          "volume": 1.0,
+          "fade": 0.15
+        },
+        {
+          "path": "sfx/boom.wav",
+          "at": 0.0,
+          "volume": 0.5
+        },
+        {
+          "path": "sfx/keys_jingle.wav",
+          "at": 0.0,
+          "volume": 0.3
+        }
+      ],
+      "_job": "86f96d48-109e-40e6-a6b9-f54ba3200338",
+      "in": 0,
+      "out": 1.8,
+      "_trim": "Editor, QC-ok",
+      "mute": true
+    },
+    {
+      "id": "S23",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120917_13c02567-0d84-4f99-977f-375de2d4843f.mp4",
+      "text": "Bex what did you DO?!",
+      "look": "red_alert",
+      "sfx": [
+        {
+          "path": "sfx/alarm.wav",
+          "at": 0.0,
+          "volume": 0.18
+        }
+      ],
+      "_job": "13c02567-0d84-4f99-977f-375de2d4843f",
+      "in": 0,
+      "out": 3.2,
+      "_heard": "BEX, what did you do?",
+      "_stem": {
+        "path": "stems/ep01_s23_13c02567_0.00-3.35s_norm.wav",
+        "offset": 0.0,
+        "voice": "oalgo"
+      },
+      "_trim": "Editor, QC-ok",
+      "words": [
+        [
+          0,
+          1.42,
+          "Bex"
+        ],
+        [
+          1.78,
+          1.9,
+          "what"
+        ],
+        [
+          1.9,
+          2.18,
+          "did"
+        ],
+        [
+          2.18,
+          2.44,
+          "you"
+        ],
+        [
+          2.44,
+          2.9,
+          "DO?!"
+        ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s23_13c02567_oalgo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
+    },
+    {
+      "id": "S24",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121903_2afcb2b0-c506-4123-b955-81955a279c7c.mp4",
+      "text": "Enjoy Jupiter bro.",
+      "look": "none",
+      "sfx": [
+        {
+          "path": "sfx/whoosh.wav",
+          "at": 0.6,
+          "volume": 0.5
+        }
+      ],
+      "_job": "2afcb2b0-c506-4123-b955-81955a279c7c",
+      "in": 0.0,
+      "out": 1.8,
+      "_trim": "Retake 2afcb2b0 (supersedes 60e3be51): Whisper base+small both hear 'Enjoy Jupiter, bro.' 0.00-1.40 (p>=0.87). Trim 0-1.8 while Bex's wave still reads; QC to confirm. QC PASS + confirmed 0-1.8.",
+      "volume": 1.0,
+      "words": [
+        [
+          0.0,
+          0.48,
+          "Enjoy"
+        ],
+        [
+          0.48,
+          1.0,
+          "Jupiter"
+        ],
+        [
+          1.14,
+          1.45,
+          "bro."
+        ]
+      ]
+    },
+    {
+      "id": "S25",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120917_ce6a6f08-0810-4b1b-b04c-8a8c69cecdb2.mp4",
+      "text": "Piegengoo RUN!",
+      "look": [
+        "red_alert",
+        "blackbox"
+      ],
+      "sfx": [
+        {
+          "path": "sfx/alarm.wav",
+          "at": 0.0,
+          "volume": 0.2
+        }
+      ],
+      "_job": "ce6a6f08-0810-4b1b-b04c-8a8c69cecdb2",
+      "in": 0,
+      "out": 1.44,
+      "_heard": "Peashing or Run!",
+      "_stem": {
+        "path": "stems/ep01_s25_ce6a6f08_0.00-1.59s_norm.wav",
+        "offset": 0.0,
+        "voice": "oalgo"
+      },
+      "_trim": "Editor, QC-ok",
+      "speech": [
+        [
+          0,
+          1.14,
+          "Piegengoo RUN!"
+        ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s25_ce6a6f08_oalgo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
+    },
+    {
+      "id": "S26",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121444_7c951112-0893-4439-a4a3-d86cea346d44.mp4",
+      "text": "Cuh keep the black box recording!",
+      "look": [
+        "red_alert",
+        "blackbox"
+      ],
+      "sfx": [
+        {
+          "path": "sfx/keys_jingle.wav",
+          "at": 0.0,
+          "volume": 0.25
+        }
+      ],
+      "_job": "7c951112-0893-4439-a4a3-d86cea346d44",
+      "in": 0,
+      "out": 2.0,
+      "_trim": "QC",
+      "_heard": "Go keep the black box recording!",
+      "_stem": {
+        "path": "stems/ep01_s26_7c951112_0.00-2.05s_norm.wav",
+        "offset": 0.0,
+        "voice": "piegengoo"
+      },
+      "words": [
+        [
+          0,
+          0.28,
+          "Cuh"
+        ],
+        [
+          0.28,
+          0.5,
+          "keep"
+        ],
+        [
+          0.5,
+          0.66,
+          "the"
+        ],
+        [
+          0.66,
+          0.84,
+          "black"
+        ],
+        [
+          0.84,
+          1.06,
+          "box"
+        ],
+        [
+          1.06,
+          1.64,
+          "recording!"
+        ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s26_7c951112_piegengoo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
+    },
+    {
+      "id": "S27a",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120918_85e4396b-d6de-4276-b8ce-81faccc1eb53.mp4",
+      "text": "If anyone finds this black box",
+      "look": [
+        "red_alert",
+        "blackbox"
+      ],
+      "_job": "85e4396b-d6de-4276-b8ce-81faccc1eb53",
+      "in": 0,
+      "out": 2.26,
+      "_heard": "If anyone finds this black box",
+      "_stem": {
+        "path": "stems/ep01_s27a_85e4396b_0.00-2.41s_norm.wav",
+        "offset": 0.0,
+        "voice": "oalgo"
+      },
+      "_trim": "Editor, QC-ok",
+      "words": [
+        [
+          0,
+          0.58,
+          "If"
+        ],
+        [
+          0.58,
+          0.82,
+          "anyone"
+        ],
+        [
+          0.82,
+          1.12,
+          "finds"
+        ],
+        [
+          1.12,
+          1.4,
+          "this"
+        ],
+        [
+          1.4,
+          1.66,
+          "black"
+        ],
+        [
+          1.66,
+          1.96,
+          "box"
+        ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s27a_85e4396b_oalgo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
+    },
+    {
+      "id": "S27b",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120917_f0923073-b771-48da-ac13-8333026a63eb.mp4",
+      "text": "It was Bex.",
+      "look": [
+        "red_alert",
+        "blackbox"
+      ],
+      "sfx": [
+        {
+          "path": "sfx/keys_jingle.wav",
+          "at": 0.0,
+          "volume": 0.35
+        }
+      ],
+      "_job": "f0923073-b771-48da-ac13-8333026a63eb",
+      "in": 0.2,
+      "out": 1.35,
+      "_heard": "It was back",
+      "_stem": {
+        "path": "stems/ep01_s27b_f0923073_0.20-1.90s_norm.wav",
+        "offset": 0.2,
+        "voice": "oalgo"
+      },
+      "_trim": "QC: out 1.35 before the hand-to-chin",
+      "words": [
+        [
+          0.0,
+          0.28,
+          "It"
+        ],
+        [
+          0.28,
+          0.48,
+          "was"
+        ],
+        [
+          0.48,
+          1.14,
+          "Bex."
+        ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s27b_f0923073_oalgo_vc.wav",
+        "offset": 0.2
+      },
+      "lufs": -16
+    },
+    {
+      "id": "S28",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120917_225e1e8d-b706-4351-ae05-b04d153eca28.mp4",
+      "text": "Keys! Keys! Keys!",
+      "look": [
+        "red_alert",
+        "blackbox"
+      ],
+      "volume": 0.35,
+      "lock": true,
+      "speech": [
+        [
+          0.0,
+          0.42,
+          "Keys!"
+        ],
+        [
+          0.42,
+          0.82,
+          "Keys!"
+        ],
+        [
+          0.82,
+          1.6,
+          "Keys!"
+        ]
+      ],
+      "sfx": [
+        {
+          "path": "../voice/keys_chant_meme.mp3",
+          "at": 0.0,
+          "offset": 0.15,
+          "duration": 1.6,
+          "volume": 1.0,
+          "fade": 0.02
+        }
+      ],
+      "_job": "225e1e8d-b706-4351-ae05-b04d153eca28",
+      "in": 0,
+      "out": 1.6,
+      "_trim": "Editor, QC-ok: the VHS glitch carries into the static",
+      "mute": true,
+      "_note": "QC OK 0-1.6: the VHS glitch from ~1.2 s carries into the static 'RECORDING ENDS' card; chant cut hard with the picture."
+    },
+    {
+      "id": "S28x",
+      "card": {
+        "text": "RECORDING ENDS",
+        "duration": 1.0,
+        "background": "static"
+      }
+    },
+    {
+      "id": "S29",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120916_9e8441b3-565e-451e-998f-b7b8fbebd3ff.mp4",
+      "text": "Part 2? Download Cantina!",
+      "look": "warm",
+      "fx": [
+        {
+          "type": "flyin",
+          "text": "PART 2?",
+          "at": 0.2,
+          "y": 0.14
+        }
+      ],
+      "_ad": "bible 4b-C: Oalgo holds the banner; if the logo warps add fx paste with assets/made-with-cantina-banner.png (keys/track)",
+      "_job": "9e8441b3-565e-451e-998f-b7b8fbebd3ff",
+      "in": 0,
+      "out": 3.1,
+      "_trim": "Editor, QC-ok",
+      "_heard": "Part 2, download Cantina.",
+      "_stem": {
+        "path": "stems/ep01_s29_9e8441b3_0.00-3.25s_norm.wav",
+        "offset": 0.0,
+        "voice": "oalgo"
+      },
+      "words": [
+        [
+          0,
+          0.1,
+          "Part"
+        ],
+        [
+          0.1,
+          0.48,
+          "2?"
+        ],
+        [
+          1.94,
+          1.94,
+          "Download"
+        ],
+        [
+          1.94,
+          2.82,
+          "Cantina!"
+        ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s29_9e8441b3_oalgo_vc.wav",
+        "offset": 0.0
+      },
+      "lufs": -16
+    }
+  ]
+}

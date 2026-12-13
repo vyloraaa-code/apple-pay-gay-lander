@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-13T11:42:08Z",
+ "fetched_at": "2026-12-13T12:21:32Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
   "Showrunner": {
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
-   "bucket": "blocked",
+   "bucket": "working",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Asked about a third shot 01 try; the resubmit has now finished",
+   "note": "All Episode 1 stills and clips done; assembling the cut",
    "needs": null
   },
   "Script Writer": {
@@ -19,37 +19,37 @@
   },
   "Image Generator": {
    "id": "session_01VJvi8GkrvYRgB5XDyjJc1N",
-   "bucket": "waiting",
+   "bucket": "done",
    "created_at": "2026-12-13T08:17:45Z",
-   "note": "Shot 03 rework still passed QC",
+   "note": "All Episode 1 stills done and passed QC",
    "needs": null
   },
   "Video Creator": {
    "id": "session_01VJvi8Jm5dd4VKAVgzCdLPb",
-   "bucket": "waiting",
+   "bucket": "working",
    "created_at": "2026-12-13T08:17:47Z",
-   "note": "Shot 01 resubmit finished (took ~37 min); needs QC",
+   "note": "All clips passed QC; shot 24 retake passed",
    "needs": null
   },
   "Voice & Lip Sync": {
    "id": "session_01VJvi8JAUHD7rSF6DavDPjS",
-   "bucket": "completed",
+   "bucket": "blocked",
    "created_at": "2026-12-13T08:17:48Z",
-   "note": "Shot 01 Oalgo line re-voiced in his Cantina voice (1 cr)",
+   "note": "13 voice swaps done (Oalgo, Piegengoo); needs Bex’s voice for his last 7 lines",
    "needs": null
   },
   "Editor": {
    "id": "session_01VJvi8FM891xh1dUd7WLniN",
-   "bucket": "done",
+   "bucket": "working",
    "created_at": "2026-12-13T08:17:50Z",
-   "note": "Shot 03 locked: 1.5 s key chase, red-alert grade, chant",
+   "note": "Laying voice swaps, trims and per-word captions into the full cut",
    "needs": null
   },
   "QC Checker": {
    "id": "session_01VJvi8Findc1wkbboeVCbxa",
    "bucket": "waiting",
    "created_at": "2026-12-13T08:17:52Z",
-   "note": "Shot 03 rework clip PASS (you approved it)",
+   "note": "EP01 stills and clips complete; all PASS",
    "needs": null
   },
   "Dashboard": {
@@ -95,29 +95,107 @@
   "d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_104335_d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e.mp4",
   "15558a86-779b-4c65-a36b-71f3cde65d11": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_105440_15558a86-779b-4c65-a36b-71f3cde65d11.png",
   "1c072b87-8f69-49df-847f-f0b93891bcbb": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_105701_1c072b87-8f69-49df-847f-f0b93891bcbb.mp4",
-  "845e9b67-3249-481e-9437-da0a29271ac7": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_110446_845e9b67-3249-481e-9437-da0a29271ac7.mp4"
+  "845e9b67-3249-481e-9437-da0a29271ac7": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_110446_845e9b67-3249-481e-9437-da0a29271ac7.mp4",
+  "ce742d94-f2f7-4ff8-a357-d26fe01716f7": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114749_ce742d94-f2f7-4ff8-a357-d26fe01716f7.mp3",
+  "4418bea3-1e59-4c56-bca4-5778d5d1355e": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114749_4418bea3-1e59-4c56-bca4-5778d5d1355e.mp3",
+  "b2e945d4-7ca7-4e75-9e45-d2fbe1a3f91e": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114715_b2e945d4-7ca7-4e75-9e45-d2fbe1a3f91e.png",
+  "fa906130-2b4f-4442-aa3d-770a58262984": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114715_fa906130-2b4f-4442-aa3d-770a58262984.png",
+  "a76d3f39-6fe2-4133-a903-23e6bcd3f428": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114715_a76d3f39-6fe2-4133-a903-23e6bcd3f428.png",
+  "8e3f591b-c9ec-4059-b55b-d439a4becf4d": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114703_8e3f591b-c9ec-4059-b55b-d439a4becf4d.png",
+  "52345d9b-9ed2-43c8-9010-baf5443b0602": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114702_52345d9b-9ed2-43c8-9010-baf5443b0602.png",
+  "9c44902d-89bd-4ab7-bd52-8cf3b6a67b12": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114702_9c44902d-89bd-4ab7-bd52-8cf3b6a67b12.png",
+  "7a5df923-c65c-4936-8e01-e14a8444232f": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114702_7a5df923-c65c-4936-8e01-e14a8444232f.png",
+  "7eb3e9b7-575e-4bec-8adb-fb795010b89a": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114700_7eb3e9b7-575e-4bec-8adb-fb795010b89a.png",
+  "df039f15-b1ae-4c5e-af89-0ac1881d1ced": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114700_df039f15-b1ae-4c5e-af89-0ac1881d1ced.png",
+  "d18fcaa7-490d-46b7-8e7c-495fe101ff3e": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114700_d18fcaa7-490d-46b7-8e7c-495fe101ff3e.png",
+  "07ce0df2-bfd4-41b3-b5ae-8101addcdf5d": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114659_07ce0df2-bfd4-41b3-b5ae-8101addcdf5d.png",
+  "fa525d1d-eef4-47b0-b6a4-bbc8402f710e": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114659_fa525d1d-eef4-47b0-b6a4-bbc8402f710e.png",
+  "c4f12fa5-c771-4419-9b8b-cd8600512b29": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114659_c4f12fa5-c771-4419-9b8b-cd8600512b29.png",
+  "6a726574-bce0-4dc3-91a4-2a63e2c8855b": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114658_6a726574-bce0-4dc3-91a4-2a63e2c8855b.png",
+  "bd191f88-ad81-4f81-bb9a-82e4d496d3a1": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114658_bd191f88-ad81-4f81-bb9a-82e4d496d3a1.png",
+  "590d82da-0b20-401b-93cd-5deaa8631b6d": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114618_590d82da-0b20-401b-93cd-5deaa8631b6d.png",
+  "2bcd0251-d8b6-4067-9cad-3f08fb60a8fb": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114618_2bcd0251-d8b6-4067-9cad-3f08fb60a8fb.png",
+  "a8ea8e2c-132a-4277-9692-a18d6f695611": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114617_a8ea8e2c-132a-4277-9692-a18d6f695611.png",
+  "d42772fb-8bbb-41a0-8d6c-ab54ac3f603f": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114617_d42772fb-8bbb-41a0-8d6c-ab54ac3f603f.png",
+  "6813a52f-bf63-4ec2-8e36-e04bc3ad4424": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114617_6813a52f-bf63-4ec2-8e36-e04bc3ad4424.png",
+  "a78a3ff0-1626-41d9-bee2-d2d347af3290": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114616_a78a3ff0-1626-41d9-bee2-d2d347af3290.png",
+  "8656b721-3df3-45c8-945c-f4e0511de102": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114616_8656b721-3df3-45c8-945c-f4e0511de102.png",
+  "7fe6a6ba-51c2-4bc4-b8b9-17482aa5f526": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114616_7fe6a6ba-51c2-4bc4-b8b9-17482aa5f526.png",
+  "2086cdc8-dde3-4565-aad1-04a38dc0ffad": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114614_2086cdc8-dde3-4565-aad1-04a38dc0ffad.png",
+  "4e30a62c-4baa-40c0-af9d-fa7f7325dd1f": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114614_4e30a62c-4baa-40c0-af9d-fa7f7325dd1f.png",
+  "73b2ba32-381a-4a51-82bb-e6a36410d625": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114614_73b2ba32-381a-4a51-82bb-e6a36410d625.png",
+  "c9776b53-6c7a-43c3-b963-afa1d72b29ef": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114613_c9776b53-6c7a-43c3-b963-afa1d72b29ef.png",
+  "ba5af3df-0cdf-4f5b-9bfa-c52e6f05b3d3": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114526_ba5af3df-0cdf-4f5b-9bfa-c52e6f05b3d3.mp4",
+  "547487be-7048-482b-a580-b71ff68c6318": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120513_547487be-7048-482b-a580-b71ff68c6318.png",
+  "9bd2173a-2b65-4c83-bb84-2bfb9c85902b": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120513_9bd2173a-2b65-4c83-bb84-2bfb9c85902b.png",
+  "a510e458-3a63-4612-91b9-6174730fa3f2": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120512_a510e458-3a63-4612-91b9-6174730fa3f2.png",
+  "55234d90-1efd-44da-be56-4c97897b51a1": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120512_55234d90-1efd-44da-be56-4c97897b51a1.png",
+  "c97c4725-2300-494a-81ed-59d5e02f9ede": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121246_c97c4725-2300-494a-81ed-59d5e02f9ede.mp4",
+  "86f96d48-109e-40e6-a6b9-f54ba3200338": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121245_86f96d48-109e-40e6-a6b9-f54ba3200338.mp4",
+  "313b98db-1b97-488d-8def-c75172dc3e74": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121244_313b98db-1b97-488d-8def-c75172dc3e74.mp4",
+  "9f0fedb3-c200-4d05-b6c0-7e65ba1a612c": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120929_9f0fedb3-c200-4d05-b6c0-7e65ba1a612c.png",
+  "60e3be51-7fdf-4943-bd0e-3718ed2a1feb": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120921_60e3be51-7fdf-4943-bd0e-3718ed2a1feb.mp4",
+  "85e4396b-d6de-4276-b8ce-81faccc1eb53": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120918_85e4396b-d6de-4276-b8ce-81faccc1eb53.mp4",
+  "f0923073-b771-48da-ac13-8333026a63eb": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120917_f0923073-b771-48da-ac13-8333026a63eb.mp4",
+  "13c02567-0d84-4f99-977f-375de2d4843f": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120917_13c02567-0d84-4f99-977f-375de2d4843f.mp4",
+  "ce6a6f08-0810-4b1b-b04c-8a8c69cecdb2": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120917_ce6a6f08-0810-4b1b-b04c-8a8c69cecdb2.mp4",
+  "225e1e8d-b706-4351-ae05-b04d153eca28": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120917_225e1e8d-b706-4351-ae05-b04d153eca28.mp4",
+  "9e8441b3-565e-451e-998f-b7b8fbebd3ff": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120916_9e8441b3-565e-451e-998f-b7b8fbebd3ff.mp4",
+  "2c50e043-df0b-4f44-8e0b-59b67503530f": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120916_2c50e043-df0b-4f44-8e0b-59b67503530f.mp4",
+  "5b212261-472e-42e8-b244-f3d3e4f4ec3e": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120916_5b212261-472e-42e8-b244-f3d3e4f4ec3e.mp4",
+  "21caa4bf-ea62-48bd-8d5a-68e8c6f0b987": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120916_21caa4bf-ea62-48bd-8d5a-68e8c6f0b987.mp4",
+  "66849c59-9904-42b1-a758-944965aae7e4": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120849_66849c59-9904-42b1-a758-944965aae7e4.mp4",
+  "b0e94146-bc90-4aa1-9819-8c5365365552": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120849_b0e94146-bc90-4aa1-9819-8c5365365552.mp4",
+  "4e11a2c4-24f2-4b64-be0a-59ad4611e69b": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_4e11a2c4-24f2-4b64-be0a-59ad4611e69b.mp4",
+  "b8bc82c3-d911-4429-a626-79ff03bbb629": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_b8bc82c3-d911-4429-a626-79ff03bbb629.mp4",
+  "82d00ffb-c2ee-4ea9-85ee-cba0224d438b": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_82d00ffb-c2ee-4ea9-85ee-cba0224d438b.mp4",
+  "8738a8db-969c-4543-9e51-e65abd0ecfd3": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_8738a8db-969c-4543-9e51-e65abd0ecfd3.mp4",
+  "71fac035-190d-43e9-884a-aabc5a246b15": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_71fac035-190d-43e9-884a-aabc5a246b15.mp4",
+  "f4a635e6-e430-43fd-826a-3cd043a7f562": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_f4a635e6-e430-43fd-826a-3cd043a7f562.mp4",
+  "ed7a895e-fbc4-445d-b144-82d39e9e9649": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_ed7a895e-fbc4-445d-b144-82d39e9e9649.mp4",
+  "ecb6d3a4-df91-45f2-ac48-cb7b4c68090d": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_ecb6d3a4-df91-45f2-ac48-cb7b4c68090d.mp4",
+  "520cda83-1d11-495a-bdc7-76e958b4c46d": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_520cda83-1d11-495a-bdc7-76e958b4c46d.mp4",
+  "c39b7ae0-1df3-46ee-b1c9-e487cbdbd900": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120847_c39b7ae0-1df3-46ee-b1c9-e487cbdbd900.mp4",
+  "4714920f-dc55-4ff0-803d-f782616d0bec": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121244_4714920f-dc55-4ff0-803d-f782616d0bec.mp4",
+  "8505254a-431a-4cd1-a05b-d5718d70297f": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_122037_8505254a-431a-4cd1-a05b-d5718d70297f.mp4",
+  "2afcb2b0-c506-4123-b955-81955a279c7c": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121903_2afcb2b0-c506-4123-b955-81955a279c7c.mp4",
+  "a902fb2e-7406-4f9e-b7fd-6b1be8884d60": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121856_a902fb2e-7406-4f9e-b7fd-6b1be8884d60.mp4",
+  "730454db-e9a9-4bfb-ac85-d6fdebf0226e": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121852_730454db-e9a9-4bfb-ac85-d6fdebf0226e.mp4",
+  "eb1a8506-727f-4ef6-a592-17e67006e2f0": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121850_eb1a8506-727f-4ef6-a592-17e67006e2f0.mp4",
+  "83098e59-8f9a-4302-abe5-dde8638fab18": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121848_83098e59-8f9a-4302-abe5-dde8638fab18.mp4",
+  "a1819bdd-e8e0-4bfe-a6dc-0ad8044fa0d7": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121847_a1819bdd-e8e0-4bfe-a6dc-0ad8044fa0d7.mp4",
+  "e25d79cc-6faf-43be-ab08-18891c3ca1a5": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121845_e25d79cc-6faf-43be-ab08-18891c3ca1a5.mp4",
+  "10973478-c8b2-4929-80da-29b3450443ed": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121843_10973478-c8b2-4929-80da-29b3450443ed.mp4",
+  "e1045cef-b2b8-40b8-80e8-3e5872b72668": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121840_e1045cef-b2b8-40b8-80e8-3e5872b72668.mp4",
+  "7fea45dc-34e0-4d96-9dc2-4d93b23fce51": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121838_7fea45dc-34e0-4d96-9dc2-4d93b23fce51.mp4",
+  "721d65fe-db13-40b4-85c2-6166da4d324c": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121837_721d65fe-db13-40b4-85c2-6166da4d324c.mp4",
+  "89ebfb4b-36ee-41c1-8ead-f799a4a7ccc8": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121834_89ebfb4b-36ee-41c1-8ead-f799a4a7ccc8.mp4",
+  "34d4796a-9748-4c9f-85ee-0eb655b77369": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121831_34d4796a-9748-4c9f-85ee-0eb655b77369.mp4",
+  "7379228d-20ba-417c-955f-065b98ff3050": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121654_7379228d-20ba-417c-955f-065b98ff3050.mp3",
+  "7c951112-0893-4439-a4a3-d86cea346d44": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121444_7c951112-0893-4439-a4a3-d86cea346d44.mp4"
  },
  "stage_overrides": {
   "Images": {
-   "status": "working"
+   "status": "done"
   },
   "Stills QC": {
-   "status": "working"
+   "status": "done"
   },
   "Video": {
+   "status": "done"
+  },
+  "Voice": {
+   "status": "blocked"
+  },
+  "Editor": {
    "status": "working"
   }
  },
  "needs": [
   {
-   "title": "Shot 01 finished: third try probably not needed",
-   "body": "The shot 01 resubmit came back at about 11:41 and plays in the Live studio. Tell the Showrunner whether to keep it or still make the calmer third try (16 credits).",
-   "where": "Answer in the Showrunner session"
-  },
-  {
-   "title": "Which Google AI plan do you have?",
-   "body": "The Showrunner is asking whether you have a Google AI plan, and which one.",
-   "where": "Answer in the Showrunner session"
+   "title": "Send Bex's voice",
+   "body": "Every other line is voiced. Voice & Lip Sync needs Sanana Bex's voice (your recording, or pick a Cantina banana bot) for his last 7 lines.",
+   "where": "Open session 4, Voice & Lip Sync"
   }
  ],
  "sheet_qc": {
@@ -148,9 +226,744 @@
   "67af44d9-6078-41f8-a81b-c02fa0540022": "/_blob/163fa2fab2875ed13b6b1cd8bee319bb",
   "d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e": "/_blob/0a95554e352971cf11e95d8647aa9d02",
   "1c072b87-8f69-49df-847f-f0b93891bcbb": "/_blob/25d0345e5e178c944ed137c1be4454d7",
-  "845e9b67-3249-481e-9437-da0a29271ac7": "/_blob/b4ee1acb2e414cf30f196b6b472fa9f3"
+  "845e9b67-3249-481e-9437-da0a29271ac7": "/_blob/b4ee1acb2e414cf30f196b6b472fa9f3",
+  "ba5af3df-0cdf-4f5b-9bfa-c52e6f05b3d3": "/_blob/fa4bd7d2f68eb02f53b95e73fff841ba",
+  "c97c4725-2300-494a-81ed-59d5e02f9ede": "/_blob/f54b0772bfe13e04485fbb92f664e239",
+  "86f96d48-109e-40e6-a6b9-f54ba3200338": "/_blob/20cdce06f96ebfcab55b976b065bc8dd",
+  "313b98db-1b97-488d-8def-c75172dc3e74": "/_blob/6facb75af2e6fe13be98cc8fd0f08811",
+  "60e3be51-7fdf-4943-bd0e-3718ed2a1feb": "/_blob/df5b0661e8b3c141139af744b826f1a3",
+  "85e4396b-d6de-4276-b8ce-81faccc1eb53": "/_blob/3666ea96de9e335f68df3044d90870aa",
+  "f0923073-b771-48da-ac13-8333026a63eb": "/_blob/fe3b498d8f92f90ca73acbde014d9eda",
+  "13c02567-0d84-4f99-977f-375de2d4843f": "/_blob/859714829161717d97142f376d565580",
+  "ce6a6f08-0810-4b1b-b04c-8a8c69cecdb2": "/_blob/dc47a22f89913c66f79c8a1fc506683f",
+  "225e1e8d-b706-4351-ae05-b04d153eca28": "/_blob/bbc2b64d7b9f471e797c0c38826e8fb2",
+  "9e8441b3-565e-451e-998f-b7b8fbebd3ff": "/_blob/7de5d6b2da2dd2dfaea2de133df6b9e7",
+  "2c50e043-df0b-4f44-8e0b-59b67503530f": "/_blob/5184c492783974575e9ca08b066957a4",
+  "5b212261-472e-42e8-b244-f3d3e4f4ec3e": "/_blob/6d92095d0ecd0ce3629f4af6c4726c6e",
+  "21caa4bf-ea62-48bd-8d5a-68e8c6f0b987": "/_blob/85d944be3ea8ecba1f2d43c0524241b9",
+  "66849c59-9904-42b1-a758-944965aae7e4": "/_blob/099c7cd41347cbb7cf816cef51366bf3",
+  "b0e94146-bc90-4aa1-9819-8c5365365552": "/_blob/786a86c9d0cfa8e5bc763878e8b0f61e",
+  "4e11a2c4-24f2-4b64-be0a-59ad4611e69b": "/_blob/5a07b8f040fe8fd1c58c60769b17aeb7",
+  "b8bc82c3-d911-4429-a626-79ff03bbb629": "/_blob/0614b27a7ab00a00d4d538203c2d59ba",
+  "82d00ffb-c2ee-4ea9-85ee-cba0224d438b": "/_blob/828b84c6e2ffde078480000414ed05b3",
+  "8738a8db-969c-4543-9e51-e65abd0ecfd3": "/_blob/55b957b8cf60f2cf801f4e65df3a3568",
+  "71fac035-190d-43e9-884a-aabc5a246b15": "/_blob/40d4530eb74ac7138721540607eb235b",
+  "f4a635e6-e430-43fd-826a-3cd043a7f562": "/_blob/f58370f0712b42094dfe369c4887f0f0",
+  "ed7a895e-fbc4-445d-b144-82d39e9e9649": "/_blob/f06304b26bda077245e935b641d3584b",
+  "ecb6d3a4-df91-45f2-ac48-cb7b4c68090d": "/_blob/9235305d40a7dec82e11eda46c0282ce",
+  "520cda83-1d11-495a-bdc7-76e958b4c46d": "/_blob/8f25f34373586c75ad89e6baa3786041",
+  "c39b7ae0-1df3-46ee-b1c9-e487cbdbd900": "/_blob/54828bab34ad91ccca0f254676f446de",
+  "8505254a-431a-4cd1-a05b-d5718d70297f": "/_blob/9080eafb4e2591072f6b2fc79710d5cf",
+  "2afcb2b0-c506-4123-b955-81955a279c7c": "/_blob/da2291c0fb5dff7a1022d691321bd9de",
+  "a902fb2e-7406-4f9e-b7fd-6b1be8884d60": "/_blob/8d598de8d1cc3d1f9695cbc928b77037",
+  "730454db-e9a9-4bfb-ac85-d6fdebf0226e": "/_blob/dedf656cc552942cada241fccb2e95c1",
+  "eb1a8506-727f-4ef6-a592-17e67006e2f0": "/_blob/9ed6fd041526840e0b6f94adfbb34f21",
+  "83098e59-8f9a-4302-abe5-dde8638fab18": "/_blob/9d35d2392cae90999736805defe6aaf3",
+  "a1819bdd-e8e0-4bfe-a6dc-0ad8044fa0d7": "/_blob/c23015acfa09bf59cf5baaf0a0607775",
+  "e25d79cc-6faf-43be-ab08-18891c3ca1a5": "/_blob/1039585ade0441c162c0b1617b241f43",
+  "10973478-c8b2-4929-80da-29b3450443ed": "/_blob/a35a41e3757d553a4549eb3a76c9fb01",
+  "e1045cef-b2b8-40b8-80e8-3e5872b72668": "/_blob/ef132231fbd09bc0eb4ae64c95cb4d9a",
+  "7fea45dc-34e0-4d96-9dc2-4d93b23fce51": "/_blob/935599ba4162b1a74a3a0d80aba55426",
+  "721d65fe-db13-40b4-85c2-6166da4d324c": "/_blob/27dbe302e215d94203a7415e534e4b43",
+  "89ebfb4b-36ee-41c1-8ead-f799a4a7ccc8": "/_blob/cdbe0c1445ead451254d691596c196c4",
+  "34d4796a-9748-4c9f-85ee-0eb655b77369": "/_blob/9b74022304cccd54fe4326401e0e0930",
+  "7c951112-0893-4439-a4a3-d86cea346d44": "/_blob/c6fa147df2cf9c100a0f4f06cd3fa02a",
+  "4714920f-dc55-4ff0-803d-f782616d0bec": "/_blob/f908fb0f6c6c88a97aa70afa6315ce25"
  },
  "generations": [
+  {
+   "id": "8505254a-431a-4cd1-a05b-d5718d70297f",
+   "type": "video",
+   "status": "completed",
+   "model": "voice_change_merge",
+   "prompt": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_122037_8505254a-431a-4cd1-a05b-d5718d70297f.mp4",
+   "created": 1797164437.806737
+  },
+  {
+   "id": "2afcb2b0-c506-4123-b955-81955a279c7c",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Medium close-up, external perspective of the small space pod floating near a larger spacecraft with the planet Jupiter and its swirling Great Red Spot clearly visible in the ba",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121903_2afcb2b0-c506-4123-b955-81955a279c7c.mp4",
+   "created": 1797164343.882404
+  },
+  {
+   "id": "a902fb2e-7406-4f9e-b7fd-6b1be8884d60",
+   "type": "video",
+   "status": "completed",
+   "model": "voice_change_merge",
+   "prompt": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121856_a902fb2e-7406-4f9e-b7fd-6b1be8884d60.mp4",
+   "created": 1797164336.027554
+  },
+  {
+   "id": "730454db-e9a9-4bfb-ac85-d6fdebf0226e",
+   "type": "video",
+   "status": "completed",
+   "model": "voice_change_merge",
+   "prompt": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121852_730454db-e9a9-4bfb-ac85-d6fdebf0226e.mp4",
+   "created": 1797164332.729236
+  },
+  {
+   "id": "eb1a8506-727f-4ef6-a592-17e67006e2f0",
+   "type": "video",
+   "status": "completed",
+   "model": "voice_change_merge",
+   "prompt": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121850_eb1a8506-727f-4ef6-a592-17e67006e2f0.mp4",
+   "created": 1797164330.13042
+  },
+  {
+   "id": "83098e59-8f9a-4302-abe5-dde8638fab18",
+   "type": "video",
+   "status": "completed",
+   "model": "voice_change_merge",
+   "prompt": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121848_83098e59-8f9a-4302-abe5-dde8638fab18.mp4",
+   "created": 1797164328.868609
+  },
+  {
+   "id": "a1819bdd-e8e0-4bfe-a6dc-0ad8044fa0d7",
+   "type": "video",
+   "status": "completed",
+   "model": "voice_change_merge",
+   "prompt": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121847_a1819bdd-e8e0-4bfe-a6dc-0ad8044fa0d7.mp4",
+   "created": 1797164327.471421
+  },
+  {
+   "id": "e25d79cc-6faf-43be-ab08-18891c3ca1a5",
+   "type": "video",
+   "status": "completed",
+   "model": "voice_change_merge",
+   "prompt": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121845_e25d79cc-6faf-43be-ab08-18891c3ca1a5.mp4",
+   "created": 1797164325.857975
+  },
+  {
+   "id": "10973478-c8b2-4929-80da-29b3450443ed",
+   "type": "video",
+   "status": "completed",
+   "model": "voice_change_merge",
+   "prompt": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121843_10973478-c8b2-4929-80da-29b3450443ed.mp4",
+   "created": 1797164323.165685
+  },
+  {
+   "id": "e1045cef-b2b8-40b8-80e8-3e5872b72668",
+   "type": "video",
+   "status": "completed",
+   "model": "voice_change_merge",
+   "prompt": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121840_e1045cef-b2b8-40b8-80e8-3e5872b72668.mp4",
+   "created": 1797164320.300895
+  },
+  {
+   "id": "7fea45dc-34e0-4d96-9dc2-4d93b23fce51",
+   "type": "video",
+   "status": "completed",
+   "model": "voice_change_merge",
+   "prompt": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121838_7fea45dc-34e0-4d96-9dc2-4d93b23fce51.mp4",
+   "created": 1797164318.934142
+  },
+  {
+   "id": "721d65fe-db13-40b4-85c2-6166da4d324c",
+   "type": "video",
+   "status": "completed",
+   "model": "voice_change_merge",
+   "prompt": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121837_721d65fe-db13-40b4-85c2-6166da4d324c.mp4",
+   "created": 1797164317.30276
+  },
+  {
+   "id": "89ebfb4b-36ee-41c1-8ead-f799a4a7ccc8",
+   "type": "video",
+   "status": "completed",
+   "model": "voice_change_merge",
+   "prompt": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121834_89ebfb4b-36ee-41c1-8ead-f799a4a7ccc8.mp4",
+   "created": 1797164314.063517
+  },
+  {
+   "id": "34d4796a-9748-4c9f-85ee-0eb655b77369",
+   "type": "video",
+   "status": "completed",
+   "model": "voice_change_merge",
+   "prompt": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121831_34d4796a-9748-4c9f-85ee-0eb655b77369.mp4",
+   "created": 1797164311.877541
+  },
+  {
+   "id": "7379228d-20ba-417c-955f-065b98ff3050",
+   "type": "audio",
+   "status": "completed",
+   "model": "elevenlabs_v4_turbo",
+   "prompt": "Cuh that's Jupiter. That's REALLY Jupiter.",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121654_7379228d-20ba-417c-955f-065b98ff3050.mp3",
+   "created": 1797164214.989037
+  },
+  {
+   "id": "7c951112-0893-4439-a4a3-d86cea346d44",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Steady, fast tracking shot shot from mid-torso level, following Piegengoo as he runs through a narrow, sci-fi spaceship corridor past a blinking black box recorder mounted on t",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121444_7c951112-0893-4439-a4a3-d86cea346d44.mp4",
+   "created": 1797164084.139606
+  },
+  {
+   "id": "c97c4725-2300-494a-81ed-59d5e02f9ede",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Slow push-in starting from a medium close-up to a tighter close-up on Oalgo's face and helmet. SUBJECT — Oalgo, a middle-aged man in a creased, cream-white space suit with blue",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121246_c97c4725-2300-494a-81ed-59d5e02f9ede.mp4",
+   "created": 1797163966.606187
+  },
+  {
+   "id": "86f96d48-109e-40e6-a6b9-f54ba3200338",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Starting inside a sterile, metallic sci-fi corridor looking down the length of the tunnel towards a giant circular vault door swinging wide open. SUBJECT — Countless ornate gol",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121245_86f96d48-109e-40e6-a6b9-f54ba3200338.mp4",
+   "created": 1797163965.032797
+  },
+  {
+   "id": "4714920f-dc55-4ff0-803d-f782616d0bec",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Close-up shot, tightly framed on a pigeon with human-like lips in a white astronaut suit holding a smartphone directly facing the camera. The shot retains the same composition ",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121244_4714920f-dc55-4ff0-803d-f782616d0bec.mp4",
+   "created": 1797163964.54264
+  },
+  {
+   "id": "313b98db-1b97-488d-8def-c75172dc3e74",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Slow, steady lateral push along the curved surface of the hull, capturing an expanding array of ornate keys with sleeping faces embedded into the metal. The spacecraft's hull r",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_121244_313b98db-1b97-488d-8def-c75172dc3e74.mp4",
+   "created": 1797163964.031041
+  },
+  {
+   "id": "9f0fedb3-c200-4d05-b6c0-7e65ba1a612c",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference images in order: 1) Piegengoo's character sheet: match his rock-pigeon head, orange-red side eyes, glossy pink lips, athletic build and white suit exactly, EXCEPT the chest patch. 2) Oalgo's sheet, used ONLY fo",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120929_9f0fedb3-c200-4d05-b6c0-7e65ba1a612c.png",
+   "created": 1797163769.65781
+  },
+  {
+   "id": "60e3be51-7fdf-4943-bd0e-3718ed2a1feb",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Medium close-up of the space pod mid-exit from the space station, angled slightly upward and showing the detailed surface of Jupiter dominating the background. SUBJECT — Bex, a",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120921_60e3be51-7fdf-4943-bd0e-3718ed2a1feb.mp4",
+   "created": 1797163761.74159
+  },
+  {
+   "id": "85e4396b-d6de-4276-b8ce-81faccc1eb53",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Extreme close-up; Oalgo's face and upper torso fill the frame; tight framing on the recorder device pressed against his cheek. SUBJECT — Oalgo, middle-aged male astronaut; bald",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120918_85e4396b-d6de-4276-b8ce-81faccc1eb53.mp4",
+   "created": 1797163758.061973
+  },
+  {
+   "id": "f0923073-b771-48da-ac13-8333026a63eb",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Extreme close-up, framing Oalgo's entire face tightly with the top and sides of his head almost filling the frame; camera slightly below eye level to emphasize his serious and ",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120917_f0923073-b771-48da-ac13-8333026a63eb.mp4",
+   "created": 1797163757.851752
+  },
+  {
+   "id": "13c02567-0d84-4f99-977f-375de2d4843f",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Starting composition: Medium close-up on Oalgo from slightly below eye level to capture his sudden jolt and expression of shock and betrayal. The swarm of flying keys with scre",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120917_13c02567-0d84-4f99-977f-375de2d4843f.mp4",
+   "created": 1797163757.298248
+  },
+  {
+   "id": "ce6a6f08-0810-4b1b-b04c-8a8c69cecdb2",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Starting composition: Close-up, frontal medium shot of Oalgo sprinting down a narrow, metallic spaceship corridor filled with floating humming and jingling keys with small scre",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120917_ce6a6f08-0810-4b1b-b04c-8a8c69cecdb2.mp4",
+   "created": 1797163757.258306
+  },
+  {
+   "id": "225e1e8d-b706-4351-ae05-b04d153eca28",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Static wide-angle shot focusing on the foremost ornate mirror reflecting a screaming face. The frame begins identical to the original image but evolves as the primary face lung",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120917_225e1e8d-b706-4351-ae05-b04d153eca28.mp4",
+   "created": 1797163757.170241
+  },
+  {
+   "id": "9e8441b3-565e-451e-998f-b7b8fbebd3ff",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Start from the exact framing of the initial full shot showing Oalgo holding the banner. Gradually push in slowly over about 3 seconds from full shot to medium shot focusing on ",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120916_9e8441b3-565e-451e-998f-b7b8fbebd3ff.mp4",
+   "created": 1797163756.790226
+  },
+  {
+   "id": "2c50e043-df0b-4f44-8e0b-59b67503530f",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Extreme close-up of Bex's face, maintaining original angle and framing from the provided image. SUBJECT — Bex, humanoid banana character with realistic banana skin texture, fur",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120916_2c50e043-df0b-4f44-8e0b-59b67503530f.mp4",
+   "created": 1797163756.74812
+  },
+  {
+   "id": "5b212261-472e-42e8-b244-f3d3e4f4ec3e",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Medium close-up from behind and slightly to the left of Bex, capturing his full upper body and the large circular metallic hatch with detailed textures; right half of the frame",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120916_5b212261-472e-42e8-b244-f3d3e4f4ec3e.mp4",
+   "created": 1797163756.608134
+  },
+  {
+   "id": "21caa4bf-ea62-48bd-8d5a-68e8c6f0b987",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Medium close-up, steady frame starting from the original composition, focusing on Piegengoo, the humanoid pigeon astronaut, with a blurred figure in a spacesuit standing in the",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120916_21caa4bf-ea62-48bd-8d5a-68e8c6f0b987.mp4",
+   "created": 1797163756.550932
+  },
+  {
+   "id": "66849c59-9904-42b1-a758-944965aae7e4",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Close-up, steady shot maintaining original composition. The camera frames the pigeon-headed astronaut from chest upwards, focusing sharply on both the character's face and the ",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120849_66849c59-9904-42b1-a758-944965aae7e4.mp4",
+   "created": 1797163729.378394
+  },
+  {
+   "id": "b0e94146-bc90-4aa1-9819-8c5365365552",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "SHOT — Wide medium shot from behind the two characters, capturing them fully in frame from the back standing in front of a massive round window showing Jupiter in sharp, vibrant detail. SUBJECT — Two characters in identi",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120849_b0e94146-bc90-4aa1-9819-8c5365365552.mp4",
+   "created": 1797163729.228885
+  },
+  {
+   "id": "4e11a2c4-24f2-4b64-be0a-59ad4611e69b",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No music. SHOT — Medium close-up shot from slightly below eye level, capturing Kid Oalgo from chest up with space above his head to the starry sky. SUBJECT — Kid Oalgo, wearing the same well-worn dark red h",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_4e11a2c4-24f2-4b64-be0a-59ad4611e69b.mp4",
+   "created": 1797163728.97827
+  },
+  {
+   "id": "b8bc82c3-d911-4429-a626-79ff03bbb629",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Wide slow tracking shot from a side angle capturing the spaceship gliding across the massive turbulent clouds and storms of Jupiter, showing intricate swirling patterns and the",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_b8bc82c3-d911-4429-a626-79ff03bbb629.mp4",
+   "created": 1797163728.785593
+  },
+  {
+   "id": "82d00ffb-c2ee-4ea9-85ee-cba0224d438b",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Medium close-up starting wide to capture Kid Oalgo sitting cross-legged on the rooftop, telescope beside him, then a gentle slow push-in focusing tighter on him. SUBJECT — Kid ",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_82d00ffb-c2ee-4ea9-85ee-cba0224d438b.mp4",
+   "created": 1797163728.533505
+  },
+  {
+   "id": "8738a8db-969c-4543-9e51-e65abd0ecfd3",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Steady fast tracking shot from behind Piegengoo, moving backward as he runs at full speed through a curved spaceship corridor. SUBJECT — Piegengoo, a humanoid pigeon with detai",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_8738a8db-969c-4543-9e51-e65abd0ecfd3.mp4",
+   "created": 1797163728.48789
+  },
+  {
+   "id": "71fac035-190d-43e9-884a-aabc5a246b15",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Medium close-up tracking from the right side, focusing exactly on Bex's upper body and the red panel beside the door. Camera steady with slight forward dolly movement to keep B",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_71fac035-190d-43e9-884a-aabc5a246b15.mp4",
+   "created": 1797163728.335954
+  },
+  {
+   "id": "f4a635e6-e430-43fd-826a-3cd043a7f562",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Medium close-up from slightly left of Bex, slightly tilted angle capturing him reclining fully in his seat, window with Jupiter planet visible in the background. The frame exac",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_f4a635e6-e430-43fd-826a-3cd043a7f562.mp4",
+   "created": 1797163728.301171
+  },
+  {
+   "id": "ed7a895e-fbc4-445d-b144-82d39e9e9649",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Close-up inside the space capsule cockpit, focusing tightly on Oalgo seated at the controls. The camera maintains his exact position, framing his joyful face near the illuminat",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_ed7a895e-fbc4-445d-b144-82d39e9e9649.mp4",
+   "created": 1797163728.166388
+  },
+  {
+   "id": "ecb6d3a4-df91-45f2-ac48-cb7b4c68090d",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No music. SHOT — Medium close-up shot framed tightly on Bex, the banana-headed astronaut, leaning towards the crack in the heavy metallic door where the ornate silent key is lodged. The key glows faintly wi",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_ecb6d3a4-df91-45f2-ac48-cb7b4c68090d.mp4",
+   "created": 1797163728.087213
+  },
+  {
+   "id": "520cda83-1d11-495a-bdc7-76e958b4c46d",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "No subtitles. No captions. No music. SHOT — Medium low-angle shot framing three kids from waist up, centered, standing close together beneath a street light at night. SUBJECT — Three kids in casual hoodies and jeans: lef",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120848_520cda83-1d11-495a-bdc7-76e958b4c46d.mp4",
+   "created": 1797163728.068469
+  },
+  {
+   "id": "c39b7ae0-1df3-46ee-b1c9-e487cbdbd900",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "SHOT — Medium full shot, steady cam at eye level, following Oalgo walking forward along the metal platform as Bex stands to the side. SUBJECT — Oalgo: Large physique, bald, wearing a slightly worn white astronaut suit wi",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120847_c39b7ae0-1df3-46ee-b1c9-e487cbdbd900.mp4",
+   "created": 1797163727.990671
+  },
+  {
+   "id": "547487be-7048-482b-a580-b71ff68c6318",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference images in order: 1) Oalgo's character sheet: match his face, head, body proportions and white JUPITER ONE suit exactly; do not exaggerate his body. 2) Kid Oalgo reference: the homemade helmet he holds is THE SA",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120513_547487be-7048-482b-a580-b71ff68c6318.png",
+   "created": 1797163513.567925
+  },
+  {
+   "id": "9bd2173a-2b65-4c83-bb84-2bfb9c85902b",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Keys reference: slim antique brass skeleton keys, each with a tiny skin-toned Oalgo face in its small round bow. Vertical 9:16 cinematic exterior still. The white hull of a spaceship in deep space, Jupit",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120513_9bd2173a-2b65-4c83-bb84-2bfb9c85902b.png",
+   "created": 1797163513.203207
+  },
+  {
+   "id": "a510e458-3a63-4612-91b9-6174730fa3f2",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference images in order: 1) Piegengoo's character sheet: match his rock-pigeon head, orange-red side eye, glossy pink human lips and white suit exactly, EXCEPT the chest patch. 2) The Cantina app screenshot: the phone ",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120512_a510e458-3a63-4612-91b9-6174730fa3f2.png",
+   "created": 1797163512.89972
+  },
+  {
+   "id": "55234d90-1efd-44da-be56-4c97897b51a1",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Keys reference: slim antique brass skeleton keys, each with a tiny skin-toned Oalgo face in its small round bow, and the white padded corridor. Vertical 9:16 cinematic wide still. A huge round outer airl",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_120512_55234d90-1efd-44da-be56-4c97897b51a1.png",
+   "created": 1797163512.552139
+  },
+  {
+   "id": "ce742d94-f2f7-4ff8-a357-d26fe01716f7",
+   "type": "audio",
+   "status": "completed",
+   "model": "elevenlabs_v4_turbo",
+   "prompt": "I was nine. I picked a planet.",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114749_ce742d94-f2f7-4ff8-a357-d26fe01716f7.mp3",
+   "created": 1797162469.579737
+  },
+  {
+   "id": "4418bea3-1e59-4c56-bca4-5778d5d1355e",
+   "type": "audio",
+   "status": "completed",
+   "model": "elevenlabs_v4_turbo",
+   "prompt": "They laughed. I kept looking up.",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114749_4418bea3-1e59-4c56-bca4-5778d5d1355e.mp3",
+   "created": 1797162469.446589
+  },
+  {
+   "id": "b2e945d4-7ca7-4e75-9e45-d2fbe1a3f91e",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference images in order: 1) Oalgo's character sheet: match his face, head, body proportions and white JUPITER ONE suit exactly; do not exaggerate his body. 2) The \"Made with cantina\" banner: reproduce it exactly, the s",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114715_b2e945d4-7ca7-4e75-9e45-d2fbe1a3f91e.png",
+   "created": 1797162435.956298
+  },
+  {
+   "id": "fa906130-2b4f-4442-aa3d-770a58262984",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Oalgo's character sheet: match his face exactly. Vertical 9:16 cinematic extreme close-up still. Oalgo's eyes and mouth fill the upper two-thirds of the frame, inches from a rugged orange black box recor",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114715_fa906130-2b4f-4442-aa3d-770a58262984.png",
+   "created": 1797162435.600037
+  },
+  {
+   "id": "a76d3f39-6fe2-4133-a903-23e6bcd3f428",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference images in order: 1) Keys reference: slim antique brass skeleton keys, each with a tiny skin-toned face in its small round ornate bow. 2) The face inside every key. Vertical 9:16 extreme close-up still. The fram",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114715_a76d3f39-6fe2-4133-a903-23e6bcd3f428.png",
+   "created": 1797162435.395839
+  },
+  {
+   "id": "8e3f591b-c9ec-4059-b55b-d439a4becf4d",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference images in order: 1) Oalgo's character sheet: match his face, head and body proportions exactly; do not exaggerate his body. 2) Keys reference: slim antique brass skeleton keys with a tiny skin-toned Oalgo face ",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114703_8e3f591b-c9ec-4059-b55b-d439a4becf4d.png",
+   "created": 1797162423.084981
+  },
+  {
+   "id": "52345d9b-9ed2-43c8-9010-baf5443b0602",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Bex's character sheet: match his half-peeled banana head, smug face and white JUPITER ONE suit exactly. Vertical 9:16 cinematic still. A small white escape pod blasts away from a larger white spaceship, ",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114702_52345d9b-9ed2-43c8-9010-baf5443b0602.png",
+   "created": 1797162422.648855
+  },
+  {
+   "id": "9c44902d-89bd-4ab7-bd52-8cf3b6a67b12",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Keys reference: slim antique brass skeleton keys, each with a tiny skin-toned Oalgo face in its small round bow, and the white padded corridor. Vertical 9:16 cinematic wide still. A huge round outer airl",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114702_9c44902d-89bd-4ab7-bd52-8cf3b6a67b12.png",
+   "created": 1797162422.276233
+  },
+  {
+   "id": "7a5df923-c65c-4936-8e01-e14a8444232f",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Bex's character sheet: match his half-peeled banana head, smug face, tall thin build and white JUPITER ONE suit exactly. Vertical 9:16 cinematic medium still. Bex stands on the floor beside a huge round ",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114702_7a5df923-c65c-4936-8e01-e14a8444232f.png",
+   "created": 1797162422.09887
+  },
+  {
+   "id": "7eb3e9b7-575e-4bec-8adb-fb795010b89a",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference images in order: 1) Piegengoo's character sheet: match his rock-pigeon head, orange-red side eyes, glossy pink lips, athletic build and white suit exactly. 2) Bex's character sheet, for the silhouette in the ba",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114700_7eb3e9b7-575e-4bec-8adb-fb795010b89a.png",
+   "created": 1797162420.817543
+  },
+  {
+   "id": "df039f15-b1ae-4c5e-af89-0ac1881d1ced",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference images in order: 1) Bex's character sheet: match his half-peeled banana head, smug face and white JUPITER ONE suit exactly. 2) Keys reference: slim antique brass skeleton keys, each with a tiny skin-toned Oalgo",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114700_df039f15-b1ae-4c5e-af89-0ac1881d1ced.png",
+   "created": 1797162420.488904
+  },
+  {
+   "id": "d18fcaa7-490d-46b7-8e7c-495fe101ff3e",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Keys reference: slim antique brass skeleton keys, each with a tiny skin-toned Oalgo face in its small round bow. Vertical 9:16 cinematic exterior still. The white hull of a spaceship in deep space, Jupit",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114700_d18fcaa7-490d-46b7-8e7c-495fe101ff3e.png",
+   "created": 1797162420.22675
+  },
+  {
+   "id": "07ce0df2-bfd4-41b3-b5ae-8101addcdf5d",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Oalgo's character sheet: match his face, head, body proportions and white JUPITER ONE suit exactly; do not exaggerate his body. Vertical 9:16 cinematic close-up still. Oalgo is cornered in a red-lit spac",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114659_07ce0df2-bfd4-41b3-b5ae-8101addcdf5d.png",
+   "created": 1797162419.795869
+  },
+  {
+   "id": "fa525d1d-eef4-47b0-b6a4-bbc8402f710e",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Piegengoo's character sheet: match his rock-pigeon head, orange-red side eyes, glossy pink lips, athletic build and white JUPITER ONE suit exactly. Vertical 9:16 cinematic handheld still. Piegengoo runs ",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114659_fa525d1d-eef4-47b0-b6a4-bbc8402f710e.png",
+   "created": 1797162419.602953
+  },
+  {
+   "id": "c4f12fa5-c771-4419-9b8b-cd8600512b29",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Bex's character sheet: match his half-peeled banana head, smug face, tall thin build and white JUPITER ONE suit exactly. Vertical 9:16 cinematic low-angle still. Bex stands on the floor and grips the big",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114659_c4f12fa5-c771-4419-9b8b-cd8600512b29.png",
+   "created": 1797162419.040188
+  },
+  {
+   "id": "6a726574-bce0-4dc3-91a4-2a63e2c8855b",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference images in order: 1) Oalgo's character sheet: match his face, head, body proportions and white JUPITER ONE suit exactly; do not exaggerate his body. 2) Keys reference: slim antique brass skeleton keys with a tin",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114658_6a726574-bce0-4dc3-91a4-2a63e2c8855b.png",
+   "created": 1797162418.681766
+  },
+  {
+   "id": "bd191f88-ad81-4f81-bb9a-82e4d496d3a1",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Bex's character sheet: match his half-peeled banana head and smug face exactly. Vertical 9:16 cinematic extreme close-up still at night. Bex's banana face in cold blue light, a slow, evil smile spreading",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114658_bd191f88-ad81-4f81-bb9a-82e4d496d3a1.png",
+   "created": 1797162418.460204
+  },
+  {
+   "id": "590d82da-0b20-401b-93cd-5deaa8631b6d",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference images in order: 1) Oalgo's character sheet: match his face, head, body proportions and white JUPITER ONE suit exactly; do not exaggerate his body. 2) Bex's character sheet: match his half-peeled banana head, s",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114618_590d82da-0b20-401b-93cd-5deaa8631b6d.png",
+   "created": 1797162378.847473
+  },
+  {
+   "id": "2bcd0251-d8b6-4067-9cad-3f08fb60a8fb",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Vertical 9:16 cinematic film still at night. In a front yard under a streetlight, three neighborhood kids, about 10 years old in ordinary hoodies and t-shirts, faces turned upward and partly in shadow, laugh and point up",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114618_2bcd0251-d8b6-4067-9cad-3f08fb60a8fb.png",
+   "created": 1797162378.505924
+  },
+  {
+   "id": "a8ea8e2c-132a-4277-9692-a18d6f695611",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Kid Oalgo reference: match this 9-year-old boy exactly: very round puffy face, short buzzed hair, faded red hoodie; a young child of about 9, smooth youthful skin, childlike proportions, softer wider eye",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114617_a8ea8e2c-132a-4277-9692-a18d6f695611.png",
+   "created": 1797162377.900956
+  },
+  {
+   "id": "d42772fb-8bbb-41a0-8d6c-ab54ac3f603f",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference images in order: 1) Oalgo's character sheet: match his bald head, body proportions and white JUPITER ONE suit exactly; do not exaggerate his body. 2) Piegengoo's character sheet: match his pigeon head, athletic",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114617_d42772fb-8bbb-41a0-8d6c-ab54ac3f603f.png",
+   "created": 1797162377.414298
+  },
+  {
+   "id": "6813a52f-bf63-4ec2-8e36-e04bc3ad4424",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference images in order: 1) Piegengoo's character sheet: match his realistic rock-pigeon head, round orange-red side eyes, short grey beak, full glossy pink human lips, iridescent neck, athletic build and white JUPITER",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114617_6813a52f-bf63-4ec2-8e36-e04bc3ad4424.png",
+   "created": 1797162377.24751
+  },
+  {
+   "id": "a78a3ff0-1626-41d9-bee2-d2d347af3290",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Oalgo's character sheet: match his face, head, body proportions and white JUPITER ONE suit exactly; do not exaggerate his body. Vertical 9:16 cinematic profile close-up still. Oalgo stands at a large rou",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114616_a78a3ff0-1626-41d9-bee2-d2d347af3290.png",
+   "created": 1797162376.93805
+  },
+  {
+   "id": "8656b721-3df3-45c8-945c-f4e0511de102",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Oalgo's character sheet: match his face, head, body proportions and white JUPITER ONE suit exactly; do not exaggerate his body. Vertical 9:16 cinematic close-up still. Inside a spaceship cockpit during l",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114616_8656b721-3df3-45c8-945c-f4e0511de102.png",
+   "created": 1797162376.510025
+  },
+  {
+   "id": "7fe6a6ba-51c2-4bc4-b8b9-17482aa5f526",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Kid Oalgo reference: match this 9-year-old boy exactly: very round puffy face, short buzzed hair, faded red hoodie, jeans; a young child of about 9, smooth youthful skin, childlike proportions, softer wi",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114616_7fe6a6ba-51c2-4bc4-b8b9-17482aa5f526.png",
+   "created": 1797162376.09095
+  },
+  {
+   "id": "2086cdc8-dde3-4565-aad1-04a38dc0ffad",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference images in order: 1) Piegengoo's character sheet: match his rock-pigeon head, orange-red side eye, short grey beak, glossy pink human lips and white suit exactly. 2) The Cantina app screenshot: the phone screen ",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114614_2086cdc8-dde3-4565-aad1-04a38dc0ffad.png",
+   "created": 1797162374.736035
+  },
+  {
+   "id": "4e30a62c-4baa-40c0-af9d-fa7f7325dd1f",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference image: Bex's character sheet: match his half-peeled banana head, smug face, tall thin build and white JUPITER ONE suit exactly. Vertical 9:16 cinematic medium still. Bex leans back in the co-pilot seat, gloved ",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114614_4e30a62c-4baa-40c0-af9d-fa7f7325dd1f.png",
+   "created": 1797162374.435028
+  },
+  {
+   "id": "73b2ba32-381a-4a51-82bb-e6a36410d625",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Reference images in order: 1) Piegengoo's character sheet: match his rock-pigeon head, orange-red side eye, glossy pink human lips and white suit exactly. 2) The Cantina app screenshot: the phone screen must show exactly",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114614_73b2ba32-381a-4a51-82bb-e6a36410d625.png",
+   "created": 1797162374.004692
+  },
+  {
+   "id": "c9776b53-6c7a-43c3-b963-afa1d72b29ef",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Vertical 9:16 cinematic space still. A small white spacecraft with one round orange mission emblem (a small rocket, no rings, no Saturn) glides in front of the enormous banded disc of Jupiter, which fills most of the fra",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114613_c9776b53-6c7a-43c3-b963-afa1d72b29ef.png",
+   "created": 1797162373.622705
+  },
+  {
+   "id": "ba5af3df-0cdf-4f5b-9bfa-c52e6f05b3d3",
+   "type": "video",
+   "status": "completed",
+   "model": "voice_change_merge",
+   "prompt": "",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_114526_ba5af3df-0cdf-4f5b-9bfa-c52e6f05b3d3.mp4",
+   "created": 1797162326.61367
+  },
   {
    "id": "845e9b67-3249-481e-9437-da0a29271ac7",
    "type": "video",

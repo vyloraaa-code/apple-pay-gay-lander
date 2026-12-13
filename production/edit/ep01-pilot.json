@@ -33,17 +33,17 @@
       "id": "S01",
       "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_110446_845e9b67-3249-481e-9437-da0a29271ac7.mp4",
       "in": 0.0,
-      "out": 2.34,
+      "out": 2.4,
       "text": "Help! The keys are chasing me!",
       "speech": [
         [
           0.0,
-          0.3,
+          0.32,
           "Help!"
         ],
         [
           0.72,
-          2.1,
+          2.3,
           "The keys are chasing me!"
         ]
       ],
@@ -57,8 +57,11 @@
       ],
       "look": "red_alert",
       "zoom": 1.12,
-      "_note": "Veo 845e9b67 (supersedes c92532ae). cuts.py: speech 0.00-0.24 + 0.72-2.04 -> trim 0.00-2.34. Same scene as S03, so same red_alert look; static 1.12 punch-in (wide shot).",
-      "_audio_todo": "original Veo voice until Voice redoes the Oalgo swap from stems/ep01_s01_845e9b67_0-3s_norm.wav; then add \"audio\": {\"path\": \"../voice/<swap>.wav\", \"offset\": 0.0}"
+      "_note": "Veo 845e9b67, QC window IN 0.00 / OUT 2.00-2.70; using 2.40 (speech ends ~2.05 + 0.35 reaction). Oalgo voice swap from Voice (3d0de7c). HELP! on the 0.00-0.32 bark per QC.",
+      "audio": {
+        "path": "../voice/ep01_s01_845e9b67_oalgo_vc.wav",
+        "offset": 0.0
+      }
     },
     {
       "id": "S03",

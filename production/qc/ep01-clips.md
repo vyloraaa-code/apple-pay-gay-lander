@@ -79,3 +79,79 @@ Method: full-resolution frames at several points in time, side by side and cropp
 
 **Recommended trim: 0.0–1.5 s** (the sharp face, the lens hit, then about 1 s of swarm under the chant). **VERDICT: PASS**, with the Editor's red grade.
 **User approval (2026-12-13):** the user approved clip 1c072b87. QC's verdict and trim stand: **in 0.00 s, out 1.50 s** (1.70 s at most). From frame 0 it's fast, with no static hold or whip, and no text or logos. The set is the white padded corridor with red beacons, and only the Keys fly, which is correct under the normal-gravity rule.
+
+---
+
+## Shot 01 final pilot clip: 845e9b67 (veo3_1, 4 s, start_image 5338b6f4), 2026-12-13. Replaces c92532ae; c3e7f13e is gone.
+**Technical:** 720×1280, 24 fps, 4.0 s. No text or logos ✅.
+**Whisper:**
+- small.en, full clip: `[0.00–2.00] "The keys are chasing me!"`.
+- small.en on the 0–1 s head: `"Help the key."` ("Help" at 0.00–0.34, confidence 0.17).
+- base.en, full clip: `[0.00–1.94] "help the keys are chasing me."` ("help" 0.00–0.32 at 0.31 · the 0.32 · keys 0.76 · are 0.96 · chasing 1.22 · me 1.52–1.94, the last four at 0.95–1.00).
+- Audio levels: a loud burst at 0.00–0.32 s ("Help!"), a dip, then speech at about 1.1–2.6 s, then quiet.
+
+| Check | Result | Findings |
+|---|---|---|
+| **The line starts ≤ 0.5 s** | ✅ | "Help!" starts at **0.00 s**. |
+| **Word accuracy** | ✅ (soft note) | All 6 words are present in script order. "keys are chasing me" is very clear (0.95–1.00). **"Help!" is a short shouted bark**, so whisper's confidence on it is low (0.17–0.31) and small.en drops it on the full pass, but both models catch it. Readability is backed by the on-screen hook text and the one-word captions ("HELP!"). Recheck it after the voice swap. |
+| **Speech window for cuts.py** | — | **Speech 0.00–2.60 s** (the words end at about 1.94–2.0 s by whisper, with energy tailing to about 2.6 s). |
+| **Oalgo matches 4963a161** | ✅ | The egg dome, inflated cheeks, pouting lip and tan skin in every frame, with no drift. Patch: the orange master design, no rings, no NASA ✅. Blue ring, two-button box, gloves ✅. |
+| **Normal gravity** | ✅ | He runs on the deck, with his boots landing stride after stride. Only the keys fly. |
+| **Set** | ✅ | The white padded corridor with red beacons, matching the still and shot 03. |
+| **Watermark band** | ✅ | Only his knees and boots pass behind the banner. His face stays at about 10–35% of the height. |
+| Keys | ✅ | Brass keys swirl all around him the whole time, so the swarm never thins out (that was the problem in the old c92532ae). |
+
+**Recommended trim: IN 0.00 s, OUT 2.70 s.** That's the full line plus a breath. Cut at 2.0 s instead if the Editor wants a snappier pace; it ends right on "me!".
+**VERDICT: PASS.**
+
+---
+
+# FULL EP01 CLIPS, batch 1 (22 Veo clips, all 720×1280, 24 fps, 4 s), 2026-12-13
+Method: frames at 3 fps with the band drawn, mouth crops where lip sync was in doubt, whisper small.en word timestamps (base.en as a second opinion on doubtful lines), and audio levels over time.
+
+| Shot | Job ID | Heard (whisper) | Line start | Result | Trim IN–OUT (s) | Notes |
+|---|---|---|---|---|---|---|
+| 02 | 8738a8db | "Ka! Who opened the door?" (Cuh) | 0.00 | ✅ | 0.00–1.70 | Piegengoo running at the camera, on model. |
+| 05 | 82d00ffb | (silent; junk tokens) | — | ✅ | 0.00–2.00 | Kid at the telescope ✅. **Mute the clip audio:** there's an unexplained sound burst at about 2.0–2.5 s. The adult voice-over goes on top. |
+| 06 | 520cda83 | "Jupiter? You can't even ride a bike!" ✅ exact | 0.00 | ✅ | 0.00–2.90 | The kids laugh and point. Composition shifts after about 3.3 s, so stay before that. |
+| 07 | 4e11a2c4 | (silent) ✅ | — | ✅ | 0.00–2.20 | Kid wipes a tear and looks up. Voice-over on top. |
+| 08 | c39b7ae0 | "We're going for launch, Captain, bro." (go) | **1.34** | ✅ (late start) | 1.20–3.00 | Oalgo and Bex walking on the gantry, on model. The line is late, so the trim starts it. |
+| 09 | ed7a895e | "Hahahaha! Told ya all I'd make it!" | 1.54 (laugh first) | ✅ | 1.30–3.80 | Oalgo laughing at liftoff ✅. A single voice (his laugh plus the line). |
+| 10 | 66849c59 | "Cuh smile! I'm filming this on Cantina." ✅ | 0.00 | ✅ | 0.00–3.50 | **AD (a):** the app screen stays steady and readable throughout, and Piegengoo's lips sync. |
+| 12 | f4a635e6 | "Jupiter here we come. History bro!" ✅ exact | 0.00 | ✅ | 0.00–3.20 | Bex lounging. |
+| 13 | b8bc82c3 | "That's Jupiter, that's really Jupiter." | 0.00 | ✅ (soft) | 0.00–2.90 | The ship at Jupiter, a voice-over. *Soft:* the "Cuh" is missing or unheard, so add it in the voice swap if possible. |
+| 15 | b0e94146 | "Cool, I'm proud of you, Far." (Cuh… fr) | 0.00 | ✅ | 0.00–1.90 | Hand on the shoulder at the window ✅. |
+| 16 | 71fac035 | "Nobody unlocks this door, bro." ✅ exact | **1.68** | ✅ (late start) | 1.50–3.60 | Bex at the red panel. |
+| 18 | ecb6d3a4 | "Open it in Earth's mind, bro?" (and Earth's mine) | 0.00 | ✅ | 0.00–2.90 | The Earth hologram and the key are visible. |
+| 19 | 2c50e043 | "A deal, bro. A debt." | 0.60 | ✅ (trim) | 0.50–1.60 | "Deal bro" is at about 0.6–1.1 s. A **stray second mumble at about 2.6–3.1 s ("a debt")** sits outside the trim. |
+| 20 | 21caa4bf | "Come back what you doing?" (Cuh Bex) | 0.00 | ✅ (trim) | 0.00–2.50 | **The phone vanishes at about 3.4 s**, so don't go past 2.5. |
+| 21 | 5b212261 | "Nothing personal, bro." ✅ exact | **1.16** | ✅ (late start) | 1.00–2.70 | Bex pulling the lever. |
+| 23 | 13c02567 | "Bex, what did you do?!" ✅ exact | 0.94 | ✅ | 0.80–3.50 | Oalgo jolts in the bunk with keys flying, on model. |
+| **24** | 60e3be51 | small.en: "Enjoy, Slingzilly shooting, Jupiter bro!" · base.en: "Enjoying the silly suits and be better bro." | ~0.9–1.3 | ⚠️ **AUDIO FAIL / visual PASS** | 0.80–3.70 | The picture is good: Bex waves from the pod as it blasts away. But **the line is garbled** under a constant thruster roar (−24 dB the whole time), and neither model gets "Enjoy Jupiter bro". **Fix without a retake:** Bex's face is tiny in the porthole, so lip sync isn't visible. The **Voice stage makes a clean "Enjoy Jupiter bro."** in Bex's voice and the **Editor replaces the clip dialogue**, keeping the thruster SFX lower. |
+| 25 | ce6a6f08 | "Bijengo run!" (Piegengoo RUN!) | 0.00 | ✅ | 0.00–1.60 | The loop: Oalgo running, like 01. Single voice ✅. |
+| 27a | 85e4396b | "If anyone finds this black box..." ✅ exact | 0.00 | ✅ | 0.00–2.30 | Oalgo at the recorder, on model. |
+| 27b | f0923073 | "It was Bex." ✅ exact | 0.00 | ✅ | 0.00–1.40 | Mouth crops: his lips open and move at about 0.25–0.75 s, in sync with the line ✅. After about 1.0 s his hand goes to his chin ("pensive"), so **cut by 1.4 s** and it reads as a grim whisper into the recorder. |
+| **28** | 225e1e8d | (one junk "You" at 1.96) | — | ✅ (**short trim**) | **0.00–1.25** | 0–1.25 s: brass keys screaming silently, on model ✅. **At about 1.33 s the image glitches into static, and from about 1.67 s it morphs into an off-model giant egg-head**, while loud audio (possible voices) starts at about 1.2 s. Cut at 1.25 s and go straight into the Editor's static and "RECORDING ENDS". The Video Creator's ≤2.0 s is too long, since the glitch and egg-head are visible by 1.33–1.67 s. Mute the clip audio; the chant goes on top. |
+| **29** | 9e8441b3 | "Part two, download Cantina." ✅ | 0.00 | ✅ (trim) | 0.00–3.20 | **The ending ad:** Oalgo with the "Made with cantina" banner in both hands, Jupiter behind, a push-in, and the banner readable and above the band ✅. **At about 3.3 s he drops the banner and a NASA logo appears on his chest. Never go past 3.2 s.** |
+
+**Batch: 21 PASS (with trims), 1 audio-fix (24).** None need a video retake.
+Shots with **late starts (08, 16, 21; 09 laughs first)** are fine because the trims start the line. The Writer's "≤0.5 s" cue was missed on these, but trimming costs nothing.
+**Ledger:** the EP01 clips are logged under the "ep01" stage (Video Creator, 432 so far) ✅.
+Still to come: clips 11, 14, 17, 22 and 26.
+
+## Last 5 clips, 2026-12-13
+| Shot | Job ID | Heard (whisper) | Result | Trim IN–OUT | Notes |
+|---|---|---|---|---|---|
+| 11 | 4714920f | "Download Cantina." ✅ (the §4b-B line) | ✅ | 0.00–2.00 | AD (b): the app screen is readable and steady. **The phone vanishes at about 3.3 s**, so stay before it. |
+| 14 | c97c4725 | "Mama, your telescope kid made it." ✅ exact, 0.00–3.42 | ✅ | 0.00–3.40 | A crying face, with subtle tears that read as emotional ✅. He hugs the cardboard helmet. **The helmet starts slipping at about 3.3 s.** If it shows, cut at 3.30, which clips only the tail of "it". |
+| 17 | 313b98db | (silent) ✅ | ✅ | 0.00–2.00 | The hull covered in clinging keys, Jupiter's glow and a slow move. The band is empty. |
+| 22 | 86f96d48 | (silent) ✅ | ✅ (**short trim**) | 0.00–1.80 | The door opens and the keys burst in ✅. **From about 2.0 s the keys drop to the floor and lie still** (it reads as dead keys), so cut by 1.8. Mute the clip; the chant goes on top. |
+| 26 | 7c951112 | "Go keep the black box recording!" (Cuh…) 0.00–1.78 | ✅ | 0.00–2.00 | Piegengoo runs past the recorder (visible in the first ~0.7 s), on model, with the orange patch ✅. |
+
+## EP01 CLIP SET: COMPLETE
+All 29 generated clips (01–29 including 27a and 27b, without 04) are gated: **28 PASS with trims, plus 24 PASS on picture with its dialogue to be replaced.** No video retakes are needed.
+
+## Shot 24 retake: 2afcb2b0 (veo3_1, same still 52345d9b), 2026-12-13. Replaces 60e3be51 for audio.
+**Whisper:** small.en `[0.00–1.40] "Enjoy Jupiter, bro."` (Enjoy 0.95 · Jupiter 0.87 · bro 0.97), and base.en gives the same at 0.00–1.34. **Exact line, clear, starting at 0.00 ✅.** The audio peaks during the line (about −16 to −21 dB) and then fades, with no thruster roar over it.
+**Picture:** Bex waves from the porthole as the pod pulls away and shrinks toward Jupiter, on model ✅. Only the thruster plume crosses the band, and no face does ✅.
+**VERDICT: PASS. Trim 0.00–2.00** (the full line plus the pod receding). Drop the dialogue replacement and the caption fallback.

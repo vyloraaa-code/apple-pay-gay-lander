@@ -114,6 +114,8 @@ LOOKS = {
                  "colorbalance=rs=0.10:bs=-0.03:rm=0.06:gm=-0.015:bm=-0.03:rh=0.02:bh=-0.02,"
                  "eq=gamma_r='1.08+0.10*sin(2*PI*3*t)':eval=frame,"
                  "vignette=angle=PI/4.6",
+    # recovered black-box tape: chroma fringe, tape noise, faint scanlines (stack with others: ["red_alert", "blackbox"])
+    "blackbox":  "rgbashift=rh=3:bh=-3,noise=c0s=9:c0f=t+u,drawgrid=w=iw:h=4:t=1:c=black@0.16",
     "none":      "",
 }
 
@@ -137,7 +139,7 @@ def film_grade(cfg: dict) -> str:
 # ---------------------------------------------------------------- segments
 def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gain: float,
                 lufs: float | None = None, audio: tuple[Path, float] | None = None, look: str = "none",
-                zoom: float | list | None = None) -> None:
+                zoom: float | list | None = None, af_extra: str = "") -> None:
     """audio=(file, offset): replace the clip's sound with `file` (e.g. the voice-swapped line),
     where `offset` is the clip time at which the file starts (a 0-3 s stem cut from the clip = 0)."""
     dur = t_out - t_in
@@ -153,7 +155,7 @@ def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gai
             pre = f"adelay={int(-rel * 1000)}:all=1,"
         amap = "1:a:0"
         ln = f"loudnorm=I={lufs}:TP=-1.5:LRA=11," if lufs is not None else ""
-        af = f"{pre}{ln}volume={gain},{NORM_A}"
+        af = f"{pre}{af_extra + ',' if af_extra else ''}{ln}volume={gain},{NORM_A}"
     elif mute or not has_audio(src):
         cmd += ["-f", "lavfi", "-t", f"{dur:.3f}", "-i", f"anullsrc=r={SR}:cl=stereo"]
         amap = "1:a"
@@ -162,14 +164,15 @@ def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gai
         amap = "0:a:0"
         # optional loudness match (e.g. Wan clips with the chant baked in) before the gain trim
         ln = f"loudnorm=I={lufs}:TP=-1.5:LRA=11," if lufs is not None else ""
-        af = f"{ln}volume={gain},{NORM_A}"
+        af = f"{af_extra + ',' if af_extra else ''}{ln}volume={gain},{NORM_A}"
     vstream = next(x for x in probe(src)["streams"] if x["codec_type"] == "video")
     vf = NORM_V + (f",{UPSCALE_SHARPEN}" if int(vstream["height"]) < H else "")
     vf += zoom_filter(zoom, t_out - t_in)
-    if look not in LOOKS:
-        raise SystemExit(f"unknown look {look!r}; choose from {sorted(LOOKS)}")
-    if LOOKS[look]:
-        vf += "," + LOOKS[look] + ",format=yuv420p"
+    for lk in ([look] if isinstance(look, str) else list(look or [])):
+        if lk not in LOOKS:
+            raise SystemExit(f"unknown look {lk!r}; choose from {sorted(LOOKS)}")
+        if LOOKS[lk]:
+            vf += "," + LOOKS[lk] + ",format=yuv420p"
     cmd += ["-map", "0:v:0", "-map", amap, "-vf", vf, "-af", af, "-t", f"{dur:.3f}",
             *ENC_V, *ENC_A, str(out)]
     run(cmd)
@@ -189,20 +192,33 @@ def zoom_filter(zoom, dur: float) -> str:
             f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},setsar=1")
 
 
-def render_card(title_png: Path, dur: float, out: Path, bg_src: Path | None, bg_in: float) -> None:
+def render_card(title_png: Path, dur: float, out: Path, bg_src, bg_in: float) -> None:
     """Standalone title card: ransom title over a blurred, darkened frame of the next shot (or black)."""
     cmd = ["ffmpeg", "-y", "-v", "error"]
-    if bg_src is not None:
+    audio_src = f"anullsrc=r={SR}:cl=stereo"
+    if bg_src == "static":  # VHS tape static: animated noise + scanlines + soft hiss
+        cmd += ["-f", "lavfi", "-t", f"{dur:.3f}", "-i", f"color=c=0x303030:s={W}x{H}:r={FPS}"]
+        bg = ("[0:v]noise=alls=95:allf=t+u,eq=contrast=1.3:brightness=-0.08,hue=s=0,"
+              "drawgrid=w=iw:h=4:t=2:c=black@0.35,format=yuv420p[bg]")
+        audio_src = f"anoisesrc=r={SR}:c=white:a=0.05"
+        bg_src = None
+        static = True
+    else:
+        static = False
+    if static:
+        pass
+    elif bg_src is not None:
         cmd += ["-ss", f"{bg_in:.3f}", "-t", f"{dur:.3f}", "-i", str(bg_src)]
         bg = f"[0:v]{NORM_V},boxblur=24:2,eq=brightness=-0.25:saturation=0.6[bg]"
     else:
         cmd += ["-f", "lavfi", "-t", f"{dur:.3f}", "-i", f"color=c=black:s={W}x{H}:r={FPS}"]
         bg = "[0:v]format=yuv420p[bg]"
     cmd += ["-loop", "1", "-t", f"{dur:.3f}", "-i", str(title_png),
-            "-f", "lavfi", "-t", f"{dur:.3f}", "-i", f"anullsrc=r={SR}:cl=stereo",
+            "-f", "lavfi", "-t", f"{dur:.3f}", "-i", audio_src,
             "-filter_complex",
-            f"{bg};[1:v]format=rgba[t];[bg][t]overlay=(W-w)/2:(H-h)/2:format=auto,format=yuv420p[v]",
-            "-map", "[v]", "-map", "2:a", "-t", f"{dur:.3f}", *ENC_V, *ENC_A, str(out)]
+            f"{bg};[1:v]format=rgba[t];[bg][t]overlay=(W-w)/2:(H-h)/2:format=auto,format=yuv420p[v];"
+            f"[2:a]aformat=sample_fmts=fltp:sample_rates={SR}:channel_layouts=stereo[a]",
+            "-map", "[v]", "-map", "[a]", "-t", f"{dur:.3f}", *ENC_V, *ENC_A, str(out)]
     run(cmd)
 
 
@@ -321,9 +337,40 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
     t = 0.0
     dialogue_gain = float(edl.get("dialogue_volume", 1.0))
 
+    shot_times: dict[str, tuple[float, float]] = {}
+    missing: list[str] = []
     for i, shot in enumerate(edl["shots"]):
         sid = shot.get("id", f"S{i + 1:02d}")
-        src = fetch(shot["clip"], base, cache)
+        if shot.get("card"):  # clip-less title card shot (e.g. S04 black-box title, "RECORDING ENDS")
+            c = shot["card"]
+            png = work / f"card_{i:03d}.png"
+            ransom.render(c["text"], png, max_width=int(c.get("max_width", 980)))
+            seg = work / f"seg_{i:03d}_card.mp4"
+            render_card(png, float(c.get("duration", 2.0)), seg, "static" if c.get("background") == "static" else None, 0)
+            d = duration(seg)
+            segments.append(seg)
+            seg_dur.append(d)
+            shot_times[sid] = (t, t + d)
+            for s_ in shot.get("sfx", []):
+                sfx.append((fetch(s_["path"], base, cache), t + float(s_.get("at", 0)), float(s_.get("volume", 0.8)), s_))
+            print(f"  card  {sid:6} {d:5.2f}s @ {t:6.2f}  {c['text']!r}")
+            t += d
+            continue
+        if not shot.get("clip"):  # not generated yet: grey slate so the episode still renders (animatic)
+            missing.append(sid)
+            pd = float(shot.get("dur", 1.8))
+            src = work / f"slate_{i:03d}.mp4"
+            label = f"{sid} MISSING" .replace(":", "")
+            run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-t", f"{pd:.3f}", "-i", f"color=c=0x2a2a2a:s={W}x{H}:r={FPS}",
+                 "-f", "lavfi", "-t", f"{pd:.3f}", "-i", f"anullsrc=r={SR}:cl=stereo",
+                 "-vf", f"drawtext=fontfile=/usr/share/fonts/opentype/inter/Inter-Black.otf:text='{label}':"
+                        f"fontcolor=white@0.6:fontsize=80:x=(w-tw)/2:y=h*0.3",
+                 "-shortest", *ENC_V, *ENC_A, str(src)])
+            # keep a replacement "audio" (e.g. a V.O.) so the animatic already plays it
+            shot = {**shot, "in": 0.0, "out": pd, "look": "none", "zoom": None, "fx": [],
+                    "audio": ({**shot["audio"], "offset": 0.0} if shot.get("audio") else None)}
+        else:
+            src = fetch(shot["clip"], base, cache)
         t_in = float(shot.get("in", 0.0))
         t_out = float(shot["out"]) if "out" in shot else duration(src)
         if t_out <= t_in:
@@ -349,8 +396,9 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
                 print(f"  card  {title['text']!r:28} {d:5.2f}s @ {t:6.2f}")
                 t += d
             elif mode == "overlay":
-                od = float(title.get("duration", min(1.5, t_out - t_in)))
-                overlays.append((png, t, t + od, title))
+                oat = float(title.get("at", 0.0))
+                od = float(title.get("duration", min(1.5, t_out - t_in - oat)))
+                overlays.append((png, t + oat, t + oat + od, title))
             else:
                 raise SystemExit(f"{sid}: title mode must be 'card' or 'overlay'")
 
@@ -360,14 +408,21 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
                     float(shot["lufs"]) if "lufs" in shot else None,
                     (fetch(shot["audio"]["path"], base, cache), float(shot["audio"].get("offset", 0.0)))
                     if shot.get("audio") else None,
-                    shot.get("look", "none"), shot.get("zoom"))
+                    shot.get("look", "none"), shot.get("zoom"), shot.get("af", ""))
         d = duration(seg)
         segments.append(seg)
         seg_dur.append(d)
 
         text = (shot.get("text") or "").strip()
         words = caption_words(text) if shot.get("captions", True) else []
-        if words:
+        if words and shot.get("words"):
+            # exact per-word timing (e.g. from a Whisper transcript), relative to the trimmed shot
+            for s0, s1, w in shot["words"]:
+                s0, s1 = max(0.0, float(s0)), min(d, float(s1))
+                cw = caption_words(w)
+                if cw and s1 > s0:
+                    captions.append((t + s0, t + s1, " ".join(cw)))
+        elif words:
             sp = shot.get("speech") or [0.0, d]
             # "speech" is either [start, end] for the whole line, or a list of phrase segments
             # [[start, end, "phrase"], ...] so words don't land in pauses (QC measures the bursts).
@@ -385,13 +440,31 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
         shot_lens.append((sid, d, None if first is None else float(first)))
         for k, e in enumerate(shot.get("fx", [])):
             anims.append(render_fx(e, seg, d, t, work / f"fx_{i:03d}_{k}", base, cache, sid))
+        shot_times[sid] = (t, t + d)
         print(f"  shot  {sid:6} {d:5.2f}s @ {t:6.2f}  {len(words):2d} words  {text[:40]!r}"
               + (f"  fx={[e['type'] for e in shot.get('fx', [])]}" if shot.get("fx") else ""))
         t += d
 
     total = t
+
+    def anchor(sid_: str | None, end: bool = False) -> float:
+        if sid_ is None:
+            return 0.0
+        if sid_ not in shot_times:
+            raise SystemExit(f"cue refers to unknown shot {sid_!r}")
+        return shot_times[sid_][1 if end else 0]
+
+    def has_shots(c: dict, *keys: str) -> bool:
+        miss = [c[k] for k in keys if k in c and c[k] not in shot_times]
+        if miss:
+            print(f"  skipping cue {Path(c['path']).name}: shot(s) {miss} not in this edit")
+        return not miss
+
     for s in edl.get("sfx", []):
-        sfx.append((fetch(s["path"], base, cache), float(s.get("at", 0)), float(s.get("volume", 0.8)), s))
+        if has_shots(s, "shot"):
+            sfx.append((fetch(s["path"], base, cache), anchor(s.get("shot")) + float(s.get("at", 0)), float(s.get("volume", 0.8)), s))
+    if missing:
+        print(f"  NOTE: {len(missing)} shot(s) are grey slates (no clip yet): {', '.join(missing)}")
 
     # ---- concat with hard cuts (all segments share identical codec params)
     lst = work / "concat.txt"
@@ -465,6 +538,7 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
     mix = []
     music = edl.get("music")
     music_list = music if isinstance(music, list) else ([music] if music else [])
+    music_list = [m for m in music_list if has_shots(m, "from", "to")]
     duck_needed = [m for m in music_list if m.get("duck", True)]
     if duck_needed:
         fc.append(f"[dlg]asplit={1 + len(duck_needed)}" + "".join(f"[sc{j}]" for j in range(len(duck_needed))) + "[dlgm]")
@@ -475,8 +549,9 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
     for j, m in enumerate(music_list):
         mpath = fetch(m["path"], base, cache)
         inputs += ["-stream_loop", "-1", "-i", str(mpath)]
-        m_start = float(m.get("start", 0))
-        m_end = float(m.get("end", total))
+        m_start = anchor(m["from"]) + float(m.get("start", 0)) if "from" in m else float(m.get("start", 0))
+        m_end = (anchor(m["to"], end=True) + float(m.get("end_pad", 0))) if "to" in m else float(m.get("end", total))
+        m_end = min(m_end, total)
         vol = float(m.get("volume", 0.18))
         fade = float(m.get("fade", 1.0))
         seg_len = max(0.1, m_end - m_start)
