@@ -112,3 +112,4 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Image Generator | ep01 stills retake | shot 26 (QC fail: Saturn patch) | gpt_image_2 | 1.25 | 9f0fedb3-c200-4d05-b6c0-7e65ba1a612c |
 | 2026-12-13 | Video Creator | ep01 | shot 26 clip (start_image 9f0fedb3) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 7c951112-0893-4439-a4a3-d86cea346d44 |
 | 2026-12-13 | Voice | voice | EP01 shot 13 Piegengoo V.O. "Cuh that's Jupiter. That's REALLY Jupiter." (restores dropped "Cuh"; EP01 voice set) | elevenlabs_v4_turbo (element cf73807a) | 0.15 | 7379228d-20ba-417c-955f-065b98ff3050 |
+| 2026-12-13 | Video Creator | ep01 retake | shot 24 retake: line before the thrusters (start_image 52345d9b) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 2afcb2b0-c506-4123-b955-81955a279c7c |
