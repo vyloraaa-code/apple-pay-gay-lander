@@ -22,3 +22,4 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Image Generator | char sheets redo | Banana character sheet (user ref, replaces Dill) | seedream_5_5 | 1.5 | a3f85761-8d5e-42a1-8e84-a4e4833cde9a |
 | 2026-12-13 | Image Generator | char sheets redo | Piegengoo v3 retake, athletic build, text only (v2 build barely changed) | seedream_5_5 | 1.5 | 67b414c0-f830-4554-8602-49baeb7b6ee9 |
 | 2026-12-13 | Image Generator | ep01 refs | Kid Oalgo reference (user-approved) | gpt_image_2_6 | 1.75 | 6a2e0439-de3c-471f-90ee-3386fdc69d20 |
+| 2026-12-13 | Voice | voice | Piegengoo voice clone from Cantina pigeongoo intro (user-approved). OVER 30-cr voice cap: clone price not quotable in advance | create_voice_from_confirmed_audio (Voice Element) | 40 | voice cf73807a-0687-44a2-a189-11a7a14a38fb |
