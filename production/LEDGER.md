@@ -47,3 +47,4 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Video Creator | pilot v3 | ep01 shot 03 clip on Veo (start_image 6d8b98c1, no words; chant laid in by the Editor) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | d5ba14d9-60c0-4bfe-9969-ab49ac6e1d0e |
 | 2026-12-13 | Image Generator | pilot | ep01 shot 03 still rework: fast chase, keys mid-flight (user request) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 15558a86-779b-4c65-a36b-71f3cde65d11 |
 | 2026-12-13 | Video Creator | pilot v3 | ep01 shot 03 clip rework, locked-off fast swarm (start_image 15558a86, user approved) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 1c072b87-8f69-49df-847f-f0b93891bcbb |
+| 2026-12-13 | Video Creator | pilot v3 | ep01 shot 01 clip RESUBMIT (c3e7f13e stuck 20+ min; user approved) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 845e9b67-3249-481e-9437-da0a29271ac7 |
