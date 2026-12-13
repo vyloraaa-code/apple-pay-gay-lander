@@ -125,3 +125,4 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Voice | voice | EP01 s11 piegengoo line "Download Cantina!" voice swap (EP01 voice set, user-approved) | voice_change (element cf73807a) | 1 | eb1a8506-727f-4ef6-a592-17e67006e2f0 |
 | 2026-12-13 | Voice | voice | EP01 s15 piegengoo line "Cuh I'm proud of you fr." voice swap (EP01 voice set, user-approved) | voice_change (element cf73807a) | 1 | 730454db-e9a9-4bfb-ac85-d6fdebf0226e |
 | 2026-12-13 | Voice | voice | EP01 s20 piegengoo line "Cuh Bex? What you doing?!" voice swap (EP01 voice set, user-approved) | voice_change (element cf73807a) | 1 | a902fb2e-7406-4f9e-b7fd-6b1be8884d60 |
+| 2026-12-13 | Voice | voice | EP01 s26 piegengoo line "Cuh keep the black box recording!" voice swap (EP01 voice set) | voice_change (element cf73807a) | 1 | 8505254a-431a-4cd1-a05b-d5718d70297f |

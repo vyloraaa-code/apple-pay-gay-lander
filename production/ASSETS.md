@@ -127,6 +127,7 @@
 | EP01 s11 Piegengoo line, clip 4714920f | job `eb1a8506` → `production/voice/ep01_s11_4714920f_piegengoo_vc.wav` | "Download Cantina!" 2.0 s, same timing as Editor stem (0.00-2.00s). 1 cr. |
 | EP01 s15 Piegengoo line, clip b0e94146 | job `730454db` → `production/voice/ep01_s15_b0e94146_piegengoo_vc.wav` | "Cuh I'm proud of you fr." 1.85 s, same timing as Editor stem (0.26-2.11s). 1 cr. |
 | EP01 s20 Piegengoo line, clip 21caa4bf | job `a902fb2e` → `production/voice/ep01_s20_21caa4bf_piegengoo_vc.wav` | "Cuh Bex? What you doing?!" 2.67 s, same timing as Editor stem (0.00-2.67s). 1 cr. |
+| EP01 s26 Piegengoo line, clip 7c951112 | job `8505254a` → `production/voice/ep01_s26_7c951112_piegengoo_vc.wav` | "Cuh keep the black box recording!" 2.05 s, offset 0. 1 cr. |
 | Bex voice | pending | USER: no ready-made preset; the user will supply a voice sample. |
 
 ## Brand assets (Image Generator)
