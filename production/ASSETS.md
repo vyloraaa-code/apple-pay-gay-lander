@@ -30,7 +30,7 @@
 | Ep | Shot | Job ID | Length | Status |
 |---|---|---|---|---|
 | 01 | 01 (pilot) | c92532ae-0379-41a6-a363-66c8cabfc0b1 | 4 s | Made with Veo from still 54bdb754. Video Creator check: Oalgo on model, suit and patch OK, no burned-in text. The keys swarm thins out in the last ~1.5 s. Dialogue not checked by ear; QC to confirm the line and the lip sync. PENDING QC and user review |
-| 01 | 03 (pilot) | 594a7e0f-3bfd-4801-b162-c2dbe78994e4 | 5 s | wan2_7 720p 9:16 (output 718x1282, so the Editor scales it). start_image 30ec83cd + audio_references 81dab365 (meme chant, user decision). Video Creator check: keys on model (gold, Oalgo faces), the blurred foreground key exits up and left by ~1 s, the lower-middle band is clear after that, no burned-in text, audio present (mean -24.6 dB). Chant sync not checked by ear: QC to listen. PENDING QC and user review |
+| 01 | 03 (pilot) | 594a7e0f-3bfd-4801-b162-c2dbe78994e4 | 5 s | wan2_7 720p 9:16 (output 718x1282, so the Editor scales it). start_image 30ec83cd + audio_references 81dab365 (meme chant, user decision). Video Creator check: keys on model (gold, Oalgo faces), the blurred foreground key exits up and left by ~1 s, the lower-middle band is clear after that, no burned-in text, audio present (mean -24.6 dB). QC PASS 2026-12-13: chant in sync, no other voices, keys on model; the foreground key clears the banner at ~1.5 s; trim 0.15–1.95 s. PENDING user review |
 
 ## Voice (Voice & Lip Sync)
 | Item | ID | Notes |
