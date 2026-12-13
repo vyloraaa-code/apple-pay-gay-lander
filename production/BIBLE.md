@@ -83,6 +83,7 @@ The files are `brand/made-with-cantina-banner.png` (the "Made with cantina" bann
 | Pigeon and pickle sheets | `seedream_5_5` | 16:9, 2k | 1.5 each |
 | **Shot still (first frame of each clip)** | `gpt_image_2_6` | 9:16, 1k, medium quality, attach the sheets of every character in the shot plus the previous still for continuity | 1 |
 | **Video clip** | `veo3_1` | variant `veo-3-1-fast`, quality `basic`, 9:16, 4 seconds (6 only when a line won't fit), the shot still as `start_image` | 16 (4s) / 24 (6s) |
+| **Keys-only shots (03, 22, 28): user exception** | `Wan 2.7` | start_image = the shot still + audio_references = OUR generated keys chant; 9:16, 720p, 5 s | ~7.5 |
 | Oalgo voice swap | Higgsfield voice change, from a Cantina voice sample | — | small |
 
 Why Veo 3.1: it is the most likely model used for the reference, judging from the dialogue spoken with lip sync inside the shot and the polished look. Character consistency comes from the shot stills, which are built from the same reference sheets.
