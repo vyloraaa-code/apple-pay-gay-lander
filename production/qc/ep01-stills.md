@@ -103,3 +103,13 @@ Method: every still was downloaded at full resolution, the real banner composite
 
 **Batch 1: 22 PASS, 1 FAIL (26: Saturn patch).** Retakes already running: 11 (Saturn patch), 14 (cardboard helmet), 17 and 22 (faces in the band). QC will gate them when their IDs arrive.
 **Ledger:** ❌ **this batch of 23 stills isn't in LEDGER.md yet** (about 23 × 1.25 = 28.75). The Image Generator must log every row before moving on (bible §6).
+
+## Retakes 11, 14, 17, 22 (gpt_image_2), 2026-12-13
+| Shot | Job ID | Result | Notes |
+|---|---|---|---|
+| 11 | a510e458 | ✅ PASS | AD (b): the exact Cantina app screenshot on a phone filling the right side, with Piegengoo's eye, beak and grin at the left ✅. The patch is now the orange rocket design (no Saturn) ✅. **Editor:** the banner covers the phone's **bottom nav bar** (Home/Bots/Chats/Discover) and part of his patch. The main screen content ("Create a video", Featured Bots) stays clear. Acceptable, and the Editor's screen paste-over must keep the same position. |
+| 14 | 547487be | ✅ PASS (soft) | Oalgo in profile at the window with Jupiter, holding the **dented cardboard helmet with stars and a rocket** (it matches 05–07) ✅. Master patch ✅. *Soft:* no tears are visible yet (the script wants tears), so let the Veo prompt bring them ("tears roll down his cheeks"). The helmet is a prop in the band, which is fine. |
+| 17 | 9bd2173a | ✅ PASS | The hull exterior covered in clinging brass keys with tiny faces, Jupiter's glow, and black space below. The band is empty ✅. |
+| 22 | 55234d90 | ✅ PASS | The round outer door is open and a river of screaming brass keys pours in, all in the top 60%, with an empty floor below ✅. |
+
+Still open: **26** (Saturn patch, retake requested).
