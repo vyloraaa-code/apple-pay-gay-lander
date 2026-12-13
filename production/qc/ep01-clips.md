@@ -79,3 +79,27 @@ Method: full-resolution frames at several points in time, side by side and cropp
 
 **Recommended trim: 0.0–1.5 s** (the sharp face, the lens hit, then about 1 s of swarm under the chant). **VERDICT: PASS**, with the Editor's red grade.
 **User approval (2026-12-13):** the user approved clip 1c072b87. QC's verdict and trim stand: **in 0.00 s, out 1.50 s** (1.70 s at most). From frame 0 it's fast, with no static hold or whip, and no text or logos. The set is the white padded corridor with red beacons, and only the Keys fly, which is correct under the normal-gravity rule.
+
+---
+
+## Shot 01 final pilot clip: 845e9b67 (veo3_1, 4 s, start_image 5338b6f4), 2026-12-13. Replaces c92532ae; c3e7f13e is gone.
+**Technical:** 720×1280, 24 fps, 4.0 s. No text or logos ✅.
+**Whisper:**
+- small.en, full clip: `[0.00–2.00] "The keys are chasing me!"`.
+- small.en on the 0–1 s head: `"Help the key."` ("Help" at 0.00–0.34, confidence 0.17).
+- base.en, full clip: `[0.00–1.94] "help the keys are chasing me."` ("help" 0.00–0.32 at 0.31 · the 0.32 · keys 0.76 · are 0.96 · chasing 1.22 · me 1.52–1.94, the last four at 0.95–1.00).
+- Audio levels: a loud burst at 0.00–0.32 s ("Help!"), a dip, then speech at about 1.1–2.6 s, then quiet.
+
+| Check | Result | Findings |
+|---|---|---|
+| **The line starts ≤ 0.5 s** | ✅ | "Help!" starts at **0.00 s**. |
+| **Word accuracy** | ✅ (soft note) | All 6 words are present in script order. "keys are chasing me" is very clear (0.95–1.00). **"Help!" is a short shouted bark**, so whisper's confidence on it is low (0.17–0.31) and small.en drops it on the full pass, but both models catch it. Readability is backed by the on-screen hook text and the one-word captions ("HELP!"). Recheck it after the voice swap. |
+| **Speech window for cuts.py** | — | **Speech 0.00–2.60 s** (the words end at about 1.94–2.0 s by whisper, with energy tailing to about 2.6 s). |
+| **Oalgo matches 4963a161** | ✅ | The egg dome, inflated cheeks, pouting lip and tan skin in every frame, with no drift. Patch: the orange master design, no rings, no NASA ✅. Blue ring, two-button box, gloves ✅. |
+| **Normal gravity** | ✅ | He runs on the deck, with his boots landing stride after stride. Only the keys fly. |
+| **Set** | ✅ | The white padded corridor with red beacons, matching the still and shot 03. |
+| **Watermark band** | ✅ | Only his knees and boots pass behind the banner. His face stays at about 10–35% of the height. |
+| Keys | ✅ | Brass keys swirl all around him the whole time, so the swarm never thins out (that was the problem in the old c92532ae). |
+
+**Recommended trim: IN 0.00 s, OUT 2.70 s.** That's the full line plus a breath. Cut at 2.0 s instead if the Editor wants a snappier pace; it ends right on "me!".
+**VERDICT: PASS.**
