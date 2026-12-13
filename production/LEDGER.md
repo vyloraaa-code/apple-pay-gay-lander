@@ -25,3 +25,9 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Voice | voice | Piegengoo voice clone from Cantina pigeongoo intro (user-approved). OVER 30-cr voice cap: clone price not quotable in advance | create_voice_from_confirmed_audio (Voice Element) | 40 | voice cf73807a-0687-44a2-a189-11a7a14a38fb |
 | 2026-12-13 | Image Generator | pilot | ep01 shot 01 still | gpt_image_2_6 (9:16, 1k, medium) | 1 | 54bdb754-1907-4fb2-9c5d-6e62904557a2 |
 | 2026-12-13 | Image Generator | pilot | ep01 shot 03 still | gpt_image_2_6 (9:16, 1k, medium) | 1 | 30ec83cd-e82d-4e5b-928f-09df33b972d4 |
+| 2026-12-13 | Editor | music library (user-approved plan) | chase.mp3 30s, instrumental | elevenlabs_music_v2_5 | 4.36 | 8a64a83d-d8ef-4003-bb4d-6b6f8edf74a0 |
+| 2026-12-13 | Editor | music library (user-approved plan) | swell.mp3 30s, instrumental | elevenlabs_music_v2_5 | 4.36 | 352185e5-5806-47ab-808c-4242a52c4d5b |
+| 2026-12-13 | Editor | music library (user-approved plan) | drone.mp3 60s, instrumental | elevenlabs_music_v2_5 | 8.72 | 461d1a81-6550-4046-8f99-94529c9419ea |
+| 2026-12-13 | Editor | music library (user-approved plan) | flashback.mp3 30s, instrumental | elevenlabs_music_v2_5 | 4.36 | c0b91d14-76a2-4a66-b99a-02b4ba5522bc |
+| 2026-12-13 | Editor | music library (user-approved plan) | sting.mp3 10s, instrumental | elevenlabs_music_v2_5 | 1.45 | 36ec8d62-f23a-425b-9c46-cbd8626f1328 |
+| 2026-12-13 | Editor | music library | batch total check: balance 5,092.49 → 5,069.23 = 23.26 (matches the 5 rows above) | — | (23.26) | — |

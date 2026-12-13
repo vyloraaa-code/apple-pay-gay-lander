@@ -1,7 +1,7 @@
 # Music and SFX plan (proposal: nothing has been spent)
 
 Rule: no copyrighted music. Use only Higgsfield-generated tracks or a licensed library made available through Higgsfield.
-Quotes were taken on 2026-12-13 with `estimate_audio_cost` (free). **Waiting for Showrunner approval before any generation.**
+Quotes were taken on 2026-12-13 with `estimate_audio_cost` (free). **APPROVED by the user (2026-12-13). Music generated: 23.26 credits; see `music/README.md`. The generated key scream and whisper were dropped (the Keys have no voice).**
 
 ## Music: generate once, reuse across every episode
 Model: `elevenlabs_music_v2_5`, instrumental (`force_instrumental: true`), 1 variation each. Quoted at **~0.145 credits per second**.
