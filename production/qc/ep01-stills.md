@@ -40,3 +40,17 @@ Ledger: both stills are logged at 1 credit each ✅. **Pilot spend so far: 27.5 
 | Watermark band | ✅ | Only his front boot is behind the banner, and his face and the keys are clear. The two blurred foreground keys are at the far left and lower right, outside the band. |
 
 **VERDICT: PASS.** Pilot stills 01 (34b67a83) and 03 (65f23710) are both PASS and ready for clips.
+
+## Pilot stills on gpt_image_2 (the user switched models, bible §5), 2026-12-13
+| Shot | Job ID | Result | Findings |
+|---|---|---|---|
+| **01** | 34507c44 | ❌ **FAIL (gravity)** | Oalgo's likeness to 4963a161 is good (egg dome, puffy cheeks, pout, tan skin, mid-scream) ✅. The suit is right: blue ring, two-button box, the master orange rocket patch with no NASA ✅. The patch text is slightly garbled ("JUPITER OUE"), which is illegible at phone size. **But he is floating:** both legs dangle with his boots well above the floor, which is visible far below, and his body hangs in mid-corridor. That breaks the **bible §3 normal-gravity rule** ("no floating"). Watermark: only his lower leg is in the band, and the blurred keys sit at the edges ✅. |
+| **03** | ad481d26 | ❌ **FAIL (watermark band)** | The brass keys are on model, with photoreal screaming Oalgo faces in ornate bows and the padded corridor with a red beacon ✅. **But the lower-right key's face sits in the band:** with the real banner composited, its eyes and screaming mouth are half covered by "Made with cantina". A face behind the watermark is exactly what the band rule prevents. |
+
+**Fixes (cheapest first):**
+- **Option A, free:** use the **alternates, which already PASS**: 01 = 34b67a83 (a running stride with normal gravity, the band clear) and 03 = 65f23710 (no faces in the band). They're from gpt_image_2_6. If the user wants gpt_image_2 for the look, use option B for these two only.
+- **Option B, 1.25 each, the one allowed retake per shot:**
+  - 01: add "**both boots touching the floor, mid-running stride, normal gravity, NOT floating**".
+  - 03: add "**no key face in the lower-middle of the frame; lower-middle shows only corridor floor or key shafts**".
+
+Ledger: both are logged at 1.25 each ✅. **Pilot: 28.5 + 2.5 = 31 of 40.** Option B would make it 33.5, which leaves about 6.5 credits, not enough to re-render both clips (about 23.5). **The pilot clips will need the user's OK to go over the 40 cap either way.**
