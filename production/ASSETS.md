@@ -49,7 +49,8 @@
 | 01 | 23 | 8e3f591b-c9ec-4059-b55b-d439a4becf4d | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
 | 01 | 24 | 52345d9b-9ed2-43c8-9010-baf5443b0602 | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
 | 01 | 25 | 6a726574-bce0-4dc3-91a4-2a63e2c8855b | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
-| 01 | 26 | fa525d1d-eef4-47b0-b6a4-bbc8402f710e | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 26 | 9f0fedb3-c200-4d05-b6c0-7e65ba1a612c | CURRENT, gpt_image_2. Retake after QC fail (was fa525d1d, Saturn patch); rocket patch now. Pass. |
+| 01 | 26 (REJECTED) | fa525d1d-eef4-47b0-b6a4-bbc8402f710e | QC fail: Saturn patch. Do not use. |
 | 01 | 27a | 07ce0df2-bfd4-41b3-b5ae-8101addcdf5d | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
 | 01 | 27b | fa906130-2b4f-4442-aa3d-770a58262984 | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
 | 01 | 28 | a76d3f39-6fe2-4133-a903-23e6bcd3f428 | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
