@@ -45,3 +45,11 @@ QC downloads each clip and checks: the frames at 4–8 fps, face and mouth crops
 **VERDICT: PASS.**
 
 ## The pilot so far: shots 01 and 03, both stills and both clips PASS. 25.5 of 40 credits. Next up per the bible: the user's review of the pilot.
+
+## Wan 2.7 (03) vs Veo 3.1 fast (01): QC's frank comparison (2026-12-13)
+Method: full-resolution frames at several points in time, side by side and cropped, plus an edge-detail measure (variance of an edge filter at 720×1280).
+- **Edge detail over time.** Veo 01: 427 → 386 → 292 (at 0.5, 1.5 and 2.5 s). The drop is mostly real motion blur from the running; texture holds. Wan 03: **1349 → 560 → 427 → 364** (at 0.5, 1.5, 3.5 and 4.5 s). The first ~0.5 s is basically the crisp still, then **detail decays steadily**.
+- **What the eye sees.** In the first ~1.5 s, Wan looks as good as the still, with crisp gold, readable faces and clean corridor lines. After about 2 s, the key faces go soft and blotchy, the proportions drift from Oalgo's face, the mouths smear, and lunges squash and warp. Veo keeps Oalgo's face, the suit patch and the lighting **stable for the whole 4 s**, and its motion has real weight (the running gait, cloth, parallax). Wan's motion is floatier.
+- **Format.** Wan outputs 30 fps at 718×1282, against Veo's 24 fps at 720×1280. That's fixable in the edit, but it's one more conform step.
+
+**Verdict:** Wan is fine for **non-character or abstract shots trimmed to the first ~1.5–2 s**, where we only use the part that's still close to the still: the Keys swarm (03, 22, 28), the hull exterior (17), the ship near Jupiter (13) and maybe the silent kid wides (05). **QC wouldn't use Wan for close-ups or reactions of the main cast** (Oalgo, Piegengoo, Bex, Kid Oalgo close-up 07). Likeness is what the post sells, and Wan's face drift after about 1.5 s would look cheaper next to the Veo shots. If credits are tight, **A/B one character reaction shot first** (about 7.5 credits) before committing. Savings if Wan is limited to those 6 shots: about 6 × (16 − 7.5) ≈ 51 credits.
