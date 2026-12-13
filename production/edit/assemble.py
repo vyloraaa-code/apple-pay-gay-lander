@@ -93,17 +93,33 @@ def fetch(src: str, base: Path, cache: Path) -> Path:
 
 ENC_V = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-r", str(FPS)]
 ENC_A = ["-c:a", "aac", "-b:a", "192k", "-ar", str(SR), "-ac", "2"]
-NORM_V = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+NORM_V = (f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},"
           f"setsar=1,fps={FPS},format=yuv420p")
+# Veo "basic" outputs 720x1280: after the lanczos upscale, add a light unsharp to win back crispness.
+UPSCALE_SHARPEN = "unsharp=5:5:0.45:5:5:0.0"
 NORM_A = f"aresample={SR},aformat=sample_fmts=fltp:channel_layouts=stereo,apad"
 
 
 # ---------------------------------------------------------------- segments
 def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gain: float,
-                lufs: float | None = None) -> None:
+                lufs: float | None = None, audio: tuple[Path, float] | None = None) -> None:
+    """audio=(file, offset): replace the clip's sound with `file` (e.g. the voice-swapped line),
+    where `offset` is the clip time at which the file starts (a 0-3 s stem cut from the clip = 0)."""
     dur = t_out - t_in
     cmd = ["ffmpeg", "-y", "-v", "error", "-ss", f"{t_in:.3f}", "-t", f"{dur:.3f}", "-i", str(src)]
-    if mute or not has_audio(src):
+    if audio is not None and not mute:
+        a_path, a_off = audio
+        rel = t_in - a_off
+        if rel >= 0:
+            cmd += ["-ss", f"{rel:.3f}", "-t", f"{dur:.3f}", "-i", str(a_path)]
+            pre = ""
+        else:  # file starts after the shot's in-point: delay it
+            cmd += ["-t", f"{dur:.3f}", "-i", str(a_path)]
+            pre = f"adelay={int(-rel * 1000)}:all=1,"
+        amap = "1:a:0"
+        ln = f"loudnorm=I={lufs}:TP=-1.5:LRA=11," if lufs is not None else ""
+        af = f"{pre}{ln}volume={gain},{NORM_A}"
+    elif mute or not has_audio(src):
         cmd += ["-f", "lavfi", "-t", f"{dur:.3f}", "-i", f"anullsrc=r={SR}:cl=stereo"]
         amap = "1:a"
         af = NORM_A
@@ -112,7 +128,9 @@ def render_shot(src: Path, t_in: float, t_out: float, out: Path, mute: bool, gai
         # optional loudness match (e.g. Wan clips with the chant baked in) before the gain trim
         ln = f"loudnorm=I={lufs}:TP=-1.5:LRA=11," if lufs is not None else ""
         af = f"{ln}volume={gain},{NORM_A}"
-    cmd += ["-map", "0:v:0", "-map", amap, "-vf", NORM_V, "-af", af, "-t", f"{dur:.3f}",
+    vstream = next(x for x in probe(src)["streams"] if x["codec_type"] == "video")
+    vf = NORM_V + (f",{UPSCALE_SHARPEN}" if int(vstream["height"]) < H else "")
+    cmd += ["-map", "0:v:0", "-map", amap, "-vf", vf, "-af", af, "-t", f"{dur:.3f}",
             *ENC_V, *ENC_A, str(out)]
     run(cmd)
 
@@ -273,7 +291,9 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
         seg = work / f"seg_{i:03d}.mp4"
         render_shot(src, t_in, t_out, seg, bool(shot.get("mute", False)),
                     dialogue_gain * float(shot.get("volume", 1.0)),
-                    float(shot["lufs"]) if "lufs" in shot else None)
+                    float(shot["lufs"]) if "lufs" in shot else None,
+                    (fetch(shot["audio"]["path"], base, cache), float(shot["audio"].get("offset", 0.0)))
+                    if shot.get("audio") else None)
         d = duration(seg)
         segments.append(seg)
         seg_dur.append(d)
@@ -282,10 +302,15 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
         words = caption_words(text) if shot.get("captions", True) else []
         if words:
             sp = shot.get("speech") or [0.0, d]
-            s0, s1 = max(0.0, float(sp[0])), min(d, float(sp[1]))
-            step = (s1 - s0) / len(words)
-            for k, w in enumerate(words):
-                captions.append((t + s0 + k * step, t + s0 + (k + 1) * step, w))
+            # "speech" is either [start, end] for the whole line, or a list of phrase segments
+            # [[start, end, "phrase"], ...] so words don't land in pauses (QC measures the bursts).
+            segs = sp if sp and isinstance(sp[0], list) else [[sp[0], sp[1], text]]
+            for s0, s1, phrase in segs:
+                s0, s1 = max(0.0, float(s0)), min(d, float(s1))
+                pw = caption_words(phrase)
+                step = (s1 - s0) / max(1, len(pw))
+                for k, w in enumerate(pw):
+                    captions.append((t + s0 + k * step, t + s0 + (k + 1) * step, w))
         for s in shot.get("sfx", []):
             sfx.append((fetch(s["path"], base, cache), t + float(s.get("at", 0)), float(s.get("volume", 0.8))))
         for k, e in enumerate(shot.get("fx", [])):

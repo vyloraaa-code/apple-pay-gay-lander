@@ -8,6 +8,8 @@ The Editor keeps its edit decision lists and ffmpeg scripts here. Rendered video
 | `assemble.py` | Builds an episode from a JSON edit list: download → trim → normalize to 1080x1920 at 30 fps → hard-cut concat → one-word captions → ransom title cards → watermark → music/SFX mix → H.264/AAC mp4. |
 | `fx.py` | Animated overlays for the bible §4b ad beats: the 3-2-1 countdown circle, the "PART 2?" fly-in, and the screen/banner paste-over (fixed, keyframed or auto-tracked 4-point warp). |
 | `make_sfx.py` → `sfx/*.wav` | Our own synthesized SFX library (alarm, whoosh, boom, hatch, rumble, shutter, countdown beeps, key jingle, riser). 0 credits, no license risk. |
+| `stems/` | Audio prepared for the Voice session, e.g. the normalized dialogue cut from a clip before the Oalgo voice swap. |
+| `ep01-pilot.json` | Pilot cut: shots 01 + 03 (waiting on clip 03 and the swapped voice). |
 | `music/` | Our generated music cues (chase, swell, drone, flashback, sting). See `music/README.md`. |
 | `AUDIO-PLAN.md` | Music/SFX sourcing plan with credit quotes (awaiting approval). |
 | `ransom.py` | Renders ransom-note title PNGs ("3 DAYS EARLIER") with a transparent background. Run it alone to preview: `python3 ransom.py "3 DAYS EARLIER" /tmp/t.png`. |
@@ -56,8 +58,11 @@ Relative paths resolve against the JSON file's folder. Times are seconds.
       "in": 0.4, "out": 2.3,                    // trim to the spoken line (out defaults to clip end)
       "text": "Help! The keys are chasing me!", // captioned one word at a time
       "speech": [0.1, 1.8],                     // optional: when the line is spoken, relative to the trimmed shot
+                                                // or phrase segments: [[0.0, 0.6, "Help!"], [1.4, 2.9, "The keys are chasing me!"]]
       "volume": 1.0, "mute": false, "captions": true,
       "lufs": -16,                              // optional: loudness-match this shot's audio (Wan chant clips vs Veo dialogue)
+      "audio": { "path": "stems/ep01_s01_oalgo.wav", "offset": 0.0 },   // optional: replace the clip's sound (voice-swapped line);
+                                                // offset = clip time where the file starts
       "title": { "text": "3 DAYS EARLIER", "mode": "card", "duration": 1.5, "background": "blur" },
       "sfx": [ { "path": "sfx/jingle.wav", "at": 0.2, "volume": 0.5 } ],  // relative to shot start
       "fx": [ ... ]                             // animated overlays, see below
