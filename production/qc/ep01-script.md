@@ -73,3 +73,12 @@ EP01 SCRIPT stays **PASS**.
 | Budget | ✅ | Estimate: 29 stills × 1.25 (gpt_image_2) ≈ 36, clips ≈ 23 Veo × 16 + 6 Wan × 7.5 ≈ 413, so about 449. With ~100 retakes and ~20 voice that's about 569, which is ≤ 650 ✅. |
 
 **EP01 SCRIPT stays PASS.**
+
+## Re-check of shot 03 rewrite b10cb8f (2026-12-13)
+✅ **PASS.**
+- The keys streak at the lens from frame 1, with a locked-off camera and no pause or hover. That matches the user's direction and fixes the drift and swing seen in pilot clip d5ba14d9.
+- No voices. The chant is SFX in the edit ✅.
+- Still prompt: "all key faces in the top 60% of the frame" keeps the watermark band clear ✅.
+- The Veo prompt ends with "no subtitles, no text, no music" ✅.
+
+*Soft note (no change required):* heavy motion blur on the **start still** can make Veo smear the whole clip, and the screaming Oalgo faces are what sells the Keys. Consider adding to the still: "the nearest 2–3 keys sharp enough that their screaming faces read clearly; blur on the rest".
