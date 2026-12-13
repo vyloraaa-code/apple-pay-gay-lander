@@ -7,16 +7,11 @@ Creates in production/out/test-assets/ (gitignored, never committed):
     clip3 has NO audio track to exercise the silent-audio fallback
   - music.m4a: a soft two-note pad as a stand-in music bed
   - whoosh.wav: a noise sweep as a stand-in SFX
-And in production/edit/assets/:
-  - watermark-placeholder.png: transparent rounded badge reading
-    "MADE WITH CANTINA / PLACEHOLDER" (swap for the official PNG when it arrives)
 """
 from __future__ import annotations
 
 import subprocess
 from pathlib import Path
-
-from PIL import Image, ImageDraw, ImageFont
 
 EDIT = Path(__file__).resolve().parent
 OUT = EDIT.parent / "out" / "test-assets"
@@ -47,21 +42,7 @@ def main() -> None:
     ff("-f", "lavfi", "-i", "anoisesrc=d=0.6:c=pink:a=0.6",
        "-af", "highpass=f=800,afade=t=in:d=0.25,afade=t=out:st=0.3:d=0.3", str(OUT / "whoosh.wav"))
 
-    # Placeholder watermark: rounded badge on a fully transparent canvas.
-    (EDIT / "assets").mkdir(exist_ok=True)
-    w, h, r = 900, 260, 70
-    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    d = ImageDraw.Draw(img)
-    d.rounded_rectangle((4, 4, w - 5, h - 5), r, fill=(255, 255, 255, 235), outline=(255, 90, 40, 255), width=8)
-    try:
-        f1 = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Black.otf", 78)
-        f2 = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Bold.otf", 40)
-    except OSError:
-        f1 = f2 = ImageFont.load_default()
-    d.text((w / 2, 105), "MADE WITH CANTINA", font=f1, fill=(20, 20, 20, 255), anchor="mm")
-    d.text((w / 2, 190), "PLACEHOLDER WATERMARK", font=f2, fill=(255, 90, 40, 255), anchor="mm")
-    img.save(EDIT / "assets" / "watermark-placeholder.png")
-    print(f"test assets in {OUT}\nplaceholder watermark in {EDIT / 'assets'}")
+    print(f"test assets in {OUT}")
 
 
 if __name__ == "__main__":

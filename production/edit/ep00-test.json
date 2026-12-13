@@ -3,7 +3,7 @@
   "output": "../out/ep00-test.mp4",
   "dialogue_volume": 1.0,
   "captions": { "font": "Inter Black", "size": 104, "y": 0.55 },
-  "watermark": { "path": "assets/watermark-placeholder.png", "width": 430, "margin_bottom": 110, "start": 0 },
+  "watermark": { "path": "assets/made-with-cantina-banner.png", "width": 432, "y": 0.75, "start": 0 },
   "music": { "path": "../out/test-assets/music.m4a", "volume": 0.2, "duck": true, "fade": 1.0 },
   "sfx": [
     { "path": "../out/test-assets/whoosh.wav", "at": 0.0, "volume": 0.7 }
@@ -28,7 +28,7 @@
       "id": "S03",
       "clip": "../out/test-assets/clip3.mp4",
       "in": 0.0, "out": 1.6,
-      "text": "Not me, bro.",
+      "text": "Not me, homie.",
       "title": { "text": "HATCH 9", "mode": "overlay", "duration": 1.2, "y": 0.25 }
     },
     {

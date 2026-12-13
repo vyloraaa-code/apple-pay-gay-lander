@@ -7,9 +7,10 @@ The Editor keeps its edit decision lists and ffmpeg scripts here. Rendered video
 |---|---|
 | `assemble.py` | Builds an episode from a JSON edit list: download → trim → normalize to 1080x1920 at 30 fps → hard-cut concat → one-word captions → ransom title cards → watermark → music/SFX mix → H.264/AAC mp4. |
 | `ransom.py` | Renders ransom-note title PNGs ("3 DAYS EARLIER") with a transparent background. Run it alone to preview: `python3 ransom.py "3 DAYS EARLIER" /tmp/t.png`. |
-| `make_test_assets.py` | Makes free dummy inputs (4 colour-bar clips, a music bed, a whoosh) in `../out/test-assets/` and the placeholder watermark. |
+| `make_test_assets.py` | Makes free dummy inputs (4 colour-bar clips, a music bed, a whoosh) in `../out/test-assets/`. |
 | `ep00-test.json` | End-to-end test edit list built on the dummy clips. |
-| `assets/watermark-placeholder.png` | **Placeholder only.** Replace with the official Cantina watermark PNG before any real export. |
+| `assets/made-with-cantina-banner.png` | Official "Made with cantina" watermark (2000x736, alpha). Copy of `../brand/`. |
+| `assets/cantina-app-screen.png` | Official app screenshot for the mid-video phone ad (bible §4b-B). |
 | `epNN.json` | One edit list per real episode. |
 
 ## Requirements
@@ -39,8 +40,8 @@ Relative paths resolve against the JSON file's folder. Times are seconds.
   "dialogue_volume": 1.0,                       // gain on all clip audio
   "captions": { "font": "Inter Black", "size": 104, "y": 0.55,   // y = fraction of frame height
                 "shadow_blur": 9, "shadow_offset": 6, "shadow_alpha": "50" },
-  "watermark": { "path": "assets/cantina-watermark.png",          // PNG with alpha; URL also OK
-                 "width": 430, "margin_bottom": 110, "start": 0, "opacity": 1.0 },
+  "watermark": { "path": "assets/made-with-cantina-banner.png",   // PNG with alpha; URL also OK
+                 "width": 432, "y": 0.75, "start": 0, "opacity": 1.0 },  // y = centre height; or "margin_bottom": px
   "music": { "path": "music/bed.m4a", "volume": 0.18, "duck": true, "fade": 1.0,
              "start": 0, "end": 95, "offset": 0 },   // or a list of cues for swells/drones
   "sfx": [ { "path": "sfx/alarm.wav", "at": 0.0, "volume": 0.6 } ],  // global timeline
@@ -60,11 +61,10 @@ Relative paths resolve against the JSON file's folder. Times are seconds.
 ```
 - **Captions:** words are spread evenly across `speech` (default: the whole shot). Punctuation at word ends is stripped except `?` and `!`.
 - **Title `mode: "card"`** inserts a standalone segment *before* the shot (ransom title over a blurred, darkened frame of that shot, or `"background": "black"`). **`mode: "overlay"`** draws it on top of the first `duration` seconds of the shot at height `y` (default 0.25). `"title": "TEXT"` is shorthand for a 1.5 s card.
-- **Watermark** sits centre-bottom from `start` (default 0 s) to the last frame. Alpha is preserved, so there are no black corners. Rule 5 needs it visible by 5 s; keep `start` at 0.
+- **Watermark** (bible §4b-A) is centred horizontally, ~40% of the width (432 px), centred at 75% of the frame height, from `start` (default 0 s) to the last frame. Alpha is preserved, so there are no black corners. Rule 5 needs it visible by 5 s; keep `start` at 0.
 - **Music** loops if shorter than its cue, fades in and out, and by default ducks under dialogue (sidechain compression). Set `"duck": false` for stingers. Use a list of cues for orchestral swells or a suspense drone.
 - Audio is mixed without normalization and then peak-limited at -0.4 dBFS.
 
 ## Before a real export
-1. Drop the official Cantina watermark PNG into `assets/` and point `watermark.path` at it.
-2. Add the music bed and SFX files, then set their volumes (a bed at about 0.15–0.2 sits under dialogue).
-3. Fill `epNN.json` from the approved script's shot list and the clip IDs/URLs in `../ASSETS.md`.
+1. Add the music bed and SFX files, then set their volumes (a bed at about 0.15–0.2 sits under dialogue).
+2. Fill `epNN.json` from the approved script's shot list and the clip IDs/URLs in `../ASSETS.md`.

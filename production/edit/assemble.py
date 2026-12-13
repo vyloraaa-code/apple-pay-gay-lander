@@ -291,14 +291,16 @@ def assemble(edl_path: Path, out_override: str | None, keep: bool) -> Path:
     if wm:
         wm_png = fetch(wm["path"], base, cache)
         inputs += ["-loop", "1", "-i", str(wm_png)]
-        width = int(wm.get("width", 430))
-        mb = int(wm.get("margin_bottom", 110))
+        width = int(wm.get("width", 432))
+        # Default per BIBLE 4b-A: centred at 75% of frame height. "margin_bottom" pins it to the bottom edge instead.
+        wy = (f"H-h-{int(wm['margin_bottom'])}" if "margin_bottom" in wm
+              else f"{int(H * float(wm.get('y', 0.75)))}-h/2")
         start = float(wm.get("start", 0))
         opacity = float(wm.get("opacity", 1.0))
         op = f",colorchannelmixer=aa={opacity}" if opacity < 1 else ""
         fc.append(f"[{n}:v]format=rgba,scale={width}:-1:flags=lanczos{op}[wm]")
         en = f":enable='gte(t,{start:.3f})'" if start > 0 else ""
-        fc.append(f"[{vlast}][wm]overlay=(W-w)/2:H-h-{mb}:format=auto{en}[vw]")
+        fc.append(f"[{vlast}][wm]overlay=(W-w)/2:{wy}:format=auto{en}[vw]")
         vlast = "vw"
         n += 1
     fc.append(f"[{vlast}]format=yuv420p[vout]")
