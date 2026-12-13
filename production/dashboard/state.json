@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-13T11:48:50Z",
+ "fetched_at": "2026-12-13T11:55:47Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
   "Showrunner": {
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
-   "bucket": "waiting",
+   "bucket": "blocked",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Pilot done; full Episode 1 under way",
+   "note": "Full EP01 renders end to end (~57 s, slates for missing shots); opening sent for your review",
    "needs": null
   },
   "Script Writer": {
@@ -33,16 +33,16 @@
   },
   "Voice & Lip Sync": {
    "id": "session_01VJvi8JAUHD7rSF6DavDPjS",
-   "bucket": "blocked",
+   "bucket": "waiting",
    "created_at": "2026-12-13T08:17:48Z",
-   "note": "Oalgo’s EP01 lines done (42.3 cr on voice); asks how to voice Bex",
+   "note": "Oalgo lines done; Bex voice waits on your choice",
    "needs": null
   },
   "Editor": {
    "id": "session_01VJvi8FM891xh1dUd7WLniN",
-   "bucket": "working",
+   "bucket": "waiting",
    "created_at": "2026-12-13T08:17:50Z",
-   "note": "Full EP01 edit list: 30 shots, title cards, music and SFX cues",
+   "note": "S01 with Oalgo voice, S05/S07 voice-overs in; captions timed",
    "needs": null
   },
   "QC Checker": {
