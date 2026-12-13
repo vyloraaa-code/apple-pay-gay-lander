@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T11:07:32Z",
+ "fetched_at": "2026-12-13T11:13:49Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
@@ -7,7 +7,7 @@
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
    "bucket": "blocked",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Asks which Google AI plan you have, if any",
+   "note": "Asks: third try at shot 01 with a calmer prompt (16 cr) if both jobs are still stuck at ~11:17?",
    "needs": null
   },
   "Script Writer": {
@@ -26,9 +26,9 @@
   },
   "Video Creator": {
    "id": "session_01VJvi8Jm5dd4VKAVgzCdLPb",
-   "bucket": "working",
+   "bucket": "waiting",
    "created_at": "2026-12-13T08:17:47Z",
-   "note": "Resubmitted shot 01 on Veo (16 cr) after the first render stalled",
+   "note": "Shot 01 resubmit rendering ~9 min; first try also stalled",
    "needs": null
   },
   "Voice & Lip Sync": {
@@ -108,6 +108,11 @@
   }
  },
  "needs": [
+  {
+   "title": "Shot 01: third try if still stuck?",
+   "body": "Both Veo jobs for shot 01 are still rendering. If neither finishes by about 11:17, should Video Creator make a third try with a calmer prompt for 16 credits?",
+   "where": "Answer in the Showrunner session"
+  },
   {
    "title": "Which Google AI plan do you have?",
    "body": "The Showrunner is asking whether you have a Google AI plan, and which one.",
