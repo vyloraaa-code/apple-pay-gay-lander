@@ -1,10 +1,10 @@
 {
   "episode": "ep01-pilot",
-  "output": "../out/ep01-pilot.mp4",
+  "output": "out/ep01-pilot.mp4",
   "captions": { "font": "Inter Black", "size": 104, "y": 0.55 },
   "watermark": { "path": "assets/made-with-cantina-banner.png", "width": 432, "y": 0.75, "start": 0 },
   "music": [ { "path": "music/chase.mp3", "start": 0, "volume": 0.16, "duck": true, "fade": 0.4 } ],
-  "sfx": [ { "path": "sfx/alarm.wav", "at": 0.0, "volume": 0.25 } ],
+  "sfx": [ { "path": "sfx/alarm.wav", "at": 0.0, "volume": 0.22 } ],
   "shots": [
     {
       "id": "S01",
@@ -12,8 +12,19 @@
       "in": 0.0, "out": 2.9,
       "text": "Help! The keys are chasing me!",
       "speech": [[0.0, 0.6, "Help!"], [1.4, 2.9, "The keys are chasing me!"]],
-      "_audio_todo": "when Voice delivers the Oalgo swap, add: \"audio\": {\"path\": \"stems/<swapped>.wav\", \"offset\": 0.0}",
+      "lufs": -16,
+      "_audio_todo": "original Veo voice for now; when Voice delivers the Oalgo swap add \"audio\": {\"path\": \"stems/<swapped>.wav\", \"offset\": 0.0}",
       "sfx": [ { "path": "sfx/keys_jingle.wav", "at": 0.0, "volume": 0.35 } ]
+    },
+    {
+      "id": "S03",
+      "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101251_594a7e0f-3bfd-4801-b162-c2dbe78994e4.mp4",
+      "in": 0.0, "out": 4.5,
+      "text": "Keys keys keys Oalgo! Oalgo!",
+      "speech": [[0.0, 2.0, "Keys keys keys"], [2.4, 4.4, "Oalgo! Oalgo!"]],
+      "lufs": -16,
+      "_note": "Wan 2.7 clip with the meme chant baked in (user decision, risk accepted). Chant runs 0-4.4 s; visuals thin around 2.5 s and refill by 3 s.",
+      "sfx": [ { "path": "sfx/keys_jingle.wav", "at": 0.2, "volume": 0.3 } ]
     }
   ]
 }
