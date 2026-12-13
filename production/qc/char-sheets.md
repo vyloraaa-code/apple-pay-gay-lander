@@ -111,3 +111,13 @@ QC compared it with Oalgo sheet 4963a161 and photo ea7ff3c7. It's logged at 1.75
 | Sanana Bex a3f85761 | ✅ (the waiver is recorded in bible §3) |
 | Kid Oalgo 6a2e0439 | ✅ |
 | **Piegengoo** | ❌ the retake is pending the user. **Shots with Piegengoo (02, 10, 11, 13, 15, 20, 26) must not start until it passes.** Shots without him may start. |
+
+---
+
+# Piegengoo, closed on the user's decision (2026-12-13)
+**The user approved sheet 67b414c0 as-is:** an athletic build, a realistic rock-pigeon head, orange-red eyes and pink lips. The @pigeongoo official-bot look (b912c5d5) is **dropped**, and bible §3 is updated. QC's earlier FAIL is withdrawn. **VERDICT: PASS (user decision).**
+- **The patch:** this sheet shows a ringed planet. It's corrected in the stills, not by a retake: every still prompt with Piegengoo must carry the master-patch line (the Oalgo 4963a161 patch: an orange disc with a rocket, JUPITER ONE, no rings), plus the Oalgo sheet attached. **At the stills gate, QC fails any Piegengoo still whose patch shows rings.**
+- From now on, stills are gated against 67b414c0 for Piegengoo's head and build.
+
+## Sheet gate: COMPLETE ✅
+Oalgo 4963a161 · Keys 70a1ba6b · Sanana Bex a3f85761 · Piegengoo 67b414c0 · Kid Oalgo 6a2e0439. All shots may go to stills.
