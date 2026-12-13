@@ -83,3 +83,25 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Image Generator | ep01 stills retake | shot 14 (real helmet instead of cardboard) | gpt_image_2 | 1.25 | 547487be-7048-482b-a580-b71ff68c6318 |
 | 2026-12-13 | Image Generator | ep01 stills retake | shot 17 (key faces in watermark band) | gpt_image_2 | 1.25 | 9bd2173a-2b65-4c83-bb84-2bfb9c85902b |
 | 2026-12-13 | Image Generator | ep01 stills retake | shot 22 (key faces in watermark band) | gpt_image_2 | 1.25 | 55234d90-1efd-44da-be56-4c97897b51a1 |
+| 2026-12-13 | Video Creator | ep01 | shot 02 clip (start_image 6813a52f) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 8738a8db-969c-4543-9e51-e65abd0ecfd3 |
+| 2026-12-13 | Video Creator | ep01 | shot 05 clip (start_image 7fe6a6ba) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 82d00ffb-c2ee-4ea9-85ee-cba0224d438b |
+| 2026-12-13 | Video Creator | ep01 | shot 06 clip (start_image 2bcd0251) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 520cda83-1d11-495a-bdc7-76e958b4c46d |
+| 2026-12-13 | Video Creator | ep01 | shot 07 clip (start_image a8ea8e2c) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 4e11a2c4-24f2-4b64-be0a-59ad4611e69b |
+| 2026-12-13 | Video Creator | ep01 | shot 08 clip (start_image 590d82da) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | c39b7ae0-1df3-46ee-b1c9-e487cbdbd900 |
+| 2026-12-13 | Video Creator | ep01 | shot 09 clip (start_image 8656b721) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | ed7a895e-fbc4-445d-b144-82d39e9e9649 |
+| 2026-12-13 | Video Creator | ep01 | shot 10 clip (start_image 2086cdc8) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 66849c59-9904-42b1-a758-944965aae7e4 |
+| 2026-12-13 | Video Creator | ep01 | shot 12 clip (start_image 4e30a62c) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | f4a635e6-e430-43fd-826a-3cd043a7f562 |
+| 2026-12-13 | Video Creator | ep01 | shot 13 clip (start_image c9776b53) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | b8bc82c3-d911-4429-a626-79ff03bbb629 |
+| 2026-12-13 | Video Creator | ep01 | shot 15 clip (start_image d42772fb) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | b0e94146-bc90-4aa1-9819-8c5365365552 |
+| 2026-12-13 | Video Creator | ep01 | shot 16 clip (start_image 7a5df923) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 71fac035-190d-43e9-884a-aabc5a246b15 |
+| 2026-12-13 | Video Creator | ep01 | shot 18 clip (start_image df039f15) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | ecb6d3a4-df91-45f2-ac48-cb7b4c68090d |
+| 2026-12-13 | Video Creator | ep01 | shot 19 clip (start_image bd191f88) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 2c50e043-df0b-4f44-8e0b-59b67503530f |
+| 2026-12-13 | Video Creator | ep01 | shot 20 clip (start_image 7eb3e9b7) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 21caa4bf-ea62-48bd-8d5a-68e8c6f0b987 |
+| 2026-12-13 | Video Creator | ep01 | shot 21 clip (start_image c4f12fa5) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 5b212261-472e-42e8-b244-f3d3e4f4ec3e |
+| 2026-12-13 | Video Creator | ep01 | shot 23 clip (start_image 8e3f591b) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 13c02567-0d84-4f99-977f-375de2d4843f |
+| 2026-12-13 | Video Creator | ep01 | shot 24 clip (start_image 52345d9b) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 60e3be51-7fdf-4943-bd0e-3718ed2a1feb |
+| 2026-12-13 | Video Creator | ep01 | shot 25 clip (start_image 6a726574) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | ce6a6f08-0810-4b1b-b04c-8a8c69cecdb2 |
+| 2026-12-13 | Video Creator | ep01 | shot 27a clip (start_image 07ce0df2) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 85e4396b-d6de-4276-b8ce-81faccc1eb53 |
+| 2026-12-13 | Video Creator | ep01 | shot 27b clip (start_image fa906130) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | f0923073-b771-48da-ac13-8333026a63eb |
+| 2026-12-13 | Video Creator | ep01 | shot 28 clip (start_image a76d3f39) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 225e1e8d-b706-4351-ae05-b04d153eca28 |
+| 2026-12-13 | Video Creator | ep01 | shot 29 clip (start_image b2e945d4) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 9e8441b3-565e-451e-998f-b7b8fbebd3ff |
