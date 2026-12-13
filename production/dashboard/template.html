@@ -126,13 +126,16 @@ body::before{content:"";position:fixed;left:0;right:0;top:0;height:env(safe-area
 /* cast */
 .cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
 .cc{overflow:hidden;display:flex;flex-direction:column}
-.cc button{all:unset;cursor:zoom-in;aspect-ratio:1;background:var(--bg2);display:block;overflow:hidden}
+.cc button{all:unset;cursor:zoom-in;aspect-ratio:16/11;background:var(--bg2);display:block;overflow:hidden}
 .cc img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
 .cc button:hover img{transform:scale(1.04)}
 .cc .b{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
 .cc .role{color:var(--dim);font-size:13.5px}
 .cc .qc{font-size:13px;color:var(--cream);margin-top:6px}
-.k-redo{--c:var(--orange)}.k-ok{--c:var(--green)}.k-pending{--c:var(--blue)}.k-approved{--c:var(--green)}.k-rejected{--c:var(--red)}
+.k-redo{--c:var(--orange)}.k-superseded{--c:var(--faint)}
+.older{grid-column:1/-1;margin-top:6px}
+.older summary{cursor:pointer;color:var(--dim);font-weight:600;padding:8px 0}
+.older .cast{margin-top:10px;opacity:.75}.k-ok{--c:var(--green)}.k-pending{--c:var(--blue)}.k-approved{--c:var(--green)}.k-rejected{--c:var(--red)}
 /* episode */
 .story{display:flex;height:40px;border-radius:12px;overflow:hidden;gap:2px;margin-bottom:10px}
 .story a{flex:1;display:grid;place-items:center;font:700 11px "Chakra Petch",sans-serif;color:rgba(0,0,0,.55);text-decoration:none;background:var(--c);opacity:.85}
@@ -331,10 +334,13 @@ $('meters').innerHTML = C.caps.map(mrow).join('') + mrow({name: 'Episode 1 total
 $('budLead').textContent = `${fmt(C.spent)} credits spent so far, almost all on research and the character sheets. The big spend (video clips) hasn't started.`;
 
 /* cast */
-const ROLE = {'Oalgo': 'The hero', 'Piegengoo': 'Best friend', 'Commander Dill': 'The schemer', 'The Keys': 'The swarm'};
-const sheets = D.sheets, redo = sheets.filter(s => s.qc === 'redo').length;
-$('castLead').textContent = `${sheets.length} reference images. QC wants ${redo} redone before shot stills start; none is approved yet. Tap one to see it bigger.`;
-$('castGrid').innerHTML = sheets.map((s, i) => `<div class="panel cc"><button data-i="${i}" aria-label="Enlarge ${esc(s.character)}">${s.img ? `<img src="${s.img}" alt="${esc(s.character)}, ${esc(s.picture)}" loading="lazy">` : ''}</button><div class="b"><h3>${esc(s.character)}</h3><span class="role">${esc(ROLE[s.character] || '')} · ${esc(s.picture.replace(/^#\d+\s*/, ''))}</span><span class="pill k-${s.status}" style="align-self:start">${s.status === 'pending' ? 'Awaiting your OK' : esc(s.status)}</span>${s.qc_text ? `<span class="qc k-${s.qc}">${esc(s.qc_text)}</span>` : ''}</div></div>`).join('');
+const ROLE = {'Oalgo': 'The hero', 'Piegengoo': 'Best friend', 'Commander Dill': 'The schemer', 'Banana character': 'The schemer', 'The Keys': 'The swarm'};
+const sheets = D.sheets, live = sheets.filter(x => x.status === 'pending' || x.status === 'approved'), old = sheets.filter(x => !live.includes(x));
+const qcPass = live.filter(x => x.qc === 'ok').length, qcFail = live.filter(x => x.qc === 'redo').length;
+$('castLead').textContent = `${live.length} current sheets: ${qcPass} passed QC${qcFail ? `, ${qcFail} failed` : ''}, ${live.filter(x => x.status === 'approved').length} approved. Tap one to see it bigger. Earlier versions are folded below.`;
+const SW = {pending: 'Awaiting your OK', approved: 'Approved', rejected: 'Rejected', superseded: 'Replaced'};
+const card = x => { const i = sheets.indexOf(x); return `<div class="panel cc"><button data-i="${i}" aria-label="Enlarge ${esc(x.character)}">${x.img ? `<img src="${x.img}" alt="${esc(x.character)}, ${esc(x.picture)}" loading="lazy">` : ''}</button><div class="b"><h3>${esc(x.character)}</h3><span class="role">${esc(ROLE[x.character] || '')}${ROLE[x.character] ? ' · ' : ''}${esc(x.picture.replace(/^#\d+\s*/, ''))}</span><span class="pill k-${x.status}" style="align-self:start">${SW[x.status] || esc(x.status)}</span>${x.qc_text ? `<span class="qc k-${x.qc}">${esc(x.qc_text)}</span>` : ''}</div></div>`; };
+$('castGrid').innerHTML = live.map(card).join('') + (old.length ? `<details class="older"><summary>Earlier versions (${old.length})</summary><div class="cast">${old.map(card).join('')}</div></details>` : '');
 $('castGrid').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const s = sheets[b.dataset.i]; if (!s.img) return; const lb = document.createElement('div'); lb.className = 'lb'; lb.innerHTML = `<img src="${s.img}" alt="">`; lb.onclick = () => lb.remove(); document.body.appendChild(lb); });
 
 /* episode */

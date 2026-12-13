@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T08:38:30Z",
+ "fetched_at": "2026-12-13T08:52:00Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
@@ -7,22 +7,22 @@
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
    "bucket": "blocked",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Waiting for your OK to redo 3 character sheets plus a Key leader image",
-   "needs": "Approve redoing the Oalgo, Keys and Piegengoo sheets plus one Key leader image (about 6 credits)"
+   "note": "Waiting on your calls: outline swaps, a new villain name, Piegengoo retake",
+   "needs": null
   },
   "Script Writer": {
    "id": "session_01VJvi8FQeycmDL7FgF5ct7A",
    "bucket": "blocked",
    "created_at": "2026-12-13T08:17:43Z",
-   "note": "EP01 script passed QC; paused until the Cantina brand files arrive",
-   "needs": "Upload the Cantina brand files (see item 1)"
+   "note": "Wrote the EP01 v3 outline; asks whether to apply changes 1–5",
+   "needs": null
   },
   "Image Generator": {
    "id": "session_01VJvi8GkrvYRgB5XDyjJc1N",
    "bucket": "blocked",
    "created_at": "2026-12-13T08:17:45Z",
-   "note": "Uploading 2 reference images for the character redo",
-   "needs": "Approve the Higgsfield “Sandbox Exec” permission prompt in this session"
+   "note": "Made 4 new sheets; asks keep or redo Piegengoo",
+   "needs": null
   },
   "Video Creator": {
    "id": "session_01VJvi8Jm5dd4VKAVgzCdLPb",
@@ -35,28 +35,28 @@
    "id": "session_01VJvi8JAUHD7rSF6DavDPjS",
    "bucket": "blocked",
    "created_at": "2026-12-13T08:17:48Z",
-   "note": "Transcribing voice samples; cloning next",
-   "needs": "Approve the Higgsfield “Sandbox Exec” permission prompt in this session"
+   "note": "Asks if “Peigengoo clean” is the official pigeon voice",
+   "needs": null
   },
   "Editor": {
    "id": "session_01VJvi8FM891xh1dUd7WLniN",
-   "bucket": "completed",
+   "bucket": "working",
    "created_at": "2026-12-13T08:17:50Z",
-   "note": "Assembly pipeline ready; needs the real watermark, music and SFX",
+   "note": "Added the official Made with Cantina watermark",
    "needs": null
   },
   "QC Checker": {
    "id": "session_01VJvi8Findc1wkbboeVCbxa",
-   "bucket": "review_ready",
+   "bucket": "blocked",
    "created_at": "2026-12-13T08:17:52Z",
-   "note": "Script re-check PASS; sheet QC asks for a redo of Oalgo, Piegengoo and the Keys",
+   "note": "Sheets re-check: Oalgo, Keys, Bex pass; Piegengoo fails. Flags v3 outline as too close to the competitor",
    "needs": null
   },
   "Dashboard": {
    "id": "session_01VJvi8G8Sw2vCqHFFmgtxbV",
    "bucket": "working",
    "created_at": "2026-12-13T08:30:40Z",
-   "note": "Redesigning Production HQ",
+   "note": "Refreshing Production HQ",
    "needs": null
   }
  },
@@ -66,55 +66,57 @@
   "9c5f5322-20e1-45a4-bb8f-f09ae6f8e295": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081929_9c5f5322-20e1-45a4-bb8f-f09ae6f8e295.png",
   "e3ec1006-052f-4af5-8ed9-2590d827b436": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081833_e3ec1006-052f-4af5-8ed9-2590d827b436.png",
   "8e75e0a6-84b5-4c40-9a3b-fd33e860a74d": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081834_8e75e0a6-84b5-4c40-9a3b-fd33e860a74d.png",
-  "4683348d-33fa-44e8-bfb1-1e9fd175d268": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081834_4683348d-33fa-44e8-bfb1-1e9fd175d268.png"
+  "4683348d-33fa-44e8-bfb1-1e9fd175d268": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081834_4683348d-33fa-44e8-bfb1-1e9fd175d268.png",
+  "4963a161-86ee-42e6-ac57-2163e5d21bb3": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_083550_4963a161-86ee-42e6-ac57-2163e5d21bb3.png",
+  "a1c3a1d2-e28f-464c-bacc-32929ce94201": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_083549_a1c3a1d2-e28f-464c-bacc-32929ce94201.png",
+  "67b414c0-f830-4554-8602-49baeb7b6ee9": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_084457_67b414c0-f830-4554-8602-49baeb7b6ee9.png",
+  "a3f85761-8d5e-42a1-8e84-a4e4833cde9a": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_083550_a3f85761-8d5e-42a1-8e84-a4e4833cde9a.png",
+  "70a1ba6b-c990-4421-b148-010ef55d99c4": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_083551_70a1ba6b-c990-4421-b148-010ef55d99c4.png"
  },
  "stage_overrides": {},
  "needs": [
   {
-   "title": "Upload the Cantina brand files",
-   "body": "The “Made with Cantina” banner PNG and the Cantina app screenshot, as files. Shots 10, 11 and 29 and the watermark can’t be made without them.",
-   "where": "Send to the Showrunner"
-  },
-  {
-   "title": "Approve the character redo",
-   "body": "QC wants new sheets for Oalgo, Piegengoo and the Keys, plus a Key leader image: about 6 credits.",
+   "title": "Decide the EP01 v3 story",
+   "body": "QC says the outline is too close to the competitor's Part 1. Approve the writer's changes 1–5, and say whether the keys chant out loud or only as a sound effect.",
    "where": "Answer in the Showrunner session"
   },
   {
-   "title": "Click “Allow” on 2 permission prompts",
-   "body": "Image Generator and Voice & Lip Sync are each waiting for you to approve a Higgsfield “Sandbox Exec” step.",
-   "where": "Open sessions 2 and 4"
+   "title": "Name a new villain",
+   "body": "Sanana Bex replaced Commander Dill, but QC flagged originality. Pick the villain's name and confirm the Cantina bot it is based on.",
+   "where": "Answer in the Showrunner session"
   },
   {
-   "title": "Look over the cast sheets",
-   "body": "No bot can see the images. Check the six sheets below and tell the Showrunner which look right.",
+   "title": "Piegengoo: keep or retake?",
+   "body": "The athletic v3 sheet fails QC because the head doesn't match @pigeongoo. Keep it, or retake the head for about 1.5 credits.",
+   "where": "Answer in the Showrunner session"
+  },
+  {
+   "title": "Confirm Piegengoo's voice",
+   "body": "Is the existing “Peigengoo clean” voice the official pigeon voice? If so, Voice can skip cloning it.",
+   "where": "Open session 4, Voice & Lip Sync"
+  },
+  {
+   "title": "Approve the new cast sheets",
+   "body": "Oalgo v2, the gold Keys and the banana character passed QC. Check them in the cast section and give the final OK.",
    "where": "Cast section below"
   }
  ],
  "sheet_qc": {
-  "3161ba07-dc3b-40a0-918b-396d4f8f9196": [
-   "redo",
-   "Redo: face must match the official Cantina Oalgo"
-  ],
-  "c1c18c31-4d7b-4b97-954e-6c06cbb35fcf": [
+  "4963a161-86ee-42e6-ac57-2163e5d21bb3": [
    "ok",
-   "QC OK: keep"
+   "QC pass"
   ],
-  "9c5f5322-20e1-45a4-bb8f-f09ae6f8e295": [
-   "redo",
-   "Redo with the new face, one face only"
-  ],
-  "e3ec1006-052f-4af5-8ed9-2590d827b436": [
-   "redo",
-   "Redo: match the @pigeongoo reference"
-  ],
-  "8e75e0a6-84b5-4c40-9a3b-fd33e860a74d": [
+  "70a1ba6b-c990-4421-b148-010ef55d99c4": [
    "ok",
-   "QC OK: patch fixed in the stills"
+   "QC pass"
   ],
-  "4683348d-33fa-44e8-bfb1-1e9fd175d268": [
+  "a3f85761-8d5e-42a1-8e84-a4e4833cde9a": [
+   "ok",
+   "QC pass on the look; name and originality still to confirm"
+  ],
+  "67b414c0-f830-4554-8602-49baeb7b6ee9": [
    "redo",
-   "Redo: gold Keyalgo keys with Oalgo’s face"
+   "QC fail: head doesn’t match @pigeongoo"
   ]
  }
 }
