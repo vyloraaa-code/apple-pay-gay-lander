@@ -28,3 +28,15 @@ Ledger: both stills are logged at 1 credit each ✅. **Pilot spend so far: 27.5 
 **Note for the Writer (continuity):** bible §3 now sets the main set as a **zero-G** corridor, and still 01 shows Oalgo floating and diving. The script's wording ("sprints", "runs", and fix E, which made the crew stand instead of float) is from before that. Decide on one rule, zero-G everywhere or artificial gravity, and align the action lines before the full stills batch, or the continuity will jump between shots.
 
 **Update (2026-12-13, user correction):** Oalgo v3 86fb4697 was **rejected** by the user, so Oalgo stays on sheet 4963a161 (PASS), and the NASA-patch issue is moot. **Still 01 646703fc is VOID** because it used v3, and it has to be redone with 4963a161 plus the brass keys. **Still 03 65f23710: PASS stands.** Keys v3 a7758d46: PASS. Kid Oalgo: PASS (built on 4963a161). Gravity: bible §3 now says **normal gravity everywhere**, with no floating. QC will fail any still that shows floating characters.
+
+## Pilot still 01 redo: 34b67a83 (Oalgo 4963a161 + brass Keys v3), 2026-12-13
+| Check | Result | Note |
+|---|---|---|
+| Oalgo likeness | ✅ | Matches sheet 4963a161: the egg dome, inflated cheeks, heavy pouting lip and tan skin, mid-scream. |
+| Normal gravity | ✅ | A running stride: his front boot is about to plant on the floor and his body leans forward. He reads as running, not floating. Only the keys fly, which is correct. |
+| No NASA | ✅ | The patch has only "JUPITER ONE" and no other text. |
+| Master patch | ✅ | An orange disc with a navy center and a rocket, no rings. Blue ring, flag on the left arm, two-button box, gloves ✅. |
+| Keys v3 | ✅ | Slim brass skeleton keys with Oalgo faces in the bows, swarming the white padded corridor with red beacons ✅. |
+| Watermark band | ✅ | Only his front boot is behind the banner, and his face and the keys are clear. The two blurred foreground keys are at the far left and lower right, outside the band. |
+
+**VERDICT: PASS.** Pilot stills 01 (34b67a83) and 03 (65f23710) are both PASS and ready for clips.
