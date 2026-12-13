@@ -265,6 +265,67 @@ def activity(ledger_rows, since):
     return ev[:15]
 
 
+# ---------- live studio snapshot ----------
+MEDIA = os.path.join(HERE, "media")
+
+
+def video_poster(job_id, url):
+    """Poster frame (inlined) plus a small 540p mp4 in media/ for upload as an artifact asset."""
+    os.makedirs(MEDIA, exist_ok=True)
+    os.makedirs(THUMBS, exist_ok=True)
+    poster = os.path.join(THUMBS, job_id + ".jpg")
+    small = os.path.join(MEDIA, job_id + ".mp4")
+    if url and not (os.path.exists(poster) and os.path.exists(small)):
+        try:
+            raw = os.path.join(MEDIA, job_id + ".src.mp4")
+            open(raw, "wb").write(urllib.request.urlopen(url, timeout=120).read())
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "0.5", "-i", raw, "-frames:v", "1",
+                            "-vf", "scale=300:-2", poster])
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-vf", "scale=-2:540",
+                            "-c:v", "libx264", "-crf", "30", "-preset", "veryfast", "-c:a", "aac", "-b:a", "64k",
+                            "-movflags", "+faststart", small])
+            os.remove(raw)
+        except Exception as e:
+            print("video failed", job_id, e)
+    if os.path.exists(poster):
+        return "data:image/jpeg;base64," + base64.b64encode(open(poster, "rb").read()).decode()
+    return None
+
+
+def job_labels():
+    """job id -> human label from ASSETS.md rows."""
+    md = read("ASSETS.md")
+    out = {}
+    for r in table_rows(section(md, "Character sheets"), "| Character"):
+        if len(r) >= 4: out[r[3]] = f"{r[0]} sheet"
+    for r in table_rows(section(md, "Shot stills"), "| Ep"):
+        if len(r) >= 3: out[r[2]] = f"{r[0].upper()} shot {r[1]} still"
+    for r in table_rows(section(md, "Video clips"), "| Ep"):
+        if len(r) >= 3: out[r[2]] = f"{r[0].upper()} shot {r[1]} clip"
+    for ln in read("LEDGER.md").splitlines():
+        m = re.search(r"([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})", ln)
+        if m and m.group(1) not in out:
+            c = [x.strip() for x in ln.strip("|").split("|")]
+            if len(c) > 3: out[m.group(1)] = c[3][:70]
+    return out
+
+
+def studio(state):
+    labels = job_labels()
+    media = state.get("media", {})
+    out = []
+    for g in state.get("generations", []):
+        img = vid = None
+        if g.get("status") == "completed":
+            if g["type"] == "image":
+                img = thumb(g["id"], g.get("url"), 360)
+            elif g["type"] == "video":
+                img = video_poster(g["id"], g.get("url"))
+                vid = media.get(g["id"])
+        out.append({**g, "label": labels.get(g["id"], ""), "img": img, "video": vid})
+    return out, labels
+
+
 def main():
     state = json.load(open(os.path.join(HERE, "state.json")))
     L = ledger()
@@ -285,6 +346,7 @@ def main():
         {"name": "EP01 voice", "spent": spent.get("voice", 0), "cap": 20, "note": "Cantina voice swap"},
     ]
     ep_total = round(sum(spent.get(k, 0) for k in ("stills", "clips", "retakes", "voice")), 2)
+    gens, labels = studio(state)
     data = {
         "built_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "sessions_at": state.get("fetched_at"),
@@ -300,6 +362,8 @@ def main():
         "voice": voice,
         "activity": activity(L, "2026-12-13T07:00:00Z"),
         "needs": state.get("needs", []),
+        "gens": gens,
+        "labels": labels,
     }
     tpl = open(os.path.join(HERE, "template.html"), encoding="utf-8").read()
     blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")

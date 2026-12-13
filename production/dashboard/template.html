@@ -136,6 +136,48 @@ body::before{content:"";position:fixed;left:0;right:0;top:0;height:env(safe-area
 .older{grid-column:1/-1;margin-top:6px}
 .older summary{cursor:pointer;color:var(--dim);font-weight:600;padding:8px 0}
 .older .cast{margin-top:10px;opacity:.75}.k-ok{--c:var(--green)}.k-pending{--c:var(--blue)}.k-approved{--c:var(--green)}.k-rejected{--c:var(--red)}
+/* studio */
+.sthead{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.feed{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--dim);background:var(--bg2);border:1px solid var(--edge);border-radius:99px;padding:4px 12px}
+.feed i{width:8px;height:8px;border-radius:50%;background:var(--faint)}
+.feed.on{color:var(--teal);border-color:rgba(0,229,199,.4)}
+.feed.on i{background:var(--teal);box-shadow:0 0 8px var(--teal);animation:blink 1.4s infinite}
+.feed.err{color:var(--orange)}
+.gate{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:16px 18px;border-radius:16px;border:1px dashed rgba(0,229,199,.45);background:rgba(0,229,199,.06);margin-bottom:18px}
+.gate p{flex:1 1 320px;color:var(--dim);font-size:14.5px}
+.gate button{font:600 15px Inter,sans-serif;color:#03140f;background:var(--teal);border:0;border-radius:12px;padding:11px 18px;cursor:pointer;min-height:44px}
+.gate button:hover{filter:brightness(1.1)}
+.gate button:disabled{opacity:.6;cursor:wait}
+.lane{margin-top:8px}
+.lane h3{margin:14px 0 12px;font-size:17px;display:flex;gap:10px;align-items:baseline}
+.lane h3 small{color:var(--dim);font:400 14px Inter,sans-serif}
+.active{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.empty{color:var(--faint);font-size:14.5px;padding:18px;border:1px dashed var(--edge2);border-radius:14px;grid-column:1/-1}
+.job{position:relative;overflow:hidden;padding:14px 16px;display:flex;flex-direction:column;gap:8px;border-radius:16px}
+.job::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:40%;background:linear-gradient(90deg,transparent,var(--teal),transparent);animation:sweep 1.8s linear infinite}
+@keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(260%)}}
+.job .row{display:flex;align-items:center;gap:10px}
+.tico{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb,var(--tc) 18%,transparent);color:var(--tc);flex:none}
+.tico svg{width:18px;height:18px}
+.t-image{--tc:#ff74b8}.t-video{--tc:#5aa9ff}.t-audio{--tc:#ffd166}.t-3d{--tc:#9be15d}
+.job b{font-size:15px}
+.job .el{margin-left:auto;font:600 14px "Chakra Petch",sans-serif;color:var(--teal);font-variant-numeric:tabular-nums}
+.job p,.tile p{color:var(--dim);font-size:13.5px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.done{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(180px,42vw),1fr));gap:12px}
+.tile{overflow:hidden;display:flex;flex-direction:column;border-radius:14px}
+.tile .pv{aspect-ratio:4/3;background:var(--bg2);display:grid;place-items:center;position:relative;overflow:hidden}
+.tile .pv img,.tile .pv video{width:100%;height:100%;object-fit:cover;display:block}
+.tile .pv .tico{width:52px;height:52px;border-radius:16px}
+.tile .pv .tico svg{width:26px;height:26px}
+.tile .pv .new{position:absolute;left:8px;top:8px;font:700 11px Inter,sans-serif;background:var(--teal);color:#03140f;border-radius:6px;padding:2px 7px}
+.wave{display:flex;align-items:center;gap:3px;height:40px}
+.wave i{width:4px;border-radius:2px;background:#ffd166;opacity:.75}
+.tile .b{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px}
+.tile b{font-size:14px;line-height:1.3}
+.tile .m{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 8px;font-size:12.5px;color:var(--faint)}
+.tile .m a{white-space:nowrap}
+.tile a{color:var(--teal);text-decoration:none;font-weight:600}
+.tile.fail .pv{background:repeating-linear-gradient(135deg,rgba(255,84,104,.18) 0 8px,transparent 8px 16px)}
 /* episode */
 .story{display:flex;height:40px;border-radius:12px;overflow:hidden;gap:2px;margin-bottom:10px}
 .story a{flex:1;display:grid;place-items:center;font:700 11px "Chakra Petch",sans-serif;color:rgba(0,0,0,.55);text-decoration:none;background:var(--c);opacity:.85}
@@ -180,7 +222,7 @@ body::before{content:"";position:fixed;left:0;right:0;top:0;height:env(safe-area
 
 <div class="bar"><div class="wrap">
   <div class="brand">OALGO <b>×</b> JUPITER</div>
-  <nav class="nav"><a href="#now">Now</a><a href="#pipeline">Pipeline</a><a href="#crew">Crew</a><a href="#budget">Budget</a><a href="#cast">Cast</a><a href="#episode">Episode 1</a><a href="#log">Log</a></nav>
+  <nav class="nav"><a href="#now">Now</a><a href="#studio">Live studio</a><a href="#pipeline">Pipeline</a><a href="#crew">Crew</a><a href="#budget">Budget</a><a href="#cast">Cast</a><a href="#episode">Episode 1</a><a href="#log">Log</a></nav>
   <div class="live" title="Time Episode 1 has been in production"><i id="liveDot"></i><span id="clockBar">00:00:00</span></div>
 </div></div>
 
@@ -199,6 +241,14 @@ body::before{content:"";position:fixed;left:0;right:0;top:0;height:env(safe-area
     </div>
   </div>
   <div class="panel asks" id="asks"><header><b id="askN">0</b><h2>Waiting on you</h2></header><div class="askgrid" id="askGrid"></div></div>
+
+  <section id="studio" style="border-top:0;padding-top:40px">
+    <div class="sthead"><h2>Live studio</h2><span class="feed" id="feedState"><i></i><span>Snapshot</span></span></div>
+    <p class="lead" id="studioLead">Every image, video clip and music cue as it is being made.</p>
+    <div id="liveGate" class="gate" hidden><p>Turn on the live feed to watch generations appear here as they happen. The page reads your Higgsfield job list every 30 seconds; it never starts or pays for anything.</p><button id="liveBtn" type="button">Turn on live feed</button></div>
+    <div class="lane"><h3>Making now <small id="activeN"></small></h3><div class="active" id="activeList"></div></div>
+    <div class="lane"><h3>Just finished <small id="doneN"></small></h3><div class="done" id="doneList"></div></div>
+  </section>
 
   <section id="pipeline">
     <h2>Pipeline</h2>
@@ -359,6 +409,71 @@ $('actList').innerHTML = `<div class="shots">${E.shots.map(s => {
   const base = who.replace(/\s*\(.*\)/, '').toUpperCase(); const col = SPK[base] || '#8a9bbd';
   return `<div class="panel shot${/AD$/.test(a) ? ' ad' : ''}" id="shot-${esc(s.n)}" style="--c:${actCol[a]}">${s.img ? `<img src="${s.img}" alt="">` : ''}<div class="top"><span class="n">${esc(s.n)}</span><span class="act">${esc(nice(a))}</span></div><div class="spk"><span class="av" style="--a:${col}">${esc(base.slice(0, 1))}</span><span class="sp">${esc(who.toLowerCase())}</span></div><q>${esc(line)}</q><div class="st"><span class="k-${s.still ? 'done' : 'waiting'}"><i class="dot"></i>Still ${s.still ? 'ready' : 'to do'}</span><span class="k-${s.clip ? 'done' : 'waiting'}"><i class="dot"></i>Clip ${s.clip ? 'ready' : 'to do'}</span><span>${esc(s.len)} s</span></div></div>`;
 }).join('')}</div>`;
+
+/* live studio */
+{
+const T0s = ms(D.start) / 1000, ICO = {
+  image: '<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/>',
+  video: '<rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/>',
+  audio: '<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
+  '3d': '<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>'};
+const ico = t => `<span class="tico t-${esc(t)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICO[t] || ICO.image}</svg></span>`;
+const baked = Object.fromEntries((D.gens || []).map(g => [g.id, g]));
+const DONE = new Set(['completed']), FAIL = new Set(['failed', 'nsfw', 'ip_detected', 'cancelled', 'canceled', 'error']);
+const MODEL = {gpt_image_2_6: 'GPT Image', seedream_5_5: 'Seedream', soul_2: 'Soul', text2image_soul_v2: 'Soul', veo3_1: 'Veo 3.1', elevenlabs_music_v2_5: 'ElevenLabs music', video_analysis: 'Video analysis'};
+const mname = m => MODEL[m] || String(m || '').replace(/_/g, ' ');
+const tname = t => ({image: 'Image', video: 'Video clip', audio: 'Audio', '3d': '3D'})[t] || 'Job';
+const safeUrl = u => typeof u === 'string' && u.startsWith('https://') ? u : '';
+const wave = id => { let h = 0; for (const c of String(id)) h = (h * 31 + c.charCodeAt(0)) >>> 0; let b = ''; for (let i = 0; i < 18; i++) { h = h * 16807 % 2147483647; b += `<i style="height:${8 + h % 32}px"></i>`; } return `<div class="wave">${b}</div>`; };
+let items = (D.gens || []).slice(), liveAt = null, isLive = false;
+const norm = g => { const r = g.results || {}; const p = g.params || {};
+  return {id: String(g.id || ''), type: String(g.type || 'image'), status: String(g.status || ''), model: String(g.model || ''), prompt: String(p.prompt || g.prompt || '').slice(0, 220), url: safeUrl(r.rawUrl || r.url || (r.min && r.min.url) || g.url), created: Number(g.createdAt || g.created || 0)}; };
+const label = g => (D.labels || {})[g.id] || (baked[g.id] && baked[g.id].label) || '';
+const render = () => {
+  const mine = items.filter(g => g.created >= T0s).sort((a, b) => b.created - a.created);
+  const act = mine.filter(g => !DONE.has(g.status) && !FAIL.has(g.status));
+  const fin = mine.filter(g => DONE.has(g.status) || FAIL.has(g.status)).slice(0, 12);
+  const cnt = t => mine.filter(g => g.type === t && DONE.has(g.status)).length;
+  $('studioLead').textContent = `Made since production started: ${cnt('image')} images, ${cnt('video')} video clips, ${cnt('audio')} audio tracks.` + (isLive ? ' New jobs appear here within 30 seconds.' : ' Showing the snapshot from the last page rebuild.');
+  $('activeN').textContent = act.length ? `${act.length} running` : '';
+  $('activeList').innerHTML = act.length ? act.map(g => `<div class="panel job"><div class="row">${ico(g.type)}<b>${esc(label(g) || tname(g.type))}</b><span class="el" data-t="${g.created}">0:00</span></div><p>${esc(g.prompt)}</p><div class="row" style="font-size:12.5px;color:var(--faint)">${esc(mname(g.model))} · ${esc(g.status.replace(/_/g, ' ') || 'queued')}</div></div>`).join('')
+    : '<div class="empty">Nothing generating right now. When a bot starts an image, clip or track, it shows up here with a running timer.</div>';
+  $('doneN').textContent = fin.length ? `latest ${fin.length}` : '';
+  $('doneList').innerHTML = fin.length ? fin.map(g => { const b = baked[g.id] || {}, fail = FAIL.has(g.status);
+    const pv = b.video ? `<video src="${esc(b.video)}" poster="${b.img || ''}" muted loop playsinline preload="none" controls></video>` : b.img ? `<img src="${b.img}" alt="" loading="lazy">` : g.type === 'audio' ? wave(g.id) : ico(g.type);
+    const fresh = !b.id && !fail ? '<span class="new">NEW</span>' : '';
+    return `<div class="panel tile${fail ? ' fail' : ''}"><div class="pv">${pv}${fresh}</div><div class="b"><b>${esc(label(g) || tname(g.type))}</b><p>${esc(g.prompt)}</p><div class="m"><span>${fail ? 'Failed' : esc(mname(g.model))} · ${hm(g.created * 1000)}</span>${g.url && !fail ? `<a href="${esc(g.url)}" target="_blank" rel="noopener">Open ↗</a>` : ''}</div></div></div>`; }).join('')
+    : '<div class="empty">Finished images, clips and tracks land here.</div>';
+  tickJobs();
+};
+const tickJobs = () => document.querySelectorAll('.job .el').forEach(e => { const d = Math.max(0, Date.now() / 1000 - +e.dataset.t | 0); e.textContent = (d / 60 | 0) + ':' + String(d % 60).padStart(2, '0'); });
+setInterval(tickJobs, 1000);
+const feed = (cls, txt) => { const f = $('feedState'); f.className = 'feed ' + cls; f.lastElementChild.textContent = txt; };
+render();
+const MSG = {needs_reauth: 'Reconnect Higgsfield in claude.ai Settings → Connectors', server_not_connected: "Higgsfield isn't connected: check claude.ai Settings → Connectors", selection_required: 'Choose which Higgsfield connector to use', not_in_manifest: 'Live feed is off for this page', blocked_by_policy: 'Live feed is unavailable here', approval_required: 'Live feed needs your OK'};
+const onErr = e => { const c = e && e.code; if (['needs_reauth', 'server_not_connected', 'blocked_by_policy', 'not_in_manifest', 'selection_required'].includes(c)) { isLive = false; items = (D.gens || []).slice(); render(); }
+  if (c === 'approval_required' || c === 'not_in_manifest') $('liveGate').hidden = false;
+  feed('err', MSG[c] || (c === 'server_unavailable' ? 'Higgsfield is not answering; retrying' : 'Live feed paused')); };
+let unwatch = null;
+const watch = mcp => { if (unwatch) return; unwatch = mcp.watchTool('Higgsfield', 'show_generations', {only_completed: false, size: 30}, ev => {
+  if (ev.type === 'error') return onErr(ev.error);
+  const p = ev.result && ev.result.payload; const list = p && Array.isArray(p.items) ? p.items : null; if (!list) return;
+  const seen = new Map((D.gens || []).map(g => [g.id, g])); list.map(norm).forEach(g => seen.set(g.id, g)); items = [...seen.values()];
+  isLive = true; liveAt = ev.result.cache ? ev.result.cache.storedAt : Date.now(); $('liveGate').hidden = true; feed('on', 'Live'); render(); }, {refetchInterval: 30000}); };
+(async () => {
+  const mcp = window.claude && window.claude.use ? await window.claude.use('mcp').catch(() => null) : null;
+  if (!mcp) { feed('', 'Snapshot'); return; }
+  const perms = await window.claude.use('permissions').catch(() => null);
+  const st = perms ? await perms.state('mcp:Higgsfield').catch(() => 'unavailable') : 'prompt';
+  if (st === 'granted') { watch(mcp); return; }
+  if (st === 'denied' || st === 'unavailable') { feed('', 'Snapshot'); return; }
+  $('liveGate').hidden = false;
+  $('liveBtn').onclick = async () => { const b = $('liveBtn'); b.disabled = true; b.textContent = 'Connecting…';
+    try { await mcp.callTool('Higgsfield', 'show_generations', {only_completed: false, size: 30}, {cache: {staleTime: 0, gcTime: 300000}}); watch(mcp); }
+    catch (e) { onErr(e); } finally { b.disabled = false; b.textContent = 'Turn on live feed'; } };
+})();
+setInterval(() => { if (isLive && liveAt) $('feedState').title = 'Updated ' + ago(new Date(liveAt).toISOString()); }, 5000);
+}
 
 /* log */
 const logs = () => { $('logList').innerHTML = D.activity.map(a => `<li>${avatar(a.who, 'working')}<div><b>${esc(a.who)}</b><span>${esc(a.text)}${a.kind === 'credits' ? ` · <em>${esc(a.ref)}</em>` : ''}</span></div><time>${ago(a.t)}</time></li>`).join(''); };

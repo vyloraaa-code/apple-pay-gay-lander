@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T09:58:00Z",
+ "fetched_at": "2026-12-13T10:03:49Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
@@ -108,5 +108,190 @@
    "ok",
    "PASS on your decision; patch fixed per shot"
   ]
- }
+ },
+ "media": {
+  "c92532ae-0379-41a6-a363-66c8cabfc0b1": "/_blob/7f211bbb24cc67c9ee66aca059068625"
+ },
+ "generations": [
+  {
+   "id": "c92532ae-0379-41a6-a363-66c8cabfc0b1",
+   "type": "video",
+   "status": "completed",
+   "model": "veo3_1",
+   "prompt": "SHOT — Starting composition matches the first frame: a hallway bathed in pulsating red light, walls metallic with ventilation grates, and a wet floor reflecting red hues. Camera tracks backward smoothly, maintaining focu",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_100225_c92532ae-0379-41a6-a363-66c8cabfc0b1.mp4",
+   "created": 1797156145.185434
+  },
+  {
+   "id": "c0b91d14-76a2-4a66-b99a-02b4ba5522bc",
+   "type": "audio",
+   "status": "completed",
+   "model": "elevenlabs_music_v2_5",
+   "prompt": "Warm hopeful flashback cue: gentle celesta and pizzicato strings, light acoustic guitar, playful and nostalgic, soft build into a proud triumphant brass moment, instrumental, no vocals",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_100113_c0b91d14-76a2-4a66-b99a-02b4ba5522bc.mp3",
+   "created": 1797156073.864348
+  },
+  {
+   "id": "8a64a83d-d8ef-4003-bb4d-6b6f8edf74a0",
+   "type": "audio",
+   "status": "completed",
+   "model": "elevenlabs_music_v2_5",
+   "prompt": "Frantic cinematic chase cue for a comedic sci-fi space drama: driving taiko and snare percussion, urgent staccato strings, brass stabs, rising tension, 150 BPM, instrumental, no vocals, loop-friendly",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_100112_8a64a83d-d8ef-4003-bb4d-6b6f8edf74a0.mp3",
+   "created": 1797156072.883534
+  },
+  {
+   "id": "36ec8d62-f23a-425b-9c46-cbd8626f1328",
+   "type": "audio",
+   "status": "completed",
+   "model": "elevenlabs_music_v2_5",
+   "prompt": "Single huge orchestral twist sting: full orchestra and timpani hit with a dissonant brass blast and choir stab, then a ringing low tail fading to silence, dramatic betrayal reveal, instrumental, no vocals",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_100112_36ec8d62-f23a-425b-9c46-cbd8626f1328.mp3",
+   "created": 1797156072.576878
+  },
+  {
+   "id": "461d1a81-6550-4046-8f99-94529c9419ea",
+   "type": "audio",
+   "status": "completed",
+   "model": "elevenlabs_music_v2_5",
+   "prompt": "Dark suspense drone for an empty spaceship corridor at 3 AM: low sustained synth pad, deep cello drones, sparse metallic ticks and distant hull creaks, slow ominous pulse, no melody, instrumental, no vocals",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_100112_461d1a81-6550-4046-8f99-94529c9419ea.mp3",
+   "created": 1797156072.487982
+  },
+  {
+   "id": "352185e5-5806-47ab-808c-4242a52c4d5b",
+   "type": "audio",
+   "status": "completed",
+   "model": "elevenlabs_music_v2_5",
+   "prompt": "Emotional orchestral swell for a tearful dream-come-true moment in space: soft piano opening, then sweeping strings, warm French horns and wordless choir building to a big heartfelt crescendo, instrumental, no vocals",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_100112_352185e5-5806-47ab-808c-4242a52c4d5b.mp3",
+   "created": 1797156072.267787
+  },
+  {
+   "id": "54bdb754-1907-4fb2-9c5d-6e62904557a2",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2_6",
+   "prompt": "The first attached reference image is Oalgo's character sheet (his face, build and JUPITER ONE suit); the second attached reference image is the Keys reference. Vertical 9:16 cinematic film still. Oalgo, a heavyset bald ",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_095938_54bdb754-1907-4fb2-9c5d-6e62904557a2.png",
+   "created": 1797155978.560732
+  },
+  {
+   "id": "30ec83cd-e82d-4e5b-928f-09df33b972d4",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2_6",
+   "prompt": "The first attached reference image is the Keys reference: shiny gold modern keys whose round heads are copies of Oalgo's face. The second attached reference image is Oalgo's face. Vertical 9:16 extreme close-up still. Fi",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_095937_30ec83cd-e82d-4e5b-928f-09df33b972d4.png",
+   "created": 1797155977.355254
+  },
+  {
+   "id": "6a2e0439-de3c-471f-90ee-3386fdc69d20",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2_6",
+   "prompt": "The first attached reference image is the character sheet of the adult man, and the second attached reference image is his face. Create the same person as a 9-year-old boy: a mini version of him with a clear family liken",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_094456_6a2e0439-de3c-471f-90ee-3386fdc69d20.png",
+   "created": 1797155096.729152
+  },
+  {
+   "id": "67b414c0-f830-4554-8602-49baeb7b6ee9",
+   "type": "image",
+   "status": "completed",
+   "model": "seedream_5_5",
+   "prompt": "Character sheet, 16:9, three equal panels separated by thin white vertical lines, seamless neutral mid-grey studio background. Same original pigeon-headed creature in all panels, its feathered head and neck the same blue",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_084457_67b414c0-f830-4554-8602-49baeb7b6ee9.png",
+   "created": 1797151497.628962
+  },
+  {
+   "id": "70a1ba6b-c990-4421-b148-010ef55d99c4",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2_6",
+   "prompt": "The first attached reference image shows the design of the key character: follow its key shape, its shiny gold finish and the way the face forms the key's round head. The second attached reference image is the single sou",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_083551_70a1ba6b-c990-4421-b148-010ef55d99c4.png",
+   "created": 1797150951.515675
+  },
+  {
+   "id": "a3f85761-8d5e-42a1-8e84-a4e4833cde9a",
+   "type": "image",
+   "status": "completed",
+   "model": "seedream_5_5",
+   "prompt": "The attached reference image is the single source of truth for this character's head and face: a living banana whose peel is opened and folded down, the pale, creamy banana flesh rising as a tall rounded head with a huma",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_083550_a3f85761-8d5e-42a1-8e84-a4e4833cde9a.png",
+   "created": 1797150950.65653
+  },
+  {
+   "id": "4963a161-86ee-42e6-ac57-2163e5d21bb3",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2_6",
+   "prompt": "the first attached reference image is the single source of truth for this man's face and head: the same facial structure, the same very round, puffy face with huge soft swollen cheeks that bulge out wider than his jaw, t",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_083550_4963a161-86ee-42e6-ac57-2163e5d21bb3.png",
+   "created": 1797150950.237591
+  },
+  {
+   "id": "a1c3a1d2-e28f-464c-bacc-32929ce94201",
+   "type": "image",
+   "status": "completed",
+   "model": "seedream_5_5",
+   "prompt": "The attached reference image is the approved character sheet of this pigeon-headed character: keep exactly the same head, feathers, iridescent neck, orange-red eyes, grey beak, glossy pink human lips, the same white spac",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_083549_a1c3a1d2-e28f-464c-bacc-32929ce94201.png",
+   "created": 1797150949.891099
+  },
+  {
+   "id": "9c5f5322-20e1-45a4-bb8f-f09ae6f8e295",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2_6",
+   "prompt": "the first attached reference image is the single source of truth for this man's face: the same facial structure, brows, eyes, nose, lips and skin tone, a full likeness match to the first attached reference image. the sec",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081929_9c5f5322-20e1-45a4-bb8f-f09ae6f8e295.png",
+   "created": 1797149969.746035
+  },
+  {
+   "id": "8e75e0a6-84b5-4c40-9a3b-fd33e860a74d",
+   "type": "image",
+   "status": "completed",
+   "model": "seedream_5_5",
+   "prompt": "Character sheet, 16:9, three equal panels separated by thin white vertical lines, seamless neutral mid-grey studio background. Same original pickle-headed creature in all panels, its head the same deep olive-green in eve",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081834_8e75e0a6-84b5-4c40-9a3b-fd33e860a74d.png",
+   "created": 1797149914.481006
+  },
+  {
+   "id": "4683348d-33fa-44e8-bfb1-1e9fd175d268",
+   "type": "image",
+   "status": "completed",
+   "model": "seedream_5_5",
+   "prompt": "A swarm reference photograph, 16:9, seamless dark charcoal studio background with a faint red rim light. Six identical small flying antique brass skeleton keys hang in mid-air at different angles, each about 15 cm long, ",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081834_4683348d-33fa-44e8-bfb1-1e9fd175d268.png",
+   "created": 1797149914.083266
+  },
+  {
+   "id": "e3ec1006-052f-4af5-8ed9-2590d827b436",
+   "type": "image",
+   "status": "completed",
+   "model": "seedream_5_5",
+   "prompt": "Character sheet, 16:9, three equal panels separated by thin white vertical lines, seamless neutral mid-grey studio background. Same original pigeon-headed creature in all panels, its feathered head and neck the same blue",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081833_e3ec1006-052f-4af5-8ed9-2590d827b436.png",
+   "created": 1797149913.794853
+  },
+  {
+   "id": "c1c18c31-4d7b-4b97-954e-6c06cbb35fcf",
+   "type": "image",
+   "status": "completed",
+   "model": "seedream_5_5",
+   "prompt": "A top-down flat-lay photograph of one complete men's outfit for a heavy-set man, laid out as a single dressed figure on a plain light stone-grey linen background, in a vertical 3:4 frame, like a wardrobe department conti",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081832_c1c18c31-4d7b-4b97-954e-6c06cbb35fcf.png",
+   "created": 1797149912.82696
+  },
+  {
+   "id": "3161ba07-dc3b-40a0-918b-396d4f8f9196",
+   "type": "image",
+   "status": "completed",
+   "model": "text2image_soul_v2",
+   "prompt": "front-view shot, face close up of a warm, lovable 38 years old African American man, with a very full, round face, big soft cheeks, a short thick neck and a soft jawline, big expressive features made for comedy and tears",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_081831_3161ba07-dc3b-40a0-918b-396d4f8f9196.png",
+   "created": 1797149911.970339
+  }
+ ]
 }
