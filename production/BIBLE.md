@@ -83,7 +83,7 @@ The files are `brand/made-with-cantina-banner.png` (the "Made with cantina" bann
 | Oalgo's outfit flat-lay | `seedream_5_5` | 3:4, 2k | 1.5 |
 | Oalgo's sheet | `gpt_image_2_6` | 16:9, 2k, attach the face and then the outfit | ~1.75 |
 | Pigeon and pickle sheets | `seedream_5_5` | 16:9, 2k | 1.5 each |
-| **Shot still (first frame of each clip)** | `gpt_image_2_6` | 9:16, 1k, medium quality, attach the sheets of every character in the shot plus the previous still for continuity | 1 |
+| **Shot still (first frame of each clip)** | `gpt_image_2` (user choice; was gpt_image_2_6) | 9:16, 1k, medium quality, references as role `image`, attach the sheets of every character in the shot plus the previous still for continuity | ~1.25 |
 | **Video clip** | `veo3_1` | variant `veo-3-1-fast`, quality `basic`, 9:16, 4 seconds (6 only when a line won't fit), the shot still as `start_image` | 16 (4s) / 24 (6s) |
 | **Keys-only shots (03, 22, 28): user exception** | `Wan 2.7` | start_image = the shot still + audio_references = the meme keys chant 81dab365 (user decision); 9:16, 720p, 5 s | ~7.5 |
 | Oalgo voice swap | Higgsfield voice change, from a Cantina voice sample | — | small |
