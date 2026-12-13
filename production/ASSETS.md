@@ -27,6 +27,33 @@
 ## Shot stills (Image Generator)
 | Ep | Shot | Job ID | Status |
 |---|---|---|---|
+| 01 | 02 | 6813a52f-bf63-4ec2-8e36-e04bc3ad4424 | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 05 | 7fe6a6ba-51c2-4bc4-b8b9-17482aa5f526 | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 06 | 2bcd0251-d8b6-4067-9cad-3f08fb60a8fb | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 07 | a8ea8e2c-132a-4277-9692-a18d6f695611 | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 08 | 590d82da-0b20-401b-93cd-5deaa8631b6d | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 09 | 8656b721-3df3-45c8-945c-f4e0511de102 | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 10 | 2086cdc8-dde3-4565-aad1-04a38dc0ffad | CURRENT, gpt_image_2. Image Gen review: pass; app screen exact. Sent to QC and the Video Creator. |
+| 01 | 11 | a510e458-3a63-4612-91b9-6174730fa3f2 | CURRENT, gpt_image_2. Image Gen review: pass; retake (was 73b2ba32, Saturn patch). The bottom edge of the phone touches the band.. Sent to QC and the Video Creator. |
+| 01 | 12 | 4e30a62c-4baa-40c0-af9d-fa7f7325dd1f | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 13 | c9776b53-6c7a-43c3-b963-afa1d72b29ef | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 14 | 547487be-7048-482b-a580-b71ff68c6318 | CURRENT, gpt_image_2. Image Gen review: pass; retake (was a78a3ff0, real helmet); cardboard helmet now. Sent to QC and the Video Creator. |
+| 01 | 15 | d42772fb-8bbb-41a0-8d6c-ab54ac3f603f | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 16 | 7a5df923-c65c-4936-8e01-e14a8444232f | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 17 | 9bd2173a-2b65-4c83-bb84-2bfb9c85902b | CURRENT, gpt_image_2. Image Gen review: pass; retake (was d18fcaa7, faces in band). Sent to QC and the Video Creator. |
+| 01 | 18 | df039f15-b1ae-4c5e-af89-0ac1881d1ced | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 19 | bd191f88-ad81-4f81-bb9a-82e4d496d3a1 | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 20 | 7eb3e9b7-575e-4bec-8adb-fb795010b89a | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 21 | c4f12fa5-c771-4419-9b8b-cd8600512b29 | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 22 | 55234d90-1efd-44da-be56-4c97897b51a1 | CURRENT, gpt_image_2. Image Gen review: pass; retake (was 9c44902d, faces in band). Sent to QC and the Video Creator. |
+| 01 | 23 | 8e3f591b-c9ec-4059-b55b-d439a4becf4d | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 24 | 52345d9b-9ed2-43c8-9010-baf5443b0602 | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 25 | 6a726574-bce0-4dc3-91a4-2a63e2c8855b | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 26 | fa525d1d-eef4-47b0-b6a4-bbc8402f710e | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 27a | 07ce0df2-bfd4-41b3-b5ae-8101addcdf5d | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 27b | fa906130-2b4f-4442-aa3d-770a58262984 | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 28 | a76d3f39-6fe2-4133-a903-23e6bcd3f428 | CURRENT, gpt_image_2. Image Gen review: pass. Sent to QC and the Video Creator. |
+| 01 | 29 | b2e945d4-7ca7-4e75-9e45-d2fbe1a3f91e | CURRENT, gpt_image_2. Image Gen review: pass; banner exact, above the band. Sent to QC and the Video Creator. |
 | 01 | **03 (pilot FINAL v2, gpt_image_2, fast chase)** | 15558a86-779b-4c65-a36b-71f3cde65d11 | CURRENT. Keys v3 + ea7ff3c7. The swarm streaks at the lens with radial motion blur from floor level. All faces are above the band, which holds only the lead key's shaft and the floor. Pass. |
 | 01 | **01 (pilot FINAL, gpt_image_2)** | 5338b6f4-2c35-48d1-8049-b2277f748e54 | CURRENT. Running with normal gravity; Oalgo 4963a161 + Keys v3 a7758d46. The watermark band holds only his boot and the floor. Pass. |
 | 01 | 03 (pilot, gpt_image_2, posed: SUPERSEDED) | 6d8b98c1-4643-47ed-a23f-a5c26fbcf137 | User said it looked random and slow. All 5 key faces sit in the top 45% of the frame; the band holds only a blurred shaft and the floor. Pass. |

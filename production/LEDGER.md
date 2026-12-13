@@ -49,6 +49,40 @@ Starting balance on 2026-12-13: 5,153 credits
 | 2026-12-13 | Video Creator | pilot v3 | ep01 shot 03 clip rework, locked-off fast swarm (start_image 15558a86, user approved) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 1c072b87-8f69-49df-847f-f0b93891bcbb |
 | 2026-12-13 | Video Creator | pilot v3 | ep01 shot 01 clip RESUBMIT (c3e7f13e stuck 20+ min; user approved) | veo3_1 (veo-3-1-fast, basic, 9:16, 4 s) | 16 | 845e9b67-3249-481e-9437-da0a29271ac7 |
 | 2026-12-13 | Video Creator | pilot v3 | NOTE: c3e7f13e finally completed (~11:40) and was charged, no refund (Higgsfield transactions: Veo -16 at 10:43:33). Output OFF-MODEL (wrong suit: blue stripes and extra patches, no JUPITER ONE patch; dark corridor). Not used. Shot 01 total spend 32 cr. | veo3_1 | 0 (already counted above) | c3e7f13e-08d7-4abc-984e-22b0f4019c67 |
+<<<<<<< Updated upstream
 | 2026-12-13 | Voice | voice | EP01 s01 redo on new clip 845e9b67 → Oalgo voice (user-approved EP01 voice set) | voice_change (element 73867e00) | 1 | ba5af3df-0cdf-4f5b-9bfa-c52e6f05b3d3 |
 | 2026-12-13 | Voice | voice | EP01 V.O. shot 05 "I was nine. I picked a planet." (user-approved EP01 voice set) | elevenlabs_v4_turbo (element 73867e00) | 0.15 | ce742d94-f2f7-4ff8-a357-d26fe01716f7 |
 | 2026-12-13 | Voice | voice | EP01 V.O. shot 07 "They laughed. I kept looking up." | elevenlabs_v4_turbo (element 73867e00) | 0.15 | 4418bea3-1e59-4c56-bca4-5778d5d1355e |
+=======
+| 2026-12-13 | Image Generator | ep01 stills | shot 02 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 6813a52f-bf63-4ec2-8e36-e04bc3ad4424 |
+| 2026-12-13 | Image Generator | ep01 stills | shot 05 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 7fe6a6ba-51c2-4bc4-b8b9-17482aa5f526 |
+| 2026-12-13 | Image Generator | ep01 stills | shot 06 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 2bcd0251-d8b6-4067-9cad-3f08fb60a8fb |
+| 2026-12-13 | Image Generator | ep01 stills | shot 07 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | a8ea8e2c-132a-4277-9692-a18d6f695611 |
+| 2026-12-13 | Image Generator | ep01 stills | shot 08 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 590d82da-0b20-401b-93cd-5deaa8631b6d |
+| 2026-12-13 | Image Generator | ep01 stills | shot 09 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 8656b721-3df3-45c8-945c-f4e0511de102 |
+| 2026-12-13 | Image Generator | ep01 stills | shot 10 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 2086cdc8-dde3-4565-aad1-04a38dc0ffad |
+| 2026-12-13 | Image Generator | ep01 stills | shot 11 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 73b2ba32-381a-4a51-82bb-e6a36410d625 |
+| 2026-12-13 | Image Generator | ep01 stills | shot 12 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 4e30a62c-4baa-40c0-af9d-fa7f7325dd1f |
+| 2026-12-13 | Image Generator | ep01 stills | shot 13 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | c9776b53-6c7a-43c3-b963-afa1d72b29ef |
+| 2026-12-13 | Image Generator | ep01 stills | shot 14 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | a78a3ff0-1626-41d9-bee2-d2d347af3290 |
+| 2026-12-13 | Image Generator | ep01 stills | shot 15 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | d42772fb-8bbb-41a0-8d6c-ab54ac3f603f |
+| 2026-12-13 | Image Generator | ep01 stills | shot 16 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 7a5df923-c65c-4936-8e01-e14a8444232f |
+| 2026-12-13 | Image Generator | ep01 stills | shot 17 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | d18fcaa7-490d-46b7-8e7c-495fe101ff3e |
+| 2026-12-13 | Image Generator | ep01 stills | shot 18 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | df039f15-b1ae-4c5e-af89-0ac1881d1ced |
+| 2026-12-13 | Image Generator | ep01 stills | shot 19 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | bd191f88-ad81-4f81-bb9a-82e4d496d3a1 |
+| 2026-12-13 | Image Generator | ep01 stills | shot 20 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 7eb3e9b7-575e-4bec-8adb-fb795010b89a |
+| 2026-12-13 | Image Generator | ep01 stills | shot 21 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | c4f12fa5-c771-4419-9b8b-cd8600512b29 |
+| 2026-12-13 | Image Generator | ep01 stills | shot 22 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 9c44902d-89bd-4ab7-bd52-8cf3b6a67b12 |
+| 2026-12-13 | Image Generator | ep01 stills | shot 23 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 8e3f591b-c9ec-4059-b55b-d439a4becf4d |
+| 2026-12-13 | Image Generator | ep01 stills | shot 24 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 52345d9b-9ed2-43c8-9010-baf5443b0602 |
+| 2026-12-13 | Image Generator | ep01 stills | shot 25 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 6a726574-bce0-4dc3-91a4-2a63e2c8855b |
+| 2026-12-13 | Image Generator | ep01 stills | shot 26 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | fa525d1d-eef4-47b0-b6a4-bbc8402f710e |
+| 2026-12-13 | Image Generator | ep01 stills | shot 27a still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | 07ce0df2-bfd4-41b3-b5ae-8101addcdf5d |
+| 2026-12-13 | Image Generator | ep01 stills | shot 27b still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | fa906130-2b4f-4442-aa3d-770a58262984 |
+| 2026-12-13 | Image Generator | ep01 stills | shot 28 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | a76d3f39-6fe2-4133-a903-23e6bcd3f428 |
+| 2026-12-13 | Image Generator | ep01 stills | shot 29 still (user-approved full set) | gpt_image_2 (9:16, 1k, medium) | 1.25 | b2e945d4-7ca7-4e75-9e45-d2fbe1a3f91e |
+| 2026-12-13 | Image Generator | ep01 stills retake | shot 11 (Saturn patch in band) | gpt_image_2 | 1.25 | a510e458-3a63-4612-91b9-6174730fa3f2 |
+| 2026-12-13 | Image Generator | ep01 stills retake | shot 14 (real helmet instead of cardboard) | gpt_image_2 | 1.25 | 547487be-7048-482b-a580-b71ff68c6318 |
+| 2026-12-13 | Image Generator | ep01 stills retake | shot 17 (key faces in watermark band) | gpt_image_2 | 1.25 | 9bd2173a-2b65-4c83-bb84-2bfb9c85902b |
+| 2026-12-13 | Image Generator | ep01 stills retake | shot 22 (key faces in watermark band) | gpt_image_2 | 1.25 | 55234d90-1efd-44da-be56-4c97897b51a1 |
+>>>>>>> Stashed changes
