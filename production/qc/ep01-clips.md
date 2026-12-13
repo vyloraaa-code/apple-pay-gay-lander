@@ -78,3 +78,4 @@ Method: full-resolution frames at several points in time, side by side and cropp
 | **Watermark band** | ✅ | The lens-hit face crosses the band for about 2 frames (about 0.08 s, fully blurred). That's a fly-by, not a held face, so it's acceptable. Everything else in the band is floor or small keys. |
 
 **Recommended trim: 0.0–1.5 s** (the sharp face, the lens hit, then about 1 s of swarm under the chant). **VERDICT: PASS**, with the Editor's red grade.
+**User approval (2026-12-13):** the user approved clip 1c072b87. QC's verdict and trim stand: **in 0.00 s, out 1.50 s** (1.70 s at most). From frame 0 it's fast, with no static hold or whip, and no text or logos. The set is the white padded corridor with red beacons, and only the Keys fly, which is correct under the normal-gravity rule.
