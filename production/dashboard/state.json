@@ -1,27 +1,27 @@
 {
- "fetched_at": "2026-12-13T09:25:30Z",
+ "fetched_at": "2026-12-13T09:58:00Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
   "Showrunner": {
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
-   "bucket": "blocked",
+   "bucket": "working",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Waiting for your answer on the audio plan",
+   "note": "Moving to the pilot test now the cast is approved",
    "needs": null
   },
   "Script Writer": {
    "id": "session_01VJvi8FQeycmDL7FgF5ct7A",
    "bucket": "completed",
    "created_at": "2026-12-13T08:17:43Z",
-   "note": "EP01 full script done: The 2011 Jupiter Incident, Part 1",
+   "note": "EP01 script cleared by QC; kid-Oalgo prompts updated",
    "needs": null
   },
   "Image Generator": {
    "id": "session_01VJvi8GkrvYRgB5XDyjJc1N",
    "bucket": "blocked",
    "created_at": "2026-12-13T08:17:45Z",
-   "note": "Asks how to fix the chest patch: redo 3 sheets or fix it per shot",
+   "note": "Asks to make the 2 pilot stills for shots 01 and 03 (~2 cr)",
    "needs": null
   },
   "Video Creator": {
@@ -33,9 +33,9 @@
   },
   "Voice & Lip Sync": {
    "id": "session_01VJvi8JAUHD7rSF6DavDPjS",
-   "bucket": "blocked",
+   "bucket": "working",
    "created_at": "2026-12-13T08:17:48Z",
-   "note": "Asks if “Peigengoo clean” is the official pigeon voice",
+   "note": "Cloned Piegengoo’s voice; Keys use the meme chant SFX",
    "needs": null
   },
   "Editor": {
@@ -47,9 +47,9 @@
   },
   "QC Checker": {
    "id": "session_01VJvi8Findc1wkbboeVCbxa",
-   "bucket": "blocked",
+   "bucket": "review_ready",
    "created_at": "2026-12-13T08:17:52Z",
-   "note": "EP01 script final PASS; waiting on the cast sign-off",
+   "note": "Sheet gate complete: all current sheets PASS",
    "needs": null
   },
   "Dashboard": {
@@ -71,29 +71,20 @@
   "a1c3a1d2-e28f-464c-bacc-32929ce94201": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_083549_a1c3a1d2-e28f-464c-bacc-32929ce94201.png",
   "67b414c0-f830-4554-8602-49baeb7b6ee9": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_084457_67b414c0-f830-4554-8602-49baeb7b6ee9.png",
   "a3f85761-8d5e-42a1-8e84-a4e4833cde9a": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_083550_a3f85761-8d5e-42a1-8e84-a4e4833cde9a.png",
-  "70a1ba6b-c990-4421-b148-010ef55d99c4": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_083551_70a1ba6b-c990-4421-b148-010ef55d99c4.png"
+  "70a1ba6b-c990-4421-b148-010ef55d99c4": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_083551_70a1ba6b-c990-4421-b148-010ef55d99c4.png",
+  "6a2e0439-de3c-471f-90ee-3386fdc69d20": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_094456_6a2e0439-de3c-471f-90ee-3386fdc69d20.png"
  },
  "stage_overrides": {},
  "needs": [
   {
-   "title": "Approve the cast sheets",
-   "body": "Oalgo v2, the gold Keys, Sanana Bex and athletic Piegengoo are all waiting for your sign-off. Shot stills can't start until they're approved.",
-   "where": "Cast section below"
-  },
-  {
-   "title": "Chest patch: redo or fix per shot?",
-   "body": "Image Generator asks whether to redo the patch on all three sheets (about 5 credits) or set the right patch in each shot image instead.",
+   "title": "Go ahead with the pilot stills?",
+   "body": "Image Generator asks to make the 2 pilot images for shots 01 and 03 (about 2 credits). The pilot then stops for your review.",
    "where": "Answer in the Showrunner session"
   },
   {
    "title": "Audio plan, about 25 credits",
    "body": "The Editor's music and sound-effects plan (edit/AUDIO-PLAN.md) is waiting for approval before anything is generated.",
    "where": "Answer in the Showrunner session"
-  },
-  {
-   "title": "Confirm Piegengoo's voice",
-   "body": "Is the existing “Peigengoo clean” voice the official pigeon voice? If so, Voice can skip cloning it.",
-   "where": "Open session 4, Voice & Lip Sync"
   }
  ],
  "sheet_qc": {
@@ -107,11 +98,15 @@
   ],
   "a3f85761-8d5e-42a1-8e84-a4e4833cde9a": [
    "ok",
-   "QC pass on the look; name and originality still to confirm"
+   "QC pass"
+  ],
+  "6a2e0439-de3c-471f-90ee-3386fdc69d20": [
+   "ok",
+   "QC pass"
   ],
   "67b414c0-f830-4554-8602-49baeb7b6ee9": [
-   "redo",
-   "QC fail: head doesn’t match @pigeongoo"
+   "ok",
+   "PASS on your decision; patch fixed per shot"
   ]
  }
 }

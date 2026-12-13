@@ -334,7 +334,7 @@ $('meters').innerHTML = C.caps.map(mrow).join('') + mrow({name: 'Episode 1 total
 $('budLead').textContent = `${fmt(C.spent)} credits spent so far, almost all on research and the character sheets. The big spend (video clips) hasn't started.`;
 
 /* cast */
-const ROLE = {'Oalgo': 'The hero', 'Piegengoo': 'Best friend', 'Commander Dill': 'The schemer', 'Banana character': 'The schemer', 'The Keys': 'The swarm'};
+const ROLE = {'Oalgo': 'The hero', 'Piegengoo': 'Best friend', 'Commander Dill': 'The schemer', 'Banana character': 'The schemer', 'The Keys': 'The swarm', 'Kid Oalgo': 'Flashback'};
 const sheets = D.sheets, live = sheets.filter(x => x.status === 'pending' || x.status === 'approved'), old = sheets.filter(x => !live.includes(x));
 const qcPass = live.filter(x => x.qc === 'ok').length, qcFail = live.filter(x => x.qc === 'redo').length;
 $('castLead').textContent = `${live.length} current sheets: ${qcPass} passed QC${qcFail ? `, ${qcFail} failed` : ''}, ${live.filter(x => x.status === 'approved').length} approved. Tap one to see it bigger. Earlier versions are folded below.`;
