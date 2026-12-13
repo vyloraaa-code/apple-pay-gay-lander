@@ -7,16 +7,18 @@
 | Oalgo | #2 outfit flat-lay | seedream_5_5 | c1c18c31-4d7b-4b97-954e-6c06cbb35fcf | APPROVED |
 | Oalgo | #3 sheet v1 | gpt_image_2_6 | 9c5f5322-20e1-45a4-bb8f-f09ae6f8e295 | REJECTED (off-model) |
 | Oalgo | face ref: user-supplied official Oalgo photo (upload) | — | ea7ff3c7-78d3-4360-a664-8834fa85f695 | REFERENCE |
-| Oalgo | **#3 sheet v2** (face ref ea7ff3c7 + outfit #2) | gpt_image_2_6 | 4963a161-86ee-42e6-ac57-2163e5d21bb3 | PENDING user/QC sign-off (Image Gen review: pass) |
+| Oalgo | **#3 sheet v2** (face ref ea7ff3c7 + outfit #2) | gpt_image_2_6 | 4963a161-86ee-42e6-ac57-2163e5d21bb3 | APPROVED by user 2026-12-13 |
 | Piegengoo | #4 sheet v1 (plump) | seedream_5_5 | e3ec1006-052f-4af5-8ed9-2590d827b436 | SUPERSEDED (user asked for athletic build) |
 | Piegengoo | #4 sheet v2 (ref v1) | seedream_5_5 | a1c3a1d2-e28f-464c-bacc-32929ce94201 | REJECTED (build barely changed) |
-| Piegengoo | **#4 sheet v3, athletic** | seedream_5_5 | 67b414c0-f830-4554-8602-49baeb7b6ee9 | PENDING user/QC sign-off (pass; the rear view shows a sliver of the pigeon's eye) |
+| Piegengoo | **#4 sheet v3, athletic** | seedream_5_5 | 67b414c0-f830-4554-8602-49baeb7b6ee9 | APPROVED by user 2026-12-13 (the rear view shows a sliver of the eye). Patch is Saturn, off-master: fix it per shot |
 | Commander Dill | #5 pickle sheet | seedream_5_5 | 8e75e0a6-84b5-4c40-9a3b-fd33e860a74d | SUPERSEDED: user replaced the pickle with the banana character |
 | Banana character | ref: user-supplied banana bot image (upload) | — | 291db26a-63a7-428a-a213-865ceea359cd | REFERENCE |
-| Banana character | **#5 sheet** (ref 291db26a) | seedream_5_5 | a3f85761-8d5e-42a1-8e84-a4e4833cde9a | PENDING user/QC sign-off (Image Gen review: pass) |
-| Kid Oalgo | #7 flashback ref (refs 4963a161 + ea7ff3c7) | gpt_image_2_6 | 6a2e0439-de3c-471f-90ee-3386fdc69d20 | PENDING user/QC sign-off (Image Gen review: pass) |
+| Banana character | **#5 sheet** (ref 291db26a) | seedream_5_5 | a3f85761-8d5e-42a1-8e84-a4e4833cde9a | APPROVED by user 2026-12-13 |
+| Kid Oalgo | #7 flashback ref (refs 4963a161 + ea7ff3c7) | gpt_image_2_6 | 6a2e0439-de3c-471f-90ee-3386fdc69d20 | APPROVED by user 2026-12-13 |
 | The Keys | #6 v1 antique keys | seedream_5_5 | 4683348d-33fa-44e8-bfb1-1e9fd175d268 | REJECTED (off-model) |
-| The Keys | **#6 v2, gold Oalgo-face keys** (Keyalgo frame 44a9a865 + Oalgo ref) | gpt_image_2_6 | 70a1ba6b-c990-4421-b148-010ef55d99c4 | PENDING user/QC sign-off (Image Gen review: pass) |
+| The Keys | **#6 v2, gold Oalgo-face keys** (Keyalgo frame 44a9a865 + Oalgo ref) | gpt_image_2_6 | 70a1ba6b-c990-4421-b148-010ef55d99c4 | APPROVED by user 2026-12-13 |
+
+> Patch rule for stills (user decision 2026-12-13): the sheets are NOT regenerated for the patch. Every shot-still prompt with a suit adds: "the round chest patch is the master JUPITER ONE patch: an orange disc with a small rocket, cream border, the words JUPITER ONE, no rings and no Saturn." This matters most for Piegengoo, whose sheet shows a Saturn.
 
 ## Shot stills (Image Generator)
 | Ep | Shot | Job ID | Status |
