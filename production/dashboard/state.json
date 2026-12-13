@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T10:21:51Z",
+ "fetched_at": "2026-12-13T10:34:49Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
@@ -7,7 +7,7 @@
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
    "bucket": "blocked",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Asks: re-render the pilot clips, or skip them and start the full episode?",
+   "note": "Asks: test clips (~24.5 cr) or skip to the full episode?",
    "needs": null
   },
   "Script Writer": {
@@ -19,16 +19,16 @@
   },
   "Image Generator": {
    "id": "session_01VJvi8GkrvYRgB5XDyjJc1N",
-   "bucket": "review_ready",
+   "bucket": "completed",
    "created_at": "2026-12-13T08:17:45Z",
-   "note": "Pilot still 01 redone from the approved Oalgo sheet; QC PASS",
+   "note": "Pilot stills redone on GPT Image 2 (your switch)",
    "needs": null
   },
   "Video Creator": {
    "id": "session_01VJvi8Jm5dd4VKAVgzCdLPb",
    "bucket": "blocked",
    "created_at": "2026-12-13T08:17:47Z",
-   "note": "Asks OK to re-render both pilot clips (~23.5 cr, pilot ~49 vs 40 cap)",
+   "note": "Asks OK to re-render shots 01 and 03 (~23.5 cr, pilot ~49 vs 40 cap)",
    "needs": null
   },
   "Voice & Lip Sync": {
@@ -47,9 +47,9 @@
   },
   "QC Checker": {
    "id": "session_01VJvi8Findc1wkbboeVCbxa",
-   "bucket": "completed",
+   "bucket": "blocked",
    "created_at": "2026-12-13T08:17:52Z",
-   "note": "Both pilot stills approved for animation; pilot 28.5 of 40 cr",
+   "note": "GPT Image 2 stills fail (01 floating, 03 face in band); earlier versions pass",
    "needs": null
   },
   "Dashboard": {
@@ -87,7 +87,9 @@
   "646703fc-02e2-4199-8482-8eeff202aa77": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101408_646703fc-02e2-4199-8482-8eeff202aa77.png",
   "65f23710-6edc-4a1e-89a1-4204a4dc257f": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101407_65f23710-6edc-4a1e-89a1-4204a4dc257f.png",
   "67af44d9-6078-41f8-a81b-c02fa0540022": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101915_67af44d9-6078-41f8-a81b-c02fa0540022.mp4",
-  "34b67a83-70c0-4490-bad8-1562b2f084c2": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101820_34b67a83-70c0-4490-bad8-1562b2f084c2.png"
+  "34b67a83-70c0-4490-bad8-1562b2f084c2": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101820_34b67a83-70c0-4490-bad8-1562b2f084c2.png",
+  "ad481d26-eefc-4138-a8ab-3ac1136901ce": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_102838_ad481d26-eefc-4138-a8ab-3ac1136901ce.png",
+  "34507c44-d721-4283-bf2b-52c9c1bf25b1": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_102837_34507c44-d721-4283-bf2b-52c9c1bf25b1.png"
  },
  "stage_overrides": {
   "Images": {
@@ -102,8 +104,13 @@
  },
  "needs": [
   {
-   "title": "Re-render the pilot clips, or skip to the full episode?",
-   "body": "The pilot stills were redone, so the two clips are out of date. Re-rendering both costs about 23.5 credits and takes the pilot to ~49, over its 40-credit cap. Or skip and start the full Episode 1.",
+   "title": "Which pilot stills?",
+   "body": "The new GPT Image 2 stills failed QC (shot 01 floats, shot 03 has a face in the watermark band). Use the earlier passing versions for free, or redo each shot for about 1.25 credits, going over the 40-credit pilot cap.",
+   "where": "Answer in the Showrunner session"
+  },
+  {
+   "title": "Test clips or full episode?",
+   "body": "Make the two test clips (about 24.5 credits, pilot ends near 49 of 40), or skip them and start the full Episode 1.",
    "where": "Answer in the Showrunner session"
   }
  ],
@@ -135,6 +142,24 @@
   "67af44d9-6078-41f8-a81b-c02fa0540022": "/_blob/163fa2fab2875ed13b6b1cd8bee319bb"
  },
  "generations": [
+  {
+   "id": "ad481d26-eefc-4138-a8ab-3ac1136901ce",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Vertical 9:16 extreme close-up still. Five brass keys with tiny screaming faces lunge at the lens out of the white padded corridor, red alarm light glinting on the brass.",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_102838_ad481d26-eefc-4138-a8ab-3ac1136901ce.png",
+   "created": 1797157718.299739
+  },
+  {
+   "id": "34507c44-d721-4283-bf2b-52c9c1bf25b1",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Vertical 9:16 cinematic film still. Oalgo rushes toward the camera down the white padded corridor, screaming in panic, a swarm of small brass keys behind him under red alarm lights.",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_102837_34507c44-d721-4283-bf2b-52c9c1bf25b1.png",
+   "created": 1797157717.983825
+  },
   {
    "id": "67af44d9-6078-41f8-a81b-c02fa0540022",
    "type": "video",
