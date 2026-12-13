@@ -9,7 +9,9 @@ The Oalgo redo and the new Keys haven't been pushed yet. Their rows below are fo
 - **Oalgo (5821f172):** an extremely round, inflated-looking face and head with a smooth, slightly egg-shaped bald dome. He has **light-medium tan/brown skin**, which is much lighter than the "medium-dark brown" in the prompt. He has small, close-set dark eyes, very puffy cheeks, big full protruding lips with the lower lip pushed out in a pout, a broad flat nose, a heavy double chin, small ears, and a white crew-neck tee in the photo.
 - **Keys (44a9a865):** a **modern flat house key in shiny gold**, not an antique skeleton key. It has a round head with a hole at the top, a short notched blade, and **Oalgo's own face** filling the round head, with open-mouth surprise rather than a scream. The background is starfield space.
 
-**Both references contradict the bible.** §3 and the prompts describe antique brass skeleton keys with tiny screaming faces, and a medium-dark-skinned Oalgo. The Showrunner should update bible §3, sheet prompts 1, 3 and 6, the `scripts/ep01.md` key descriptions and the Lil Key note to match the references, so that later stills don't drift back.
+Bible §3 has since been updated (6a7bf76) to the official Oalgo and the Keyalgo keys ✅. **`prompts/character-sheets.md` prompts 1, 3 and 6 still describe the old designs**: a medium-dark-brown Oalgo, and brass skeleton keys with screaming faces. Update them before the redo, so nothing drifts back. The EP01 script has the same problem (see `qc/ep01-script.md` fix C).
+
+Bible §3 also says Piegengoo should match Cantina's **@pigeongoo** bot. QC has no reference image for it yet. Please send one, so QC can confirm the current Piegengoo head.
 
 ## Results
 | Character | Job ID | Result | Findings |
