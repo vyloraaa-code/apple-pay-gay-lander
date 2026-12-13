@@ -62,3 +62,24 @@ Make it Cantina-related, for example: "Made this with Cantina 🔑 Who's the rea
 
 ## Blocker to flag
 `brand/` still has no `made-with-cantina-banner.png` or `cantina-app-screen.png`. Fixes A and B need them before the stills for shots 10 and 28.
+
+---
+
+# RE-CHECK on 2026-12-13: commits 4896c06 and 7bcd4c1 (29 shots)
+| Fix | Result | Note |
+|---|---|---|
+| A. Ad per §4b-B | ✅ | Shots 10–11 are at 34%. The phone fills the right ~45% with the screen to the viewer, and cantina-app-screen.png is attached. Both exact lines are there, the Veo motion is small, and the Editor handles the 3-2-1 badge and the screen fallback. The disguise plot moved to shot 12 and reads naturally. |
+| B. Ending per §4b-C | ✅ | Shot 29: the cockpit with Jupiter, full-length, the banner PNG attached and held in both hands, a push-in, and "Part 2? Download Cantina!". The cliffhanger is split cleanly into shot 28. |
+| C. Keyalgo keys | ✅ | Every Keys and Key leader description now uses gold Oalgo-faced keys, and no brass or skeleton wording is left. The costume mirrors a Keyalgo, which makes the near-miss and the King twist stronger. |
+| D. Shot 08 "bro" | ✅ | |
+| E. No floating | ✅ | Shot 04 now has the crew standing. |
+| F. Watermark band 68–82% | ✅ | It's in the notes and in the shared still look. |
+| G. Cantina pinned comment | ✅ | |
+| Voice constraint (new) | ✅ | Oalgo is the only voice in shots 01, 07, 09, 13, 15, 17, 20, 26, 28 and 29. The chant is added in the edit. |
+| Catchphrases, structure, Oalgo-led, 50% ad, `#madewithcantina` first, English, nothing banned | ✅ | Unchanged from before and still passing. |
+| Budget | ✅ | 29 + 464 = 493, plus ~100 retakes, ~20 voice and ~1.5 for the Key leader reference ≈ 615 ≤ 650. |
+
+## VERDICT: PASS (with conditions: these don't block the script, but the stills can't start without them)
+1. **Piegengoo wording (a carry-over, found after the script fixes):** the official @pigeongoo reference (b912c5d5) has **forward-facing brown human-style eyes, a nose-like beak and nude peach lips**. The script still says "orange-red eye" and "glossy pink lips" in shots 02, 06, 10, 11 and 19 and in the note on line 29. Update these to match the reference once the new Piegengoo sheet is approved. It's text only. Until then, the attached sheet governs.
+2. **Key leader reference:** it needs the Showrunner's OK, then the Image Generator makes one (about 1.5 credits) before the stills for 14, 16, 18 and 27.
+3. **brand/ files:** the stills for 10, 11 and 29 can't be made until `cantina-app-screen.png` and `made-with-cantina-banner.png` are in `brand/`.
