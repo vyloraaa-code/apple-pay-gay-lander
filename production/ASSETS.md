@@ -54,7 +54,9 @@
 | Oalgo voice — CONFIRMED official by user | `73867e00-f8d4-42b8-a998-a9d8e06b1298` (element) | "Oalgo clean". Use for all Oalgo lines. |
 | Piegengoo voice — cloned from Cantina pigeongoo intro (user-approved) | `cf73807a-0687-44a2-a189-11a7a14a38fb` (element) | Source upload media f4b686f3 (vocals stem, 12.6 s). Clone cost 40 cr. |
 | Keys voice — meme sound, NO clone (user decision) | `production/voice/keys_chant_meme.mp3`; Higgsfield audio media `81dab365-45e5-40db-9007-28d6a9b73100` | "KIES KIES KIES, O ALGO O ALGO" SFX (YTSFX), 4.8 s. USER: use this meme sound, NOT a generated chant. Feed it to the video model as audio_references where the model supports it. 0 credits. |
-| EP01 s01 Oalgo line (voice-changed) | job `67af44d9-6078-41f8-a81b-c02fa0540022` → `production/voice/ep01_s01_oalgo_vc.wav` | "Help! The keys are chasing me!" from Editor stem ep01_s01_c92532ae_0-3s_norm.wav; 3.0 s, timing kept. 1 cr. Pending user listen. |
+| EP01 s01 Oalgo line (voice-changed) | job `67af44d9-6078-41f8-a81b-c02fa0540022` → `production/voice/ep01_s01_oalgo_vc.wav` | "Help! The keys are chasing me!" from Editor stem ep01_s01_c92532ae_0-3s_norm.wav; 3.0 s, timing kept. 1 cr. SUPERSEDED by the 845e9b67 version below. |
+| EP01 s01 Oalgo line, clip 845e9b67 (CURRENT) | job `ba5af3df-0cdf-4f5b-9bfa-c52e6f05b3d3` → `production/voice/ep01_s01_845e9b67_oalgo_vc.wav` | "Help! The keys are chasing me!", exactly 3.0 s, drop in at offset 0. 1 cr. |
+| Bex voice | pending | USER: no ready-made preset; the user will supply a voice sample. |
 
 ## Brand assets (Image Generator)
 | Item | Source file | Higgsfield media ID |
