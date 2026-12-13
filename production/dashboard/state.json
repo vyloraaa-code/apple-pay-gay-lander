@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T10:34:49Z",
+ "fetched_at": "2026-12-13T10:42:08Z",
  "production_start": "2026-12-13T07:43:16Z",
  "final_qc_passed_at": null,
  "sessions": {
@@ -7,28 +7,28 @@
    "id": "session_01VJvi8Jb391Ry719D6nwptb",
    "bucket": "blocked",
    "created_at": "2026-12-13T07:43:16Z",
-   "note": "Asks: test clips (~24.5 cr) or skip to the full episode?",
+   "note": "Waiting for you to approve the two pilot clips in Video Creator",
    "needs": null
   },
   "Script Writer": {
    "id": "session_01VJvi8FQeycmDL7FgF5ct7A",
-   "bucket": "completed",
+   "bucket": "review_ready",
    "created_at": "2026-12-13T08:17:43Z",
-   "note": "Normal gravity in shot 1; no real space agency logos in prompts",
+   "note": "Pacing pass: lines start within 0.5 s, ≤6 words; 30 shots",
    "needs": null
   },
   "Image Generator": {
    "id": "session_01VJvi8GkrvYRgB5XDyjJc1N",
-   "bucket": "completed",
+   "bucket": "review_ready",
    "created_at": "2026-12-13T08:17:45Z",
-   "note": "Pilot stills redone on GPT Image 2 (your switch)",
+   "note": "Final pilot stills on GPT Image 2: normal gravity, faces clear of the watermark",
    "needs": null
   },
   "Video Creator": {
    "id": "session_01VJvi8Jm5dd4VKAVgzCdLPb",
    "bucket": "blocked",
    "created_at": "2026-12-13T08:17:47Z",
-   "note": "Asks OK to re-render shots 01 and 03 (~23.5 cr, pilot ~49 vs 40 cap)",
+   "note": "Asks to make both pilot clips on Veo 3.1 for 32 credits",
    "needs": null
   },
   "Voice & Lip Sync": {
@@ -40,16 +40,16 @@
   },
   "Editor": {
    "id": "session_01VJvi8FM891xh1dUd7WLniN",
-   "bucket": "completed",
+   "bucket": "working",
    "created_at": "2026-12-13T08:17:50Z",
-   "note": "Pilot v3 edit list with Oalgo’s voice and re-timed captions",
+   "note": "Movie look: film grade, grain, speech-based tight trims",
    "needs": null
   },
   "QC Checker": {
    "id": "session_01VJvi8Findc1wkbboeVCbxa",
    "bucket": "blocked",
    "created_at": "2026-12-13T08:17:52Z",
-   "note": "GPT Image 2 stills fail (01 floating, 03 face in band); earlier versions pass",
+   "note": "Final pilot stills PASS; asks OK for ~23.5 more credits (pilot ~57 of 40)",
    "needs": null
   },
   "Dashboard": {
@@ -89,7 +89,9 @@
   "67af44d9-6078-41f8-a81b-c02fa0540022": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101915_67af44d9-6078-41f8-a81b-c02fa0540022.mp4",
   "34b67a83-70c0-4490-bad8-1562b2f084c2": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_101820_34b67a83-70c0-4490-bad8-1562b2f084c2.png",
   "ad481d26-eefc-4138-a8ab-3ac1136901ce": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_102838_ad481d26-eefc-4138-a8ab-3ac1136901ce.png",
-  "34507c44-d721-4283-bf2b-52c9c1bf25b1": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_102837_34507c44-d721-4283-bf2b-52c9c1bf25b1.png"
+  "34507c44-d721-4283-bf2b-52c9c1bf25b1": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_102837_34507c44-d721-4283-bf2b-52c9c1bf25b1.png",
+  "5338b6f4-2c35-48d1-8049-b2277f748e54": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_103501_5338b6f4-2c35-48d1-8049-b2277f748e54.png",
+  "6d8b98c1-4643-47ed-a23f-a5c26fbcf137": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_103501_6d8b98c1-4643-47ed-a23f-a5c26fbcf137.png"
  },
  "stage_overrides": {
   "Images": {
@@ -104,14 +106,9 @@
  },
  "needs": [
   {
-   "title": "Which pilot stills?",
-   "body": "The new GPT Image 2 stills failed QC (shot 01 floats, shot 03 has a face in the watermark band). Use the earlier passing versions for free, or redo each shot for about 1.25 credits, going over the 40-credit pilot cap.",
-   "where": "Answer in the Showrunner session"
-  },
-  {
-   "title": "Test clips or full episode?",
-   "body": "Make the two test clips (about 24.5 credits, pilot ends near 49 of 40), or skip them and start the full Episode 1.",
-   "where": "Answer in the Showrunner session"
+   "title": "Approve the two pilot clips",
+   "body": "The final pilot stills passed QC. Video Creator wants to animate shots 01 and 03 on Veo 3.1 for 32 credits, taking the pilot past its 40-credit cap. Or skip to the full episode.",
+   "where": "Open session 3, Video Creator"
   }
  ],
  "sheet_qc": {
@@ -142,6 +139,24 @@
   "67af44d9-6078-41f8-a81b-c02fa0540022": "/_blob/163fa2fab2875ed13b6b1cd8bee319bb"
  },
  "generations": [
+  {
+   "id": "5338b6f4-2c35-48d1-8049-b2277f748e54",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Final pilot still, shot 01: Oalgo sprints toward the camera in normal gravity down the white padded corridor, screaming, a swarm of brass keys behind him under red alarm lights.",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_103501_5338b6f4-2c35-48d1-8049-b2277f748e54.png",
+   "created": 1797158101.350319
+  },
+  {
+   "id": "6d8b98c1-4643-47ed-a23f-a5c26fbcf137",
+   "type": "image",
+   "status": "completed",
+   "model": "gpt_image_2",
+   "prompt": "Final pilot still, shot 03: five brass keys with tiny screaming Oalgo faces lunge at the lens, all faces in the top of the frame, clear of the watermark.",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BOpQJzQcp0XuXT6rzw3f7PD8A7/hf_20261213_103501_6d8b98c1-4643-47ed-a23f-a5c26fbcf137.png",
+   "created": 1797158101.010441
+  },
   {
    "id": "ad481d26-eefc-4138-a8ab-3ac1136901ce",
    "type": "image",
