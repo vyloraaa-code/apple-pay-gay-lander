@@ -38,24 +38,27 @@
       "speech": [
         [
           0.0,
-          0.6,
+          0.45,
           "Help!"
         ],
         [
-          1.4,
-          2.9,
+          0.9,
+          2.35,
           "The keys are chasing me!"
         ]
       ],
       "lufs": -16,
-      "_audio_todo": "original Veo voice for now; when Voice delivers the Oalgo swap add \"audio\": {\"path\": \"stems/<swapped>.wav\", \"offset\": 0.0}",
       "sfx": [
         {
           "path": "sfx/keys_jingle.wav",
           "at": 0.0,
           "volume": 0.35
         }
-      ]
+      ],
+      "audio": {
+        "path": "../voice/ep01_s01_oalgo_vc.wav",
+        "offset": 0.0
+      }
     },
     {
       "id": "S03",
