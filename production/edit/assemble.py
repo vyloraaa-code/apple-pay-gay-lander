@@ -65,9 +65,9 @@ def has_audio(path: str | Path) -> bool:
     return any(s["codec_type"] == "audio" for s in probe(path)["streams"])
 
 
-# Files that must never reach an edit (unlicensed audio). Showrunner/user decision 2026-12-13:
-# the Keys' chant is OUR recording (voice/keys_chant_ours.mp3), never the meme rip.
-BANNED = ("keys_chant_meme",)
+# Files that must never reach an edit. Empty for now: the meme Keys chant was banned briefly,
+# then the USER chose it with the claim risk accepted (BIBLE §3, 2026-12-13), so it is allowed.
+BANNED: tuple[str, ...] = ()
 
 
 def fetch(src: str, base: Path, cache: Path) -> Path:

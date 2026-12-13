@@ -27,4 +27,4 @@ Use **`../sfx/`** (our own, synthesized by `../make_sfx.py`, 0 credits): `alarm`
 The Epidemic Sound shortlist (alarm, key jingle, whoosh, hatch, launch, boom, shutter) is **on hold, nothing downloaded**. Their published terms don't clearly cover a paid brand-campaign post that is monetized per view; see `../AUDIO-PLAN.md`.
 
 ## The Keys' chant
-**Only** `../../voice/keys_chant_ours.mp3` (our own recording, made by the Voice session), or the chant baked into the Wan clips for Keys shots 03/22/28. The meme rip `keys_chant_meme.mp3` is banned, and `assemble.py` refuses any input containing that name.
+`../../voice/keys_chant_meme.mp3` (Higgsfield audio 81dab365). **User decision, risk accepted** (BIBLE §3): the user was told it is a ripped meme sound with copyright/claim risk and chose it anyway. It is laid in by the Editor or baked into the Wan clips for Keys shots 03/22/28.

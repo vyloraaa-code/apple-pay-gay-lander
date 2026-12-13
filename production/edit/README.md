@@ -98,8 +98,7 @@ Shot-level list. `at` is seconds from the start of that shot. An effect may run 
 - `duration` defaults to the rest of the shot for `paste` and `flyin`. `radius` rounds the pasted image's corners (phone screens about 0.06).
 
 ## Audio rules
-- The Keys' only sound is **our** chant, `../voice/keys_chant_ours.mp3`, or the chant baked into the Wan clips for the Keys shots (03/22/28). Level-match those clips with `"lufs"`.
-- `keys_chant_meme.mp3` is **banned**: `assemble.py` refuses to run if any input path contains it.
+- The Keys' only sound is the **meme chant** `../voice/keys_chant_meme.mp3` (Higgsfield audio 81dab365): a **user decision with the copyright/claim risk accepted** (BIBLE §3). It is laid in by the Editor or baked into the Wan clips for the Keys shots (03/22/28). Level-match those clips with `"lufs"`.
 - SFX come from `sfx/` (ours). Epidemic Sound SFX are **on hold** until the license for monetized, sponsored campaign posts is confirmed (see `AUDIO-PLAN.md`).
 
 ## Before a real export

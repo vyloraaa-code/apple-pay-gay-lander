@@ -36,12 +36,14 @@ In the edit, each cue is a `music` list entry with `start`/`end`/`volume`. It du
   - The Higgsfield-specific terms are not public.
 
   Before any download, someone has to confirm with Higgsfield support that downloads via their tool are licensed for monetized, sponsored posts on TikTok, Instagram and YouTube.
-- **Keys' chant:** source log
-  | File | Source | Status |
+- **Keys' chant:** source log (latest decision wins)
+  | Date | Decision | By |
   |---|---|---|
-  | `voice/keys_chant_ours.mp3` | Our own recording, made by the Voice session (user approved making our own chant, 2026-12-13) | **The only allowed chant.** Pending from Voice. |
-  | Wan 2.7 clips, shots 03/22/28 | Chant baked into the generated clip audio | Allowed; level-match with per-shot `"lufs"` |
-  | `voice/keys_chant_meme.mp3` | Ripped meme SFX (YTSFX) | **BANNED** from every edit list and output; `assemble.py` refuses it |
+  | 2026-12-13 | Meme chant banned; make our own `keys_chant_ours.mp3` instead | Showrunner (user approved making our own) |
+  | 2026-12-13 | **Use the MEME chant** `voice/keys_chant_meme.mp3` (Higgsfield audio 81dab365, from YTSFX). **USER DECISION, RISK ACCEPTED**: the user was told about the copyright/claim risk (BIBLE §3). Ban removed from `assemble.py`. | **User**, relayed by the Showrunner |
+
+  It's used in the Keys shots 03/22/28, laid in or baked into the Wan clips, level-matched with per-shot `"lufs"`.
+  Risk on record: platforms may mute or claim the audio, and campaign rule 9 ("nothing else copyrighted") could get a post rejected. The user accepted this.
 
 ## Original ask (for reference)
 About **25 credits one-time** for a reusable music + SFX library, plus Epidemic downloads per video (allowance to confirm).
