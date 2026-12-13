@@ -14,8 +14,8 @@ QC downloads each clip and checks: the frames at 4–8 fps, face and mouth crops
 | **Will the voice swap to "Oalgo clean" work?** | ✅ good candidate | The voice is isolated, with a low and steady background (about −35 dB) and no music, which is the best input for voice_change. **Tip:** normalize the clip's audio first (the mean is −25 dB and the peak −8.9 dB) or swap on the extracted stem, and trim to 0.0–3.0 s before swapping so the room tone after the line isn't revoiced. |
 | **Swarm thinning at the end** | ⚠️ moderate | Dense swarm from 0 to about 2.0 s. It **thins from about 2.0 s**, there are **only 1–2 keys at 2.4–2.75 s**, and it's **an empty corridor from about 2.9 s to 4.0 s**. Oalgo's face also relaxes to neutral after about 2.6 s. **Impact on the cut:** the edit uses roughly 1.8–2.5 s, so trim to **0.0–2.6 s** (or 0.0–2.9 s to finish "…chasing me!"). Only the last ~0.3 s of the trimmed part is sparse. **This is acceptable, and no retake is needed.** If the end looks bare, the Editor can freeze-extend the last dense frame for the tail, or cut on "chasing" and let shot 02 carry the swarm. |
 | **Resolution** | ⚠️ for the Editor | Veo basic outputs 720×1280. The final has to be 1080×1920 (bible §7), so it needs an upscale. QC will check sharpness at the final gate. |
-| Ledger | ⏳ | Not yet in LEDGER.md when QC checked. The Video Creator must log it (16 credits). |
+| Ledger | ✅ | Logged: 16 credits. Pilot total: 2 stills + 16 = 18 of 40. |
 
 **VERDICT: PASS (conditional).** It's usable as is with a trim of 0.0–2.6/2.9 s. The conditions:
 1. Someone **listens once** and confirms the words "Help! The keys are chasing me!" and that there's a single voice. Or allow huggingface.co so QC can transcribe it.
-2. The clip is **logged in LEDGER.md**.
+2. ~~The clip is logged in LEDGER.md~~ ✅ done.
